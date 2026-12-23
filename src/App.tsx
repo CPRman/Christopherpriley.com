@@ -1,12 +1,20 @@
 import { useCallback, useEffect, useState } from "react";
 import type { Playable } from "./content";
 import { ArchiveTimeline } from "./components/ArchiveTimeline";
+import { Biography } from "./components/Biography";
+import { CinemaHub } from "./components/CinemaHub";
+import { DroneInterlude } from "./components/DroneInterlude";
+import { FatherTribute } from "./components/FatherTribute";
 import { Footer } from "./components/Footer";
 import { Gallery } from "./components/Gallery";
+import { GraffitiVault } from "./components/GraffitiVault";
 import { Header } from "./components/Header";
 import { Hero } from "./components/Hero";
+import { PhotoGallery } from "./components/PhotoGallery";
 import { Player } from "./components/Player";
+import { PublicLinks } from "./components/PublicLinks";
 import { Reel } from "./components/Reel";
+import { StatsStrip } from "./components/StatsStrip";
 import { Timeline } from "./components/Timeline";
 import { Works } from "./components/Works";
 
@@ -31,11 +39,19 @@ export default function App() {
       <Header />
       <main id="content">
         <Hero />
+        <StatsStrip />
+        <Biography />
+        <Works onPlay={setVideo} />
+        <DroneInterlude />
+        <PhotoGallery />
+        <GraffitiVault />
+        <CinemaHub onPlay={setVideo} />
+        <FatherTribute onPlay={setVideo} />
         <Timeline />
         <ArchiveTimeline />
-        <Works onPlay={setVideo} />
         <Gallery onPlay={setVideo} />
         <Reel />
+        <PublicLinks />
       </main>
       <Footer />
       <Player video={video} onClose={close} />
