@@ -1,10 +1,8 @@
 import { useEffect, useState } from "react";
 import { nav } from "../content";
-import { artByFilename } from "../media";
 
 export function Header() {
   const [open, setOpen] = useState(false);
-  const mark = artByFilename("cprgold.gif");
 
   useEffect(() => {
     if (!open) return;
@@ -26,7 +24,7 @@ export function Header() {
         <div className="neon-rule" />
         <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-3 px-4 md:px-8">
           <a href="#top" className="flex min-w-0 items-center gap-3">
-            <img src={mark.file} alt="" width={mark.width} height={mark.height} className="h-8 w-auto" />
+            <img src="/media/murals/civilx.webp" alt="" width={1600} height={900} className="h-8 w-14 rounded object-cover" />
             <span className="display truncate text-2xl tracking-[0.12em]">Riley</span>
           </a>
           <nav className="hidden items-center gap-5 text-sm text-muted lg:flex" aria-label="Primary">

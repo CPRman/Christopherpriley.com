@@ -1,174 +1,176 @@
 import { artByFilename } from "../media";
-import { ArtStrip, Sticker, stripSets } from "./ArtBits";
+import { murals } from "../murals";
+import { systemTracks } from "../projects";
+import { DigDeeper } from "./DigDeeper";
+import { FlipCompare } from "./FlipCompare";
+import { MuralBanner } from "./MuralBanner";
 import { Eyebrow } from "./ui";
 
 export function Biography() {
   const meat = artByFilename("danger.gif");
   const extreme = artByFilename("extreme2.gif");
-  const hotmods = artByFilename("hotmods.gif");
-  const cade = artByFilename("cprcade.jpg");
-  const slash = artByFilename("logo.jpg");
 
   return (
     <div id="story">
       <section className="mx-auto max-w-7xl px-4 py-16 md:px-8 md:py-24" aria-labelledby="origin-title">
         <Eyebrow index="01">Origins</Eyebrow>
-        <h2 id="origin-title" className="display mt-4 text-5xl md:text-7xl">
-          From an Atari 800 to a Seattle practice
+        <h2 id="origin-title" className="display mt-4 max-w-4xl text-5xl md:text-7xl">
+          Curiosity first. Then the machines, the songs, and the stones.
         </h2>
         <div className="mt-8 grid gap-6 lg:grid-cols-[minmax(0,1.2fr)_minmax(16rem,0.8fr)]">
           <div className="space-y-4 text-lg leading-relaxed text-muted">
             <p>
-              Christopher P. Riley got his first computer, an Atari 800, at age 6. By junior high he was already teaching
-              computer classes. He grew up in Cupertino, went through Monte Vista High School and De Anza Junior College,
-              designed at Pike Graphics, and moved to Seattle on May 15, 1993.
+              Christopher P. Riley got his first computer young, taught classmates how to use one, and never really
+              stopped taking things apart to see how they work. He grew up in Cupertino and moved to Seattle on May 15,
+              1993.
             </p>
             <p>
-              Since May 1993 he has owned and operated Christopher Computing, CPR International, and later Seattle
-              Software Manufacturing Operations. The 2020 resume credits 260+ commercial and end-user websites, portals,
-              and web communities. He is also listed as co-founder and developer of Biziful Business Development.
+              The through-line is simple: if a tool does not exist yet, he tries to build it. That habit runs through
+              websites, games, music, flying films, and the rock shop.
             </p>
-            <p>
-              The January 1998 CPR International resume records Seattle Laptop troubleshooting, custom high-end graphics
-              workstations, network wiring, Subspace and ICQ alpha testing, Microsoft Memphis beta testing, and an EMT
-              certification.
-            </p>
+            <DigDeeper label="School, first computer, and the early Seattle practice">
+              <ul className="space-y-2">
+                <li>The January 1998 resume records a first computer, an Atari 800, at age 6, and computer classes by junior high.</li>
+                <li>Monte Vista High School, De Anza Junior College, and design work at Pike Graphics sit in the Cupertino years.</li>
+                <li>
+                  Since May 1993 he has owned and operated Christopher Computing, CPR International, and later Seattle
+                  Software Manufacturing Operations.
+                </li>
+                <li>
+                  Early Seattle work included laptop troubleshooting, custom graphics workstations, network wiring, alpha
+                  and beta testing, and an EMT certification.
+                </li>
+              </ul>
+            </DigDeeper>
           </div>
-          <aside className="plate p-5">
-            <Sticker art={artByFilename("cprlogo.gif")} tilt={-6} className="mx-auto max-h-40" />
+          <aside className="hud-frame p-5">
+            <img
+              src={murals["elivanna-ai-lab"].file}
+              alt={murals["elivanna-ai-lab"].alt}
+              width={1600}
+              height={900}
+              className="w-full rounded-xl"
+            />
             <p className="mt-4 text-sm leading-relaxed text-faint">
-              CPR International is archived from May 30, 1997. Two 1998 captures of the resume survive: January 20, 1998,
-              and May 23, 1998, headed “Resume 10/97.”
+              The same builder instinct now shows up in local AI tools, game servers, and a mineral app grown from field
+              work.
             </p>
           </aside>
         </div>
       </section>
 
-      <ArtStrip names={stripSets.sitepix} label="Handmade SitePix stickers" />
+      <MuralBanner mural={murals["dangerous-meat"]}>
+        <p className="mt-4 max-w-2xl text-base leading-relaxed text-ivory/90">
+          Before the electronic catalog, Seattle was a band town.
+        </p>
+      </MuralBanner>
 
       <section id="dangerous-meat" className="band" aria-labelledby="meat-title">
-        <div className="mx-auto grid max-w-7xl gap-8 px-4 py-16 md:grid-cols-[minmax(14rem,0.7fr)_minmax(0,1.3fr)] md:px-8 md:py-24">
-          <figure className="plate flex flex-col items-center justify-center p-6">
-            <img
-              src={meat.file}
-              alt="Original 1998 handmade Dangerous Meat band logo"
-              width={meat.width}
-              height={meat.height}
-              className="h-auto w-full max-w-xs"
-            />
-            <figcaption className="mt-4 text-center text-sm text-faint">
-              Recovered original 1998 handmade Dangerous Meat logo, from cprinternational.com/sitepix.html.
-            </figcaption>
-          </figure>
+        <div className="mx-auto grid max-w-7xl gap-8 px-4 py-16 md:grid-cols-2 md:px-8 md:py-24">
+          <FlipCompare
+            title="Dangerous Meat"
+            muralSrc={murals["dangerous-meat"].file}
+            muralAlt={murals["dangerous-meat"].alt}
+            originalSrc={meat.file}
+            originalAlt="Original 1998 handmade Dangerous Meat band logo"
+            originalCaption="Recovered original 1998 handmade Dangerous Meat logo, from cprinternational.com/sitepix.html."
+          />
           <div>
             <Eyebrow index="02">1990s Seattle</Eyebrow>
             <h2 id="meat-title" className="display mt-4 text-5xl md:text-7xl">
               Dangerous Meat
             </h2>
-            <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted">
-              Before CiViLX, before the flying films, Seattle was a band town. Christopher moved north in 1993 to play
-              guitar in a grunge band and ended up on bass in a metal band. Dangerous Meat is that 1990s Seattle origin:
-              loud rooms, handmade graphics, and a recovered 1998 logo that still looks like it was sprayed on a club
-              door.
+            <p className="mt-5 text-lg leading-relaxed text-muted">
+              Christopher moved north to play guitar in a grunge band and ended up on bass in a metal band. Dangerous
+              Meat is that chapter: loud rooms, handmade graphics, and a recovered 1998 logo.
             </p>
-            <p className="mt-4 max-w-2xl leading-relaxed text-muted">
-              The 2017 CiViLX staff bio keeps the through-line: a self-taught musician who plays over 20 instruments,
-              writes music and lyrics, and later built CiViLX as a producer. Dangerous Meat stays its own chapter — the
-              band years, separate from the later electronic catalog.
-            </p>
+            <DigDeeper label="Band years and the later self-taught musician">
+              <p>
+                The 2017 CiViLX staff bio keeps the through-line: a self-taught musician who plays many instruments,
+                writes music and lyrics, and later built CiViLX as a producer. Dangerous Meat stays its own chapter,
+                separate from the later electronic catalog.
+              </p>
+            </DigDeeper>
           </div>
         </div>
       </section>
 
-      <section id="gaming" className="mx-auto max-w-7xl px-4 py-16 md:px-8 md:py-24" aria-labelledby="gaming-title">
-        <Eyebrow index="03">Gaming empire</Eyebrow>
-        <h2 id="gaming-title" className="display mt-4 max-w-4xl text-5xl md:text-7xl">
-          CPR Extreme, HotMods, CPRcade, and RealNetworks
-        </h2>
-        <p className="mt-5 max-w-3xl text-lg leading-relaxed text-muted">
-          At its peak, CPR Extreme at cprextreme.com was the 3rd largest gaming news website in the world. Christopher
-          built and ran the flagship gaming and web network, hosted CPRcade, and signed HotMods news as “ModMaster
-          (CPRman).”
+      <MuralBanner mural={murals["cpr-extreme-cprcade"]}>
+        <p className="mt-4 max-w-2xl text-base leading-relaxed text-ivory/90">
+          A late-90s gaming network, a multiplayer lobby, and a lot of handmade web art.
         </p>
-        <div className="mt-8 grid gap-4 lg:grid-cols-3">
-          <article className="plate overflow-hidden">
-            <img src={extreme.file} alt={extreme.title} width={extreme.width} height={extreme.height} className="h-48 w-full object-cover" />
-            <div className="p-5">
-              <h3 className="display text-3xl">CPR Extreme</h3>
-              <p className="mt-3 text-sm leading-relaxed text-muted">
-                Archived from December 5, 1998, with gaming news, reviews, chat, radio, and CPRcade. The February 2, 1999
-                staff page lists Christopher Riley, aka CPRman, as Editor in Chief / Prez. He covered Microsoft Meltdown
-                99 and ran the CPR Extreme Beta Pool.
-              </p>
-            </div>
-          </article>
-          <article className="plate overflow-hidden">
-            <img src={hotmods.file} alt={hotmods.title} width={hotmods.width} height={hotmods.height} className="h-48 w-full bg-black object-contain p-4" />
-            <div className="p-5">
-              <h3 className="display text-3xl">HotMods.com</h3>
-              <p className="mt-3 text-sm leading-relaxed text-muted">
-                Game add-ons with a 1996–2001 copyright. The October 5, 2001 catalog covers Tribes, Half-Life, SubSpace,
-                StarCraft, TAK, and racing packs. The resume says he produced over 10 popular add-ons still in use.
-              </p>
-            </div>
-          </article>
-          <article className="plate overflow-hidden">
-            <img src={cade.file} alt={cade.title} width={cade.width} height={cade.height} className="h-48 w-full bg-black object-contain" />
-            <div className="p-5">
-              <h3 className="display text-3xl">CPRcade</h3>
-              <p className="mt-3 text-sm leading-relaxed text-muted">
-                The multiplayer gaming interface he created and led: MiniTeXt chat, Server Finder, CPR Radio, and File
-                Friend. The August 17, 2000 archive page says he released it to the public. He calls CPRcade his pride.
-              </p>
-            </div>
-          </article>
+      </MuralBanner>
+
+      <section id="gaming" className="mx-auto max-w-7xl px-4 py-16 md:px-8 md:py-24" aria-labelledby="gaming-title">
+        <div className="grid gap-8 lg:grid-cols-2">
+          <FlipCompare
+            title="CPR Extreme / CPRcade"
+            muralSrc={murals["cpr-extreme-cprcade"].file}
+            muralAlt={murals["cpr-extreme-cprcade"].alt}
+            originalSrc={extreme.file}
+            originalAlt={extreme.title}
+            originalCaption="Recovered CPR Extreme artwork from the 1998–2003 graphics vault."
+          />
+          <div>
+            <Eyebrow index="03">Early web & games</Eyebrow>
+            <h2 id="gaming-title" className="display mt-4 text-5xl md:text-7xl">
+              CPR Extreme, HotMods, and CPRcade
+            </h2>
+            <p className="mt-5 text-lg leading-relaxed text-muted">
+              Christopher built and ran a gaming and web network that hosted news, chat, radio, add-on packs, and the
+              CPRcade multiplayer interface. He still talks about CPRcade as the piece he is proudest of.
+            </p>
+            <DigDeeper label="Archive notes, CPRcade tools, and the RealNetworks interviews">
+              <ul className="space-y-2">
+                <li>CPR Extreme is archived from December 5, 1998. The February 2, 1999 staff page lists him as Editor in Chief / Prez.</li>
+                <li>CPRcade gathered MiniTeXt chat, Server Finder, CPR Radio, and File Friend in one free interface, released to the public in 2000.</li>
+                <li>HotMods carried game add-ons signed “ModMaster (CPRman).”</li>
+                <li>
+                  Christopher’s account: he interviewed at RealNetworks in Seattle across three day-long interviews,
+                  under NDAs, before they launched RealArcade.
+                </li>
+                <li>
+                  Later recovered notes describe CPR Extreme as a large gaming news site of its era. That ranking stays
+                  here, off the front of the page.
+                </li>
+              </ul>
+            </DigDeeper>
+          </div>
         </div>
-        <article className="plate mt-6 p-6 md:p-8">
-          <p className="marker text-xl text-gold">Christopher’s account</p>
-          <h3 className="display mt-2 text-4xl">Three day-long interviews at RealNetworks</h3>
-          <p className="mt-4 max-w-3xl leading-relaxed text-muted">
-            Christopher interviewed at RealNetworks in Seattle across three day-long interviews, under NDAs, before they
-            launched RealArcade. Inside CPRcade he built inventions that still do not exist today — a free gaming
-            community application with chat, server finding, streaming radio, and file tools living in one interface.
-          </p>
-        </article>
       </section>
 
-      <ArtStrip names={stripSets.gaming} label="Gaming logos and banners" />
+      <MuralBanner mural={murals.skisurfing} />
 
       <section id="ride" className="band" aria-labelledby="ride-title">
         <div className="mx-auto max-w-7xl px-4 py-16 md:px-8 md:py-24">
           <Eyebrow index="04">Action sports & ride culture</Eyebrow>
           <h2 id="ride-title" className="display mt-4 max-w-4xl text-5xl md:text-7xl">
-            Freestyle, beaches, scooters, and a garage that never sat still
+            Beaches, scooters, and machines that like weather
           </h2>
-          <div className="mt-8 grid gap-6 lg:grid-cols-[minmax(0,1.15fr)_minmax(16rem,0.85fr)]">
-            <div className="space-y-4 text-lg leading-relaxed text-muted">
-              <p>
-                Christopher is a 3-time regional freestyle champion jetskier. He hosted bi-monthly jetski wave-surfing
-                beach events at Long Beach and Westport, Washington, then wrote, produced, directed, and released four
-                SkiSurfing films that sold in 50+ countries.
+          <p className="mt-5 max-w-3xl text-lg leading-relaxed text-muted">
+            Christopher filmed and rode personal watercraft on the Washington coast, hosted beach sessions, and later
+            spent years in Seattle’s scooter and electric-ride circles. The garage stories can wait until you ask.
+          </p>
+          <div className="mt-8 grid gap-4 md:grid-cols-2">
+            <img src={murals["scooter-bobomb"].file} alt={murals["scooter-bobomb"].alt} className="w-full rounded-2xl border border-white/15" />
+            <div className="hud-frame p-5">
+              <h3 className="display text-4xl">Scooter Bobomb</h3>
+              <p className="mt-3 leading-relaxed text-muted">
+                For several years he rode and organized around Seattle as Scooter Bobomb, including Onewheel and
+                electric-vehicle group rides downtown.
               </p>
-              <p>
-                From 2001 to 2007 he built JetSkiNews.com to 20,000 pages of content, the personal-watercraft site his
-                resume calls the world’s largest, and sold it for $60,000. He kept the forums, rankings, and advertising,
-                negotiated the sale, and consulted for a year through the transition.
-              </p>
-              <p>
-                For several years he ruled the local Seattle scooter scene as Scooter Bobomb, and he managed large
-                Onewheel and electric-vehicle group rides around downtown Seattle. The garage and dock legacy is just as
-                loud: 186 motorcycles, 4 Corvettes, 2 Porsches, and several big boats.
-              </p>
+              <DigDeeper label="SkiSurfing films, JetSkiNews, and the ride archive">
+                <ul className="space-y-2">
+                  <li>He hosted bi-monthly jetski wave-surfing beach events at Long Beach and Westport, Washington.</li>
+                  <li>He wrote, produced, directed, and released four SkiSurfing films that traveled widely.</li>
+                  <li>JetSkiNews.com grew into a large personal-watercraft site and was later sold. Sale figures stay inside this card.</li>
+                  <li>Competition results and lifetime vehicle counts stay in the archive timeline for anyone who wants them.</li>
+                </ul>
+              </DigDeeper>
             </div>
-            <figure className="plate p-5">
-              <img src={slash.file} alt={slash.title} width={slash.width} height={slash.height} className="h-auto w-full" />
-              <figcaption className="mt-3 text-sm text-faint">Handmade Slash & Splash artwork from the classic graphics vault.</figcaption>
-            </figure>
           </div>
         </div>
       </section>
-
-      <ArtStrip names={stripSets.ride} label="Ride and water artwork" />
 
       <section id="dj-era" className="mx-auto max-w-7xl px-4 py-16 md:px-8 md:py-24" aria-labelledby="dj-title">
         <Eyebrow index="05">Nightlife, retired</Eyebrow>
@@ -177,9 +179,27 @@ export function Biography() {
         </h2>
         <p className="mt-5 max-w-3xl text-lg leading-relaxed text-muted">
           For about ten years, Christopher worked as a Seattle nightlife club DJ. That run is now retired. It is a
-          separate chapter from CiViLX, his EDM and drum-and-bass music project. The club years belong to Seattle
-          nightlife rooms, late sets, and a city that taught him how a floor moves.
+          separate chapter from CiViLX, his EDM and drum-and-bass music project.
         </p>
+      </section>
+
+      <MuralBanner mural={murals.civilx}>
+        <p className="mt-4 max-w-2xl text-base leading-relaxed text-ivory/90">
+          The System, I Made This, and a catalog built for night rooms and film scores.
+        </p>
+      </MuralBanner>
+
+      <section className="mx-auto max-w-7xl px-4 py-12 md:px-8" aria-labelledby="system-title">
+        <h2 id="system-title" className="display text-4xl md:text-6xl">
+          The System · 12 tracks
+        </h2>
+        <ol className="mt-6 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+          {systemTracks.map((track, index) => (
+            <li key={track} className="hud-frame px-4 py-3 text-sm">
+              <span className="text-gold">{String(index + 1).padStart(2, "0")}</span> {track}
+            </li>
+          ))}
+        </ol>
       </section>
     </div>
   );
