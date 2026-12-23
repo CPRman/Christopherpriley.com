@@ -1,0 +1,994 @@
+export const INVENTORY_DATE = "December 17, 2026";
+
+export const channels = {
+  cprman: "https://www.youtube.com/@CPRman",
+  civilx: "https://www.youtube.com/@civilxmusic",
+} as const;
+
+export type Discipline = "tech" | "gaming" | "sports" | "music" | "aviation" | "gems";
+
+export type TimelineFilter = "all" | Discipline;
+
+export const disciplineLabel: Record<Discipline, string> = {
+  tech: "Tech & Web",
+  gaming: "Gaming",
+  sports: "Action Sports & Film",
+  music: "Music",
+  aviation: "Aviation & Outdoors",
+  gems: "Gemstones & Games",
+};
+
+export const timelineFilters: { id: TimelineFilter; label: string }[] = [
+  { id: "all", label: "All" },
+  { id: "tech", label: "Tech & Web" },
+  { id: "gaming", label: "Gaming" },
+  { id: "sports", label: "Action Sports & Film" },
+  { id: "music", label: "Music" },
+  { id: "aviation", label: "Aviation & Outdoors" },
+  { id: "gems", label: "Gemstones & Games" },
+];
+
+export type ArchiveLink = { label: string; href: string };
+
+export type TimelineEntry = {
+  id: string;
+  years: string;
+  title: string;
+  place: string;
+  disciplines: Discipline[];
+  summary: string;
+  details: string[];
+  more?: { href: string; label: string };
+};
+
+export const timeline: TimelineEntry[] = [
+  {
+    id: "atari",
+    years: "Age 6",
+    title: "First computer: an Atari 800",
+    place: "Cupertino, California",
+    disciplines: ["tech"],
+    summary:
+      "The January 1998 CPR International resume records that he got his first computer, an Atari 800, at age 6.",
+    details: ["By junior high school he was already teaching computer classes."],
+  },
+  {
+    id: "monte-vista",
+    years: "1984–1988",
+    title: "Monte Vista High School",
+    place: "Cupertino, California",
+    disciplines: [],
+    summary: "The 2020 resume opens here: Monte Vista High School, Cupertino, California.",
+    details: ["Cupertino roots, before the studios and the companies."],
+  },
+  {
+    id: "de-anza",
+    years: "1989–1992",
+    title: "De Anza Junior College",
+    place: "Cupertino, California",
+    disciplines: [],
+    summary: "General education at De Anza Junior College, still in Cupertino.",
+    details: ["Listed on the 2020 resume for 1989–1992."],
+  },
+  {
+    id: "pike",
+    years: "1990–1993",
+    title: "Pike Graphics",
+    place: "Cupertino, California",
+    disciplines: ["tech"],
+    summary:
+      "Graphic designer, and project-management lead on logo and advertising layouts. The resume describes him as a key player in advertising design distributed to thousands of customers.",
+    details: ["These years overlap the last of college and the opening of his own practice."],
+  },
+  {
+    id: "seattle-move",
+    years: "May 15, 1993",
+    title: "Move to Seattle",
+    place: "From Cupertino, California",
+    disciplines: ["tech"],
+    summary: "Originally from Cupertino, he moved to Seattle on May 15, 1993.",
+    details: ["The January 1998 CPR International resume records the move."],
+  },
+  {
+    id: "practice",
+    years: "May 1993–present",
+    title: "Christopher Computing · CPR International · Seattle Software Manufacturing Operations",
+    place: "Seattle, Washington",
+    disciplines: ["tech"],
+    summary:
+      "Owner and operator. The 2020 resume credits 260+ commercial and end-user websites, portals, and web communities.",
+    details: [
+      "The same resume lists him as co-founder and developer of Biziful Business Development.",
+      "CPR International is archived from May 30, 1997, with sections for design, advertising, a network, chat, and gaming, plus later jet-ski and skisurfing areas.",
+      "Two 1998 captures of cprinternational.com/resume.html survive: a January 20, 1998 “Christopher Riley Resume,” and a May 23, 1998 page headed “Resume 10/97.”",
+      "CPR Extreme, at cprextreme.com, is the flagship gaming and web network he built and ran. It is archived from December 5, 1998.",
+      "cprin.com is archived from March 2002.",
+      "Christopher Computing’s recovered homepage says the practice was founded in 1993. SEASMO’s April 7, 2019 about page says Seattle Software Manufacturing Operations was founded in 2018.",
+    ],
+    more: { href: "#archives", label: "Company archives" },
+  },
+  {
+    id: "early-seattle",
+    years: "By January 1998",
+    title: "Early Seattle technical work",
+    place: "Seattle, Washington",
+    disciplines: ["tech"],
+    summary:
+      "The January 1998 resume lists Seattle Laptop, custom graphics workstations, and Network Wiring Services, alongside alpha and beta testing and an EMT certification.",
+    details: [
+      "Seattle Laptop: 2 years as a hardware and software troubleshooter.",
+      "3 years building custom high-end graphics workstations.",
+      "Network Wiring Services: network maintenance.",
+      "Subspace alpha tester, ICQ alpha tester, and Microsoft Memphis (Windows 98) beta tester.",
+      "Emergency Medical Technician (EMT) certification.",
+    ],
+  },
+  {
+    id: "cpr-extreme",
+    years: "Archived from December 5, 1998",
+    title: "CPR Extreme",
+    place: "cprextreme.com",
+    disciplines: ["tech", "gaming"],
+    summary:
+      "The flagship gaming and web network he built and ran. It hosted CPRcade and his broader gaming and web properties, alongside SkiSurfing.com.",
+    details: [
+      "Archived pages cover gaming news, reviews, chat, radio, and CPRcade.",
+      "February 2, 1999 staff listing: Christopher Riley, aka CPRman, Editor in Chief / Prez.",
+      "He covered Microsoft Meltdown 99, three days downtown Seattle focused on DirectX, including a private Matrox G400 showing.",
+      "The CPR Extreme Beta Pool organized game testing. CPRcade itself was served from cprextreme.com/cprcade/, including the August 17, 2000 release page.",
+    ],
+    more: { href: "#cprextreme", label: "CPR Extreme" },
+  },
+  {
+    id: "network",
+    years: "1996–1998 onward",
+    title: "CPR International Gaming Network",
+    place: "On the early web",
+    disciplines: ["gaming"],
+    summary:
+      "The network that held CPRcade and HotMods. HotMods carries a 1996–2001 copyright. CPRcade pages carry a 1998 copyright.",
+    details: [
+      "cprinternational.com is archived from May 30, 1997.",
+      "Gaming areas on that site included Asheron's Call with a CPRmap, plus Quake, a sim section, and Dominion.",
+      "cprac.com, captured in June 2002, is “CPRmans Asherons Call Site,” with The Agency clan listed at 120 people on February 28, 2002.",
+    ],
+    more: { href: "#cprcade", label: "Read CPRcade & HotMods" },
+  },
+  {
+    id: "cprcade",
+    years: "c. 1998–2002",
+    title: "CPRcade",
+    place: "CPR International",
+    disciplines: ["gaming"],
+    summary:
+      "The multiplayer gaming interface he created and led. MiniTeXt chat, Server Finder, CPR Radio, and File Friend. The August 17, 2000 archive page says he released it to the public.",
+    details: [
+      "The 2020 resume says he “created and lead the development team in the creation of the first multiplayer gaming interface ever named ‘CPRcade.’”",
+      "He calls CPRcade his pride.",
+      "The earliest archived CPRcade page is a bug-report form from October 10, 1999.",
+      "2002 cprcade.com snapshots are framesets that load the site from cprextreme.com/cprcade/ (April 6, 2002) and later cprin.com/cprcade/ (October 16, 2002).",
+      "Later cprcade.com snapshots from 2004–2006 are unrelated parked pages.",
+    ],
+    more: { href: "#cprcade", label: "The CPRcade chapter" },
+  },
+  {
+    id: "hotmods",
+    years: "c. 2001",
+    title: "HotMods.com",
+    place: "CPR International Gaming Network",
+    disciplines: ["gaming"],
+    summary:
+      "Game add-ons, with news signed “ModMaster (CPRman).” The October 5, 2001 add-ons page itemizes the catalog. The resume says he produced over 10 popular add-ons still in use.",
+    details: [
+      "The October 5, 2001 list covers Tribes maps and a crosshair addon, Half-Life skins and graphics configs, SubSpace Plasma Pack, StarCraft map packs, a TAK combat map pack, and MotoCross Madness and SODA Racing track packs.",
+      "Later pages add Plasma Pack III for Continuum and CPRman’s Best of Grand Prix Legends Tribute.",
+      "The page calls HotMods an affiliate of the CPR International Gaming Network, with site design and maintenance by CPR International.",
+    ],
+    more: { href: "#hotmods", label: "The HotMods shelf" },
+  },
+  {
+    id: "jetskinews",
+    years: "2001–2007",
+    title: "JetSkiNews.com",
+    place: "Seattle practice",
+    disciplines: ["tech", "sports"],
+    summary:
+      "Built JetSkiNews.com to 20,000 pages of content, the personal-watercraft site his resume calls the world’s largest, and sold it for $60,000. He kept the forums as admin and as a user, held the search rankings, managed advertising, negotiated the sale, and consulted for a year through the transition.",
+    details: [
+      "The recovered record puts the site at 20,000 pages of content and the sale at $60,000. Those two figures are Christopher’s own; they do not appear in the archived page text.",
+      "Homepage “Total JSN Users” grows from 724 on February 24, 2004 to 13,115 on October 12, 2007.",
+      "Homepage captures begin March 27, 2002. Full content pages fall in July–November 2003. Later captures run through 2020 under subsequent ownership.",
+      "An archived user profile for CPRman exists from January 31, 2004. The later Chris_Riley forum profile lists Administrator, 2,494 posts, joined June 11, 2003.",
+      "In April 2002, cprinternational.com/jetski/ held a Shockwave intro.",
+    ],
+    more: { href: "#films", label: "JetSkiNews & the DVDs" },
+  },
+  {
+    id: "skisurfing",
+    years: "2003–2008",
+    title: "SkiSurfing",
+    place: "Seattle, Washington",
+    disciplines: ["sports"],
+    summary:
+      "Wrote, produced, directed, and released four sports movies that sold in 50+ countries. The resume dates the films 2003–2008. The site itself is archived from June 5, 2002.",
+    details: [
+      "He reworked the osCommerce sales site. The resume records #1 Google rankings for categories including “jet ski video” and “jet ski DVD.”",
+      "All four DVD titles were recovered from the catalog. v3.0 Waterproof was added July 19, 2005; v4 The Breakers was added September 13, 2005. On June 15 and November 5, 2006 they are the top four bestsellers.",
+      "The 2002–2009 rider profile and the 2004 sponsor page record freestyle riding and competition in region #3.",
+      "Tagline on the early site: “SkiSurfing.Com - JetSki Surfing - The New Age of Surfing is Powered!”",
+      "DVD masters and rips were not on the public YouTube channels inventoried December 17, 2026.",
+    ],
+    more: { href: "#films", label: "The four DVDs" },
+  },
+  {
+    id: "early-civilx",
+    years: "2013–2016",
+    title: "Early CiViLX",
+    place: "Seattle",
+    disciplines: ["music"],
+    summary:
+      "Seattle electronic music. The oldest YouTube upload is “Civil X - The Hack,” April 18, 2013. The 2016 originals of “I Don’t Know You” and “There Was A Time” went up April 24, 2016.",
+    details: [
+      "The 2017 staff bio says he moved to Seattle in 1993 to play guitar in a grunge band and ended up on bass in a metal band, then built CiViLX as a self-taught producer.",
+      "ReverbNation ranked CiViLX #1 Seattle EDM on March 25, 2013. civilxmusic.com is archived from January 10, 2015.",
+      "CiViLX Radio, the ElectroGoGo Night series, and Virtual Raver are recovered from the 2015–2019 site.",
+    ],
+    more: { href: "#civilx", label: "The CiViLX arc" },
+  },
+  {
+    id: "henthorn",
+    years: "Sep 2016–Jan 2017",
+    title: "Henthorn Enterprises",
+    place: "Edmonds, Washington",
+    disciplines: ["tech", "sports"],
+    summary:
+      "Web developer: full-stack development, design, SEO, marketing, graphics, video editing, 360 video, and virtual reality applications.",
+    details: ["Dated September 2016–January 2017 on the 2020 resume."],
+  },
+  {
+    id: "tucker",
+    years: "Apr 2018–Dec 2018",
+    title: "Tucker Industries",
+    place: "Seattle, Washington",
+    disciplines: ["tech"],
+    summary:
+      "Business and IT lead. Twenty-three sites, full-floor IT and internet, external servers, and two network operation centers.",
+    details: ["Dated April 2018–December 2018 on the 2020 resume."],
+  },
+  {
+    id: "civilx-now",
+    years: "2020–2026",
+    title: "CiViLX, the later recordings",
+    place: "Seattle",
+    disciplines: ["music"],
+    summary:
+      "About 130 published tracks, distributed through Symphonic, and carried on Spotify, Apple Music, Bandcamp, ReverbNation, and Mixcloud. Alongside the releases, he has an extensive history of DJ work and live mixes.",
+    details: [
+      "2026 productions on @civilxmusic: Carbon (feat. Dirty Pony), Drama, Get Down On The Floor Now, Life Or A Dream (part 4), Father (part 5, a tribute to his late father), and official music-video remakes of “I Don’t Know You” and “There Was A Time.”",
+      "His CiViLX work includes extensive DJ sets and live mixes, alongside the published EDM and drum-and-bass tracks.",
+      "Three live streams were posted on April 17, 2020.",
+      "As of the December 17, 2026 inventory, the @civilxmusic Videos tab held 139 videos totaling 9:38:02.",
+    ],
+    more: { href: "#civilx", label: "Hear the arc" },
+  },
+  {
+    id: "captain",
+    years: "2020–2026",
+    title: "Captain Christopher",
+    place: "Washington skies",
+    disciplines: ["aviation"],
+    summary:
+      "141 flying videos on @CPRman, about 874 minutes. Cessna 150M flights, beach-airport landings at Copalis Beach and Ocean Shores, Mt. Baker, the San Juan Islands, and the Cascades.",
+    details: [
+      "The catalog includes a film he marks as his 100th flying video.",
+      "It also includes a Campbell River helicopter ride on Vancouver Island, filmed July 29, 2022.",
+      "The My Flying Videos playlist holds 136 films, about 875 minutes. The 141 figure is the broader flying catalog.",
+    ],
+    more: { href: "#gallery", label: "Flying films" },
+  },
+  {
+    id: "drone",
+    years: "2020–2026",
+    title: "Drone Life",
+    place: "Pacific Northwest, and farther",
+    disciplines: ["aviation"],
+    summary:
+      "119 drone videos, about 522 minutes, in native 4K and 4K60, with 8K60 in 2026. “July 4 take 4” and “Hawaii 2026” are the 8K60 examples.",
+    details: [
+      "The most-viewed @CPRman video in the December 17, 2026 inventory is “Amazing American 2025 July 4th Fireworks Ocean Shores Drone Footage With Sound And Music,” at 2,900 views.",
+      "The Drone Life playlist holds 128 films, about 527 minutes. The 119 figure is the drone catalog used alongside it.",
+    ],
+    more: { href: "#gallery", label: "Drone films" },
+  },
+  {
+    id: "offroad",
+    years: "2020–2026",
+    title: "Off-road, Sur Ron & RC crawling",
+    place: "Washington trails",
+    disciplines: ["aviation"],
+    summary:
+      "Jeep 4xe and ORV wheeling, a Sur Ron electric dirt bike, and 21 RC crawling videos.",
+    details: [
+      "The off-road catalog is about 42 videos and 219 minutes.",
+      "Named passages include Walker Valley ORV, Split Rock, and the Sur Ron film “Walker Valley Sur Ron Electric Dirt Bike Action FULL.”",
+    ],
+    more: { href: "#gallery", label: "Trail films" },
+  },
+  {
+    id: "motorcycles",
+    years: "Lifetime",
+    title: "186 motorcycles",
+    place: "A lifetime of riding",
+    disciplines: ["aviation"],
+    summary: "Christopher has owned 186 motorcycles over his lifetime.",
+    details: ["A standout count across the riding years, kept here with the outdoor record."],
+  },
+  {
+    id: "coast",
+    years: "2020–2026",
+    title: "Onewheel & the coast",
+    place: "Seattle, Orcas Island, Ocean Shores, Crescent Beach",
+    disciplines: ["aviation"],
+    summary: "Onewheel, scooter, and bike rides around Seattle, Orcas Island, Ocean Shores, and Crescent Beach.",
+    details: [
+      "The onewheel, scooter, and bike catalog is 17 videos, about 73 minutes.",
+      "The OneWheelin playlist holds 10 films, about 48 minutes.",
+    ],
+    more: { href: "#gallery", label: "Coast films" },
+  },
+  {
+    id: "gems",
+    years: "2020–2026",
+    title: "Gem Stone Wood",
+    place: "Washington, and the shows",
+    disciplines: ["gems"],
+    summary:
+      "A mineral business selling local minerals and jade. He cuts and polishes his own stones and runs large Facebook mineral and jade groups.",
+    details: [
+      "An ultraviolet mineral he calls Pixie Dust Quartz. A short under that name was uploaded June 3, 2026, and as of October 2026 it is described as a new discovery.",
+      "The GemStoneWood playlist holds 119 films, about 309 minutes.",
+      "The rockhounding catalog counted separately is 102 videos (about 310 minutes) and 36 shorts.",
+      "As of December 17, 2026 the @CPRman Shorts tab held 63 shorts totaling 1:22:56, dominated by jade, rock, and lapidary clips.",
+    ],
+    more: { href: "#stones", label: "Stones & Pixie Dust" },
+  },
+  {
+    id: "echoes",
+    years: "In development",
+    title: "ECHOES",
+    place: "Southern California & Baja",
+    disciplines: ["gaming", "gems"],
+    summary:
+      "Extreme Climb and Hill Offroad Endurance Simulator. A 1975-era Southern California and Baja desert off-road racing game.",
+    details: [
+      "Cinematic trailers have been produced. None are on YouTube.",
+      "The closing chapter of the hour-long reel is planned to use those cinematics, then a Seattle aerial.",
+    ],
+    more: { href: "#echoes", label: "The simulator" },
+  },
+];
+
+export type Playable = {
+  id: string;
+  title: string;
+  short?: boolean;
+};
+
+export type GalleryCategory = "flying" | "drone" | "offroad" | "coast" | "rock" | "music";
+
+export type GalleryVideo = Playable & {
+  category: GalleryCategory;
+  channel: "@CPRman" | "@civilxmusic";
+  duration?: string;
+  year?: string;
+  badge?: string;
+  note?: string;
+};
+
+export const galleryFilters: { id: "all" | GalleryCategory; label: string }[] = [
+  { id: "all", label: "All" },
+  { id: "flying", label: "Flying" },
+  { id: "drone", label: "Drone" },
+  { id: "offroad", label: "Off-Road & Crawlers" },
+  { id: "coast", label: "Coast & Rolling" },
+  { id: "rock", label: "Rockhounding / GSW" },
+  { id: "music", label: "CiViLX Music Videos" },
+];
+
+export const galleryLedes: Record<GalleryCategory, string> = {
+  flying: "141 flying videos on @CPRman, about 874 minutes. Five standouts.",
+  drone: "119 drone videos, about 522 minutes, from 4K60 to the 2026 8K60 pieces.",
+  offroad: "About 42 off-road videos and 21 RC crawling videos. Four standouts.",
+  coast: "Seventeen onewheel, scooter, and bike videos, about 73 minutes. Three standouts.",
+  rock: "Jade, quartz, and lapidary. The GemStoneWood playlist holds 119 films.",
+  music: "The story arc, the 2016 originals, and the 2026 remakes.",
+};
+
+export const videos: GalleryVideo[] = [
+  {
+    id: "hXGFEhUAGTs",
+    title: "Copalis Beach Washington Airport Take Off Cessna C150M 1976 Captain Christopher High Res",
+    category: "flying",
+    channel: "@CPRman",
+    duration: "4:22",
+    year: "2022",
+    badge: "4K30",
+  },
+  {
+    id: "1MS8JpfkXRE",
+    title: "Flying my Cessna 150 around Mt Baker on the Backside Washington state amazing scenes and beauty",
+    category: "flying",
+    channel: "@CPRman",
+    duration: "2:36",
+  },
+  {
+    id: "qrVltj31cZE",
+    title: "Another day in Paradise... my 100th flying video  :)",
+    category: "flying",
+    channel: "@CPRman",
+    duration: "12:50",
+    year: "2024",
+    badge: "4K60",
+    note: "His 100th flying video",
+  },
+  {
+    id: "imAGWBJ7phY",
+    title: "Flying my Cessna 150M from Everett to Friday Harbor on a beautiful summer afternoon.",
+    category: "flying",
+    channel: "@CPRman",
+    duration: "5:17",
+    year: "2023",
+    badge: "4K30",
+  },
+  {
+    id: "RoXss6G7D0M",
+    title: "Captain Christopher Copalis Beach Landing and Take Off 9 18 22",
+    category: "flying",
+    channel: "@CPRman",
+    duration: "6:47",
+  },
+  {
+    id: "cBJXg0o174Y",
+    title: "Amazing American 2025 July 4th Fireworks Ocean Shores Drone Footage With Sound And Music",
+    category: "drone",
+    channel: "@CPRman",
+    duration: "38:22",
+    year: "2025",
+    badge: "4K60",
+    note: "Most-viewed @CPRman video as of December 17, 2026 · 2,900 views",
+  },
+  {
+    id: "MYzCexq0Qms",
+    title: "July 4 take 4",
+    category: "drone",
+    channel: "@CPRman",
+    duration: "6:41",
+    year: "2026",
+    badge: "8K60",
+  },
+  {
+    id: "e913FDwBJow",
+    title: "Seattle Skyline @ Night",
+    category: "drone",
+    channel: "@CPRman",
+    duration: "5:44",
+  },
+  {
+    id: "7A53wwwcaFI",
+    title: "Hawaii 2026",
+    category: "drone",
+    channel: "@CPRman",
+    duration: "8:52",
+    year: "2026",
+    badge: "8K60",
+  },
+  {
+    id: "Pf7yZ8U3Jk0",
+    title: "walker Valley ORV park easy Qualifier gate jeep mount vernon washington",
+    category: "offroad",
+    channel: "@CPRman",
+    duration: "1:23",
+  },
+  {
+    id: "mqCeX-ruan0",
+    title: "Split Rock we made it!!!",
+    category: "offroad",
+    channel: "@CPRman",
+    duration: "6:04",
+    year: "2021",
+    badge: "1920×1440",
+    note: "Also cataloged with the rockhounding films",
+  },
+  {
+    id: "7eAfM4lM-Lg",
+    title: "Walker Valley Sur Ron Electric Dirt Bike Action FULL",
+    category: "offroad",
+    channel: "@CPRman",
+    duration: "25:58",
+    year: "2023",
+    badge: "4K30",
+  },
+  {
+    id: "P9CuSwsqFDI",
+    title: "Evergreen State Fairgrounds Diehard RC Outdoor Crawl Course",
+    category: "offroad",
+    channel: "@CPRman",
+    duration: "7:51",
+    year: "2023",
+    badge: "4K30",
+  },
+  {
+    id: "Drj5nsxWfEQ",
+    title: "Ocean Shores Onewheelin 7 23 22",
+    category: "coast",
+    channel: "@CPRman",
+    duration: "13:27",
+    year: "2022",
+    badge: "1080p",
+  },
+  {
+    id: "o_KMAkaaT-M",
+    title: "onewheeling around capitol hill and Seattle waterfront",
+    category: "coast",
+    channel: "@CPRman",
+    duration: "3:59",
+  },
+  {
+    id: "ShA0nBPqF4M",
+    title: "flying and hanging out on orcas island onewheel",
+    category: "coast",
+    channel: "@CPRman",
+    duration: "1:51",
+    year: "2024",
+    badge: "4K60",
+  },
+  {
+    id: "mZmOH5Sz8Xc",
+    title: "White Lightning Jade, a top-tier material renowned for its superior hardness and sharpness",
+    category: "rock",
+    channel: "@CPRman",
+    duration: "1:19",
+    note: "1,400 views as of December 17, 2026",
+  },
+  {
+    id: "COxwqe2vMCw",
+    title: "The Master Jade Toki",
+    category: "rock",
+    channel: "@CPRman",
+    duration: "1:26",
+  },
+  {
+    id: "EjG1fW0OvnY",
+    title: "Monterey Bay Jade Festival 2026",
+    category: "rock",
+    channel: "@CPRman",
+    duration: "3:23",
+    year: "2026",
+    badge: "Vertical 4K60",
+  },
+  {
+    id: "m9EmQhedosA",
+    title: "Jade Field trip w/Christopher Riley- gemstonewood - June '24",
+    category: "rock",
+    channel: "@CPRman",
+    duration: "6:45",
+  },
+  {
+    id: "pRYtyrf9kEc",
+    title: "Pixie Dust Quartz",
+    category: "rock",
+    channel: "@CPRman",
+    duration: "1:46",
+    year: "2026",
+    badge: "8K-class vertical",
+    short: true,
+    note: "Uploaded June 3, 2026",
+  },
+  {
+    id: "MfWzbz0i2LQ",
+    title: "Civil X - The Hack",
+    category: "music",
+    channel: "@CPRman",
+    duration: "2:17",
+    year: "2013",
+    badge: "720p",
+    note: "Oldest YouTube upload · April 18, 2013",
+  },
+  {
+    id: "zpeYHUBUBmw",
+    title: "CiViLX - I Don't Know You",
+    category: "music",
+    channel: "@civilxmusic",
+    duration: "3:07",
+    year: "2016",
+    badge: "720p",
+    note: "2016 original · April 24, 2016",
+  },
+  {
+    id: "haQv-V_nw04",
+    title: "CiViLX - There Was A Time",
+    category: "music",
+    channel: "@civilxmusic",
+    duration: "4:27",
+    year: "2016",
+    badge: "1080p",
+    note: "2016 original · April 24, 2016",
+  },
+  {
+    id: "u18HcdQo6vY",
+    title: "CiViLX - I Saw You Crying",
+    category: "music",
+    channel: "@civilxmusic",
+    duration: "3:56",
+    year: "2016",
+    badge: "1080p",
+    note: "Most-viewed @civilxmusic video in the December 17, 2026 inventory · 1,500 views",
+  },
+  {
+    id: "Kw-7qKzcUOQ",
+    title: "Civil X The Ave Official Music Video",
+    category: "music",
+    channel: "@civilxmusic",
+    duration: "4:36",
+  },
+  {
+    id: "1Cd3eJVyyno",
+    title: "CiViLX - Carbon (feat. Dirty Pony) [Official Music Video]",
+    category: "music",
+    channel: "@civilxmusic",
+    duration: "4:28",
+    year: "2026",
+  },
+  {
+    id: "iVC5FBrDj6g",
+    title: "CiViLX - Drama [Official Music Video]",
+    category: "music",
+    channel: "@civilxmusic",
+    duration: "4:24",
+    year: "2026",
+    badge: "1080p24",
+    note: "November 19, 2026",
+  },
+  {
+    id: "TE0c742p9tA",
+    title: "CiViLX - Get Down On The Floor Now [Official Music Video]",
+    category: "music",
+    channel: "@civilxmusic",
+    duration: "3:19",
+    year: "2026",
+  },
+  {
+    id: "arQHFes4eZo",
+    title: "CiViLX - Life Or A Dream [Official Music Video]",
+    category: "music",
+    channel: "@civilxmusic",
+    duration: "4:29",
+    year: "2026",
+    note: "Part 4",
+  },
+  {
+    id: "OD60oG3KNlA",
+    title: "CiViLX - Father [Official Music Video]",
+    category: "music",
+    channel: "@civilxmusic",
+    duration: "4:46",
+    year: "2026",
+    badge: "1080p24",
+    note: "Part 5 · a tribute to his late father · December 2, 2026",
+  },
+  {
+    id: "Igkz2H2ocvA",
+    title: "CiViLX - I Don't Know You (Official Music Video Remake)",
+    category: "music",
+    channel: "@civilxmusic",
+    duration: "3:10",
+    year: "2026",
+    note: "2026 remake",
+  },
+  {
+    id: "qCb0JMSBlSI",
+    title: "CiViLX - There Was A Time [Official Music Video Remake]",
+    category: "music",
+    channel: "@civilxmusic",
+    duration: "4:27",
+    year: "2026",
+    badge: "1080p30",
+    note: "2026 remake · December 17, 2026",
+  },
+];
+
+export const storyArc: { videoId: string; kicker: string }[] = [
+  { videoId: "MfWzbz0i2LQ", kicker: "2013 · oldest upload" },
+  { videoId: "zpeYHUBUBmw", kicker: "April 24, 2016 · original" },
+  { videoId: "haQv-V_nw04", kicker: "April 24, 2016 · original" },
+  { videoId: "Igkz2H2ocvA", kicker: "2026 remake" },
+  { videoId: "qCb0JMSBlSI", kicker: "2026 remake · December 17" },
+  { videoId: "arQHFes4eZo", kicker: "2026 · part 4" },
+  { videoId: "OD60oG3KNlA", kicker: "2026 · part 5" },
+  { videoId: "1Cd3eJVyyno", kicker: "2026 · with Dirty Pony" },
+  { videoId: "iVC5FBrDj6g", kicker: "2026 · November 19" },
+  { videoId: "TE0c742p9tA", kicker: "2026" },
+  { videoId: "Kw-7qKzcUOQ", kicker: "Official music video" },
+  { videoId: "u18HcdQo6vY", kicker: "September 2, 2016" },
+];
+
+export const playlists = [
+  "CiViLX - Rum N Ass (12)",
+  "CiVilX - Winged Things (15)",
+  "CiViLX Music Videos (12)",
+  "CiViLX - Singles (7)",
+  "CiViLX - Theory (15)",
+  "CiViLX - The System (12)",
+  "CiViLX - My Psychosis (15)",
+  "CiViLX - Cash For Gold (16)",
+  "CiViLX - Games (13)",
+  "CiViLX - I Lust I Need I Want I Bleed (14)",
+];
+
+export const cprcadeFeatures = [
+  {
+    name: "The interface",
+    text: "A multiplayer gaming interface he created and led. The 2020 resume calls it the first one ever named CPRcade. He calls it his pride.",
+  },
+  {
+    name: "MiniTeXt",
+    text: "Menu name: MiniTeXt Friendly Chat. The archive says MiniTeXt is basically a small version of NotePad.",
+  },
+  {
+    name: "Server Finder",
+    text: "Listed by name on the CPRcade menus, beside the arcade, the radio, and the chat.",
+  },
+  {
+    name: "CPR Radio",
+    text: "The archive describes CPRadio as an internet streaming MP3 radio station, reached from a pull-down menu inside CPRcade.",
+  },
+  {
+    name: "File Friend",
+    text: "Drag-and-drop file email, listed with the other tools on the CPRcade pages.",
+  },
+];
+
+export const hotmods = [
+  "SubSpace Plasma Pack",
+  "HalfLife Skins Pack",
+  "Tribes HV Crosshair",
+  "TAK Combat Pack",
+  "CPR Tribes Maps",
+  "StarCraft Map Pack",
+];
+
+export const dvds: {
+  n: string;
+  title: string;
+  added?: string;
+  description?: string;
+  note?: string;
+  href: string;
+}[] = [
+  {
+    n: "01",
+    title: "SkiSurfing 2003 Freestyle Jetski DVD",
+    added: "Wednesday 28 January, 2004",
+    description:
+      "All the video included on the SkiSurfing site mostly in higher resolution as well as trick clips and a 2003 Still Image Slideshow. This includes: The Dreamer Day @ The Beach JetFest 2003 Magnuson Park Trick Videos My First Freestyle And much much more!",
+    note: "In February 2004 it was also listed as “Free SkiSurfing 2003 Freestyle Jetski DVD,” with the line “You pay shipping only!”",
+    href: "https://web.archive.org/web/20050301095235/http://www.skisurfing.com/catalog/product_info.php/products_id/176",
+  },
+  {
+    n: "02",
+    title: "SkiSurfing v2.0 2004 Jetski DVD",
+    added: "Sunday 09 January, 2005",
+    description:
+      "All the 2004 videos included on the SkiSurfing site mostly in higher resolution as well as a 2004 Still Image Surf Slideshow. This includes: Magnuson Snohomish River Run Benecia Night Racing Richland Racing Scooteney Freestyle and Racing Scooteney Fun Stuff And much much more!",
+    note: "Retail bulk options were offered, in lots of 20 or 40 DVDs. Prices were not in the recovered extract.",
+    href: "https://web.archive.org/web/20060615172329/http://www.skisurfing.com/catalog2/product_info.php/cPath/34/products_id/225",
+  },
+  {
+    n: "03",
+    title: "SkiSurfing v3.0 Waterproof - Real People Real Surf",
+    added: "Tuesday 19 July, 2005",
+    description:
+      "60 minutes of Real People in Real Surf filmed right here in the great North West. 2 days of beach freeriding near Seaside Oregon, and Long Beach Washington. This is a great video to watch for those people trying to learn to ride in surf. Lots of slow motion action as well as all the entry and exits so you can really see how the action works!",
+    note: "The product page lists high-resolution video with Dolby surround sound.",
+    href: "https://web.archive.org/web/20060615172335/http://www.skisurfing.com/catalog2/product_info.php/cPath/34/products_id/228",
+  },
+  {
+    n: "04",
+    title: "SkiSurfing v4 The Breakers - Sand, Salt, Sun, and Surf",
+    added: "Tuesday 13 September, 2005",
+    description:
+      "Over an hour of viewable content. 35 minute Breakers movie, + a 10 minute movie called Splash, and seperate bloopers make this a great action DVD. Most of the action is in the form of big airs, and uber surf rides. Plus a 411 picture surf gallery w/music.",
+    href: "https://web.archive.org/web/20060615172322/http://www.skisurfing.com/catalog2/product_info.php/cPath/34/products_id/229",
+  },
+];
+
+export const trickNames = [
+  "180° Tailstand",
+  "CSub",
+  "Hood Wave",
+  "SkiSurfing",
+  "Submerging (Subs!)",
+  "TableTop",
+  "Tailspin",
+  "Wife Soaker",
+  "Bulldog",
+];
+
+export const videoPlaces = [
+  "Lake Sammamish 5-10-03",
+  "Coulon Park Renton 3-30-03",
+  "Green Peter Lake 3-23-03",
+  "Paco's Wreck 3-23-03",
+  "Oregon Trip 3-15-03",
+  "Magnuson Park 2-27-03",
+  "Magnuson Park 2-22-03",
+];
+
+export const heroJumps = [
+  { href: "#timeline", label: "Timeline, 1984–2026" },
+  { href: "#archive", label: "Career archive & resume timeline" },
+  { href: "#cprextreme", label: "CPR Extreme" },
+  { href: "#cprcade", label: "CPRcade & HotMods" },
+  { href: "#films", label: "JetSkiNews & SkiSurfing" },
+  { href: "#civilx", label: "CiViLX" },
+  { href: "#stones", label: "Gemstones & ECHOES" },
+  { href: "#gallery", label: "Video gallery" },
+  { href: "#reel", label: "The hour, production tracker" },
+  { href: "#ch03-master", label: "Chapter 3 Taking Flight master" },
+];
+
+export const nav = [
+  { href: "#timeline", label: "Timeline" },
+  { href: "#archive", label: "Archive" },
+  { href: "#works", label: "Works" },
+  { href: "#gallery", label: "Gallery" },
+  { href: "#reel", label: "Reel" },
+];
+
+export const heroStats = [
+  { value: "260+", label: "Websites, portals, and communities" },
+  { value: "186", label: "Motorcycles owned over a lifetime" },
+  { value: "20,000", label: "Pages on JetSkiNews.com" },
+  { value: "4", label: "SkiSurfing DVDs, sold in 50+ countries" },
+  { value: "~130", label: "Published CiViLX tracks" },
+  { value: "141", label: "Flying videos on @CPRman" },
+];
+
+export const companyArchives: ArchiveLink[] = [
+  {
+    label: "Resume · January 20, 1998",
+    href: "https://web.archive.org/web/19980120044625/http://www.cprinternational.com:80/resume.html",
+  },
+  {
+    label: "Resume 10/97 · May 23, 1998",
+    href: "https://web.archive.org/web/19980523132937/http://www.cprinternational.com:80/resume.html",
+  },
+  {
+    label: "seasmo.com · June 29, 2017",
+    href: "https://web.archive.org/web/20170629135306/http://www.seasmo.com/",
+  },
+  {
+    label: "SEASMO about · April 7, 2019",
+    href: "https://web.archive.org/web/20190407030611/http://www.seasmo.com/about/",
+  },
+  {
+    label: "Christopher Computing · January 27, 2021",
+    href: "https://web.archive.org/web/20210127122721/https://www.christophercomputing.com/",
+  },
+  {
+    label: "Biziful · February 10, 2015",
+    href: "https://web.archive.org/web/20150210214626/http://www.biziful.com/",
+  },
+  {
+    label: "civilxmusic.com · January 10, 2015",
+    href: "https://web.archive.org/web/20150110043822/http://www.civilxmusic.com/",
+  },
+];
+
+export const cprcadeArchives: ArchiveLink[] = [
+  {
+    label: "August 17, 2000 · “Come have some fun!”",
+    href: "https://web.archive.org/web/20000817093201/http://www.cprextreme.com/cprcade/",
+  },
+  {
+    label: "August 31, 2000 · help and features",
+    href: "https://web.archive.org/web/20000831192905/http://www.cprextreme.com/cprcade/help.html",
+  },
+  {
+    label: "October 10, 1999 · earliest archived CPRcade page",
+    href: "https://web.archive.org/web/19991010020531/http://www.cprextreme.com/cprcade/bugreport.html",
+  },
+  {
+    label: "June 4, 2002 · relaunch page",
+    href: "https://web.archive.org/web/20020604054406/http://www.cprextreme.com/cprcade/",
+  },
+  {
+    label: "October 16, 2002 · cprin.com mirror",
+    href: "https://web.archive.org/web/20021016164828/http://www.cprin.com/cprcade/",
+  },
+  {
+    label: "April 6, 2002 · cprcade.com frameset",
+    href: "https://web.archive.org/web/20020406223839/http://www.cprcade.com/",
+  },
+  {
+    label: "October 16, 2002 · cprcade.com frameset",
+    href: "https://web.archive.org/web/20021016142835/http://www.cprcade.com/",
+  },
+];
+
+export const hotmodsArchives: ArchiveLink[] = [
+  {
+    label: "October 5, 2001 · HotMods.com",
+    href: "https://web.archive.org/web/20011005142951/http://www.hotmods.com/",
+  },
+  {
+    label: "October 5, 2001 · add-ons catalog",
+    href: "https://web.archive.org/web/20011005185334/http://www.hotmods.com:80/addons.html",
+  },
+];
+
+export const filmArchives: ArchiveLink[] = [
+  {
+    label: "SkiSurfing.com · June 5, 2002",
+    href: "https://web.archive.org/web/20020605005456/http://www.skisurfing.com/",
+  },
+  {
+    label: "About SkiSurfing · April 17, 2003",
+    href: "https://web.archive.org/web/20030417050149/http://www.skisurfing.com/about.php",
+  },
+  {
+    label: "Rider profile · Christopher Riley (CPRman) · May 22, 2003",
+    href: "https://web.archive.org/web/20030522035808/http://www.skisurfing.com/profile_christopher_riley.php",
+  },
+  {
+    label: "Freestyle sponsors · September 24, 2004",
+    href: "https://web.archive.org/web/20040924143124/http://www.skisurfing.com:80/sponsor.php",
+  },
+  {
+    label: "Video archives · May 16, 2003",
+    href: "https://web.archive.org/web/20030516182037/http://www.skisurfing.com/video.php",
+  },
+  {
+    label: "Catalog · June 15, 2006 · “Global shipping for DVDs!”",
+    href: "https://web.archive.org/web/20060615165917/http://www.skisurfing.com/catalog2/index.php",
+  },
+  {
+    label: "Bestsellers snapshot · November 5, 2006",
+    href: "https://web.archive.org/web/20061105155725/http://www.skisurfing.com/catalog2/products_new.php",
+  },
+  {
+    label: "JetSkiNews.com · July 18, 2003",
+    href: "https://web.archive.org/web/20030718190955/http://www.jetskinews.com/",
+  },
+  {
+    label: "JetSkiNews.com · August 1, 2003",
+    href: "https://web.archive.org/web/20030801235433/http://jetskinews.com/",
+  },
+  {
+    label: "JetSkiNews.com · November 21, 2003",
+    href: "https://web.archive.org/web/20031121175759/http://www.jetskinews.com/",
+  },
+  {
+    label: "JetSkiNews.com · October 6, 2007",
+    href: "https://web.archive.org/web/20071006212353/http://www.jetskinews.com/",
+  },
+  {
+    label: "JetSkiNews.com · October 12, 2007 · 13,115 registered users",
+    href: "https://web.archive.org/web/20071012055052/http://www.jetskinews.com/index.php",
+  },
+  {
+    label: "CPRman user profile · January 31, 2004",
+    href: "https://web.archive.org/web/20040131190637/http://www.jetskinews.com/user.php?op=userinfo&uname=CPRman",
+  },
+];
+
+export function videoById(id: string): GalleryVideo {
+  const found = videos.find((video) => video.id === id);
+  if (!found) throw new Error(`Missing video ${id}`);
+  return found;
+}
+
+export const storyTracks = storyArc.map((item) => ({
+  ...videoById(item.videoId),
+  kicker: item.kicker,
+}));
