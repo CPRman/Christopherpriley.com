@@ -71,7 +71,7 @@ export function Hero() {
             websites, games, and films. These pages open the book the way a sketchbook opens: weather, color, and the
             work, with the longer story waiting if you want it.
           </p>
-          <div className="mt-6 flex flex-col gap-3 sm:flex-row">
+          <div className="hero-ctas mt-6 flex flex-col gap-3 sm:flex-row">
             <a
               href="#story"
               className="inline-flex min-h-12 items-center justify-center rounded-full bg-hot px-6 text-sm font-semibold text-ivory"
