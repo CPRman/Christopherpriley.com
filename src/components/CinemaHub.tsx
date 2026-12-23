@@ -33,8 +33,8 @@ export function CinemaHub({ onPlay }: { onPlay: (video: Playable) => void }) {
         Playable CiViLX hub
       </h2>
       <p className="mt-4 max-w-3xl text-lg leading-relaxed text-muted">
-        About 130 published CiViLX tracks, distributed through Symphonic. Stream the artist page, then open the story
-        videos and @CPRman action films.
+        Stream the CiViLX artist page, then open the story videos and @CPRman action films. The System and I Made This
+        sit in the published catalog beside the 2026 remakes.
       </p>
 
       <div className="mt-8 grid gap-6 lg:grid-cols-[minmax(0,1.05fr)_minmax(18rem,0.95fr)]">

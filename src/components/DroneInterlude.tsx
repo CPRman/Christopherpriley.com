@@ -5,7 +5,7 @@ import { Marquee } from "./Marquee";
 
 export function DroneInterlude() {
   return (
-    <section id="drone-reel" className="relative isolate overflow-hidden" aria-labelledby="drone-title">
+    <section id="aviation" className="relative isolate overflow-hidden" aria-labelledby="drone-title">
       <div className="absolute inset-0">
         <LoopVideo
           src={videoLoops.drone.file}
@@ -21,9 +21,8 @@ export function DroneInterlude() {
           Drone / Aviation / Film
         </h2>
         <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted">
-          141 flying videos and 119 drone films on @CPRman, from Cessna 150M beach-airport landings to 8K60 Hawaii and
-          July 4 pieces. Captain Christopher flies the San Juans, Mt. Baker, Copalis Beach, and the Cascades. Drone Life
-          takes the same eye higher.
+          Captain Christopher flies the San Juans, Mt. Baker, Copalis Beach, and the Cascades. Drone Life takes the same
+          eye higher, from Northwest weather to later Hawaii trips. The longer catalog counts wait in the gallery notes.
         </p>
       </div>
       <Marquee

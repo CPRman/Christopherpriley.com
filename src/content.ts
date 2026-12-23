@@ -344,11 +344,11 @@ export const timeline: TimelineEntry[] = [
   {
     id: "motorcycles",
     years: "Lifetime",
-    title: "186 motorcycles",
+    title: "A lifetime of riding",
     place: "A lifetime of riding",
     disciplines: ["aviation"],
-    summary: "Christopher has owned 186 motorcycles, 4 Corvettes, 2 Porsches, and several big boats.",
-    details: ["A garage and dock legacy kept with the outdoor record: 186 motorcycles, 4 Corvettes, 2 Porsches, and several big boats."],
+    summary: "Motorcycles, cars, boats, scooters, and long seasons of riding sit beside the trails and coast films.",
+    details: ["A recovered garage and dock inventory is kept with the outdoor record for visitors who open this chapter."],
   },
   {
     id: "coast",
@@ -864,32 +864,17 @@ export const heroJumps = [
 ];
 
 export const nav = [
-  { href: "#stats", label: "Stats" },
+  { href: "#murals", label: "Murals" },
   { href: "#story", label: "Story" },
-  { href: "#gaming", label: "Gaming" },
-  { href: "#ride", label: "Ride" },
+  { href: "#universe", label: "Universe" },
+  { href: "#games", label: "Games" },
+  { href: "#ai-lab", label: "AI Lab" },
   { href: "#vault", label: "Vault" },
   { href: "#gallery", label: "Gallery" },
   { href: "#cinema", label: "Cinema" },
   { href: "#father", label: "Father" },
-  { href: "#links", label: "Links" },
+  { href: "#reel", label: "Reel" },
 ];
-
-export const lifetimeStats = [
-  { value: "35+", label: "Years building" },
-  { value: "260+", label: "Websites" },
-  { value: "3rd", label: "Largest gaming news site in the world — CPR Extreme" },
-  { value: "20,000", label: "Pages & $60k sale — JetSkiNews.com" },
-  { value: "3×", label: "Regional freestyle champion jetskier" },
-  { value: "4", label: "DVDs in 50+ countries — SkiSurfing" },
-  { value: "186", label: "Motorcycles" },
-  { value: "4", label: "Corvettes" },
-  { value: "2", label: "Porsches" },
-  { value: "Boats", label: "Several big boats" },
-  { value: "~130", label: "Published CiViLX tracks" },
-];
-
-export const heroStats = lifetimeStats;
 
 export const companyArchives: ArchiveLink[] = [
   {

@@ -1,8 +1,8 @@
-# Christopher Riley — Living Biography
+# Christopher Riley — 2026 Graffiti Universe
 
-A maximalist living biography for Christopher P. Riley of Seattle, originally of Cupertino.
+A busy, layers-on-layers living biography for Christopher P. Riley. The 2026 chrome/neon murals lead the page. Recovered 1998–2003 originals stay in flip cards and the Originals Vault. Deeper milestones sit behind tap-to-expand cards.
 
-Every date, title, statistic, quote, and outbound URL on the site is taken from his January 1998 CPR International resume, Resume 10/97, the 2019 and 2020 resumes, his own account, Wayback Machine captures, a YouTube inventory dated December 17, 2026, later recovered milestones supplied for this site, the Chapter 3 full native 4K60 master production record, and the verified media pack. Do not add phone numbers, email addresses, home addresses, or facts that are not in those sources.
+Public facts come from recovered resumes, Christopher’s own account, Wayback Machine captures, a YouTube inventory dated December 17, 2026, the verified media pack, and the December 23, 2026 master biography handoff. Do not add phone numbers, email addresses, home addresses, mining-claim coordinates, or unpublished third-party research.
 
 ```bash
 npm install

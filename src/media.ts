@@ -10,7 +10,11 @@ export const publicLinks = {
   youtube_cprman: "https://www.youtube.com/@CPRman",
   youtube_civilx: "https://www.youtube.com/@civilxmusic",
   github: "https://github.com/CPRman",
+  gem_stone_wood: "https://gemstonewood.com",
   gem_stone_wood_facebook: "https://www.facebook.com/gemstonewoodcom",
+  civilx_facebook: "https://www.facebook.com/DJCiViLX/",
+  bases: "https://bases.site",
+  echoes: "https://echoesracing.com",
 } as const;
 
 export const sameAs = [
@@ -23,6 +27,10 @@ export const sameAs = [
   "https://www.youtube.com/@civilxmusic",
   "https://github.com/CPRman",
   "https://www.facebook.com/gemstonewoodcom",
+  "https://gemstonewood.com",
+  "https://www.facebook.com/DJCiViLX/",
+  "https://bases.site",
+  "https://echoesracing.com",
 ] as const;
 
 export const civilxStoryVideos = [

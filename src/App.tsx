@@ -10,12 +10,14 @@ import { Gallery } from "./components/Gallery";
 import { GraffitiVault } from "./components/GraffitiVault";
 import { Header } from "./components/Header";
 import { Hero } from "./components/Hero";
+import { ParticleField } from "./components/ParticleField";
 import { PhotoGallery } from "./components/PhotoGallery";
 import { Player } from "./components/Player";
+import { ProjectUniverse } from "./components/ProjectUniverse";
 import { PublicLinks } from "./components/PublicLinks";
 import { Reel } from "./components/Reel";
-import { StatsStrip } from "./components/StatsStrip";
 import { Timeline } from "./components/Timeline";
+import { WheatpasteWall } from "./components/WheatpasteWall";
 import { Works } from "./components/Works";
 
 export default function App() {
@@ -36,11 +38,14 @@ export default function App() {
       <a className="skip-link" href="#content">
         Skip to content
       </a>
+      <ParticleField />
+      <div className="grain" aria-hidden="true" />
       <Header />
       <main id="content">
         <Hero />
-        <StatsStrip />
+        <WheatpasteWall />
         <Biography />
+        <ProjectUniverse />
         <Works onPlay={setVideo} />
         <DroneInterlude />
         <PhotoGallery />

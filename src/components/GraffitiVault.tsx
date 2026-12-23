@@ -25,13 +25,13 @@ export function GraffitiVault() {
   return (
     <section id="vault" className="band spray" aria-labelledby="vault-title">
       <div className="mx-auto max-w-7xl px-4 py-16 md:px-8 md:py-24">
-        <Eyebrow index="07">1998–2003</Eyebrow>
+        <Eyebrow index="07">1998–2003 Originals Vault</Eyebrow>
         <h2 id="vault-title" className="display mt-4 max-w-4xl text-5xl md:text-7xl">
-          Graffiti Wall & Logo Vault
+          1998–2003 Originals Vault
         </h2>
         <p className="mt-4 max-w-3xl text-lg leading-relaxed text-muted">
-          All 57 recovered originals from cprinternational.com/sitepix.html and cprin.com/graphics/. Animated GIFs stay
-          live. Tap any piece to inspect it.
+          The authentic recovered logos, banners, and animated GIFs live here in a framed vault. The main page leads with
+          the 2026 murals. Tap any original to inspect it.
         </p>
         <div role="toolbar" aria-label="Filter the vault" className="mt-8 flex flex-wrap gap-2">
           {filters.map((item) => {
