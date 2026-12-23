@@ -12,78 +12,63 @@ export function PaintDivider({ kind, flip = false }: { kind: DividerKind; flip?:
 
 function TornEdge() {
   return (
-    <svg viewBox="0 0 1440 92" preserveAspectRatio="none" className="paint-divider-svg">
+    <svg viewBox="0 0 1440 110" preserveAspectRatio="none" className="paint-divider-svg">
       <path
-        fill="#120814"
-        d="M0 28c48 18 86-10 132-4 52 7 78 28 128 22 46-6 70-30 118-24 54 7 78 32 130 26 50-6 74-34 126-28 48 6 76 30 124 24 50-6 78-32 128-26 46 6 74 28 122 22 50-6 76-30 126-22 42 6 78 24 126 18 40-6 78-22 120-16 28 4 52 14 80 12V92H0Z"
+        fill="#efe4cf"
+        d="M0 28c18-16 34 10 52-4 16-14 28 18 50 2 20-16 30 14 54-2 18-12 36 20 58 4 22-16 28 12 52-4 16-12 40 18 62 0 18-14 34 16 56-2 20-16 32 14 54 0 18-12 38 18 60 2 16-14 34 12 56-4 20-16 28 16 52 0 18-14 36 14 58-2 20-16 30 16 54 2 18-12 38 18 60 0 16-14 34 14 56-2 22-16 28 12 52-4 18-12 40 18 62 2 16-14 32 12 54-4 20-16 30 16 52 0 18-12 36 14 58-2 18-14 28 12 40-2v82H0Z"
       />
       <path
-        fill="#1a1024"
-        d="M0 46c62 16 98-12 150-6 58 7 84 26 140 18 50-7 78-28 128-20 54 8 80 30 132 22 48-7 76-28 126-20 52 8 78 28 128 20 48-7 76-26 126-18 50 8 78 26 128 18 46-7 74-24 122-16 42 6 80 20 122 14 28-4 50-12 78-10V92H0Z"
+        fill="#2a1630"
+        d="M0 46c22-10 40 16 64 2 18-12 34 14 56-2 20-14 28 16 52 2 18-12 38 16 60 0 16-12 36 18 58 2 20-14 30 12 52-2 18-10 40 16 62 0 16-12 34 14 56-2 22-14 28 14 52 0 18-12 36 16 58 2 20-14 32 12 54-2 16-10 38 16 60 2 18-12 34 14 56-2 20-14 28 12 52 0 18-12 40 16 62 2 16-12 32 14 54-2 22-14 30 12 46 0v64H0Z"
       />
       <path
         fill="none"
         stroke="#ffd166"
-        strokeOpacity="0.45"
-        strokeWidth="1.6"
-        d="M0 34c54 14 92-8 140-2 56 7 82 24 136 16 48-7 74-26 124-18 52 8 78 26 128 18 46-7 74-24 124-16 50 8 76 24 126 16 46-7 74-22 122-14 42 6 80 18 120 12"
-      />
-      <path
-        fill="#ff2d6a"
-        fillOpacity="0.18"
-        d="M0 58c70 10 110-8 164-2 60 7 90 18 148 12 52-6 80-16 130-10 54 7 82 16 134 10 48-6 76-14 126-8 52 6 80 14 130 8 48-6 76-12 126-6 44 5 78 12 122 8 30-3 54-8 80-6V92H0Z"
+        strokeOpacity="0.55"
+        strokeWidth="2"
+        d="M0 40c22-12 40 14 64 0 18-12 34 16 56 0 20-14 28 14 52 0 18-12 38 16 60 0 16-12 36 16 58 0 20-14 30 14 52 0 18-12 40 16 62 2 16-12 34 14 56 0 22-14 28 12 52-2 18-12 36 16 58 2 20-14 32 14 54 0 16-12 38 16 60 2 18-12 34 12 56-2 20-14 28 14 52 0 18-12 40 16 62 2 16-12 32 12 54-2 22-14 30 14 46 0"
       />
     </svg>
   );
 }
 
+const DRIPS = [
+  { left: "3%", color: "#3df0ff", height: 58, width: 16 },
+  { left: "9%", color: "#ff2d6a", height: 42, width: 13 },
+  { left: "15%", color: "#b650ff", height: 74, width: 18 },
+  { left: "22%", color: "#ffd166", height: 50, width: 14 },
+  { left: "28%", color: "#3df0ff", height: 66, width: 17 },
+  { left: "35%", color: "#ff2d6a", height: 46, width: 13 },
+  { left: "41%", color: "#b650ff", height: 80, width: 19 },
+  { left: "48%", color: "#b6ff3b", height: 54, width: 14 },
+  { left: "54%", color: "#3df0ff", height: 70, width: 17 },
+  { left: "61%", color: "#ffd166", height: 40, width: 12 },
+  { left: "67%", color: "#ff2d6a", height: 76, width: 18 },
+  { left: "74%", color: "#b650ff", height: 48, width: 14 },
+  { left: "80%", color: "#3df0ff", height: 64, width: 16 },
+  { left: "86%", color: "#ffd166", height: 44, width: 13 },
+  { left: "92%", color: "#ff2d6a", height: 72, width: 18 },
+  { left: "97%", color: "#b650ff", height: 52, width: 14 },
+];
+
 function DripCurtain() {
   return (
-    <svg viewBox="0 0 1440 110" preserveAspectRatio="none" className="paint-divider-svg">
-      <path fill="#0c0a12" d="M0 0h1440v28c-80 10-140-8-220 2-90 12-150 28-240 18-86-10-140-26-230-16-88 10-146 28-236 18-84-10-140-26-230-16C196 44 140 28 70 36 40 40 18 46 0 42Z" />
-      <path
-        fill="#3df0ff"
-        fillOpacity="0.55"
-        d="M86 24c0 18 4 46 2 62 8-8 10-28 8-46 6 22 4 48 10 64 4-18 2-40 6-58 4 20 2 42 8 58 6-16 4-38 8-56"
-      />
-      <path
-        fill="#ff2d6a"
-        fillOpacity="0.62"
-        d="M248 22c2 22-2 50 4 70 8-14 6-40 10-60 4 24 0 50 8 68 6-16 4-42 8-62 4 22 2 46 8 64"
-      />
-      <path
-        fill="#b650ff"
-        fillOpacity="0.58"
-        d="M430 20c0 26 6 52 2 74 8-12 8-38 12-58 4 24 2 50 8 68 6-18 4-44 8-64 4 22 2 46 8 64"
-      />
-      <path
-        fill="#ffd166"
-        fillOpacity="0.5"
-        d="M612 26c2 20-2 46 4 66 8-14 6-38 10-58 4 22 2 46 8 64 6-16 4-40 8-58 4 20 2 42 8 58"
-      />
-      <path
-        fill="#3df0ff"
-        fillOpacity="0.5"
-        d="M804 22c0 24 6 50 2 72 8-12 8-36 12-56 4 22 2 48 8 66 6-16 4-42 8-62 4 20 2 44 8 62"
-      />
-      <path
-        fill="#ff2d6a"
-        fillOpacity="0.55"
-        d="M996 24c2 22-2 48 4 68 8-14 6-40 10-60 4 24 0 50 8 68 6-16 4-42 8-62 4 22 2 46 8 64"
-      />
-      <path
-        fill="#b6ff3b"
-        fillOpacity="0.42"
-        d="M1188 20c0 26 6 52 2 74 8-12 8-38 12-58 4 24 2 50 8 68 6-18 4-44 8-64 4 22 2 46 8 64"
-      />
-      <path
-        fill="none"
-        stroke="#fff6ea"
-        strokeOpacity="0.22"
-        strokeWidth="2"
-        d="M0 18c120 16 220-10 340 2 130 14 230 28 360 16 140-14 240-30 370-16 120 12 230 24 370 8"
-      />
-    </svg>
+    <div className="drip-curtain">
+      <div className="drip-lip" />
+      {DRIPS.map((drip) => (
+        <span
+          key={`${drip.left}-${drip.color}`}
+          className="paint-drip"
+          style={{
+            left: drip.left,
+            width: drip.width,
+            height: drip.height,
+            background: drip.color,
+            boxShadow: `0 0 12px ${drip.color}`,
+          }}
+        />
+      ))}
+    </div>
   );
 }
 

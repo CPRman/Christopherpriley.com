@@ -56,7 +56,7 @@ export function Hero() {
         </figure>
       </div>
 
-      <div className="relative mx-auto flex min-h-[100svh] max-w-7xl flex-col justify-end px-4 pb-10 pt-28 md:px-8 md:pb-14">
+      <div className="relative mx-auto flex min-h-[100svh] max-w-7xl flex-col justify-end px-4 pb-16 pt-28 md:px-8 md:pb-14">
         <div className="hud-frame copy-scrim max-w-3xl p-5 md:p-8">
           <SprayCrown className="mb-2" />
           <p className="marker text-xl text-gold md:text-2xl">Living visual prologue · Pacific Northwest</p>

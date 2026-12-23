@@ -31,6 +31,7 @@ body {
   min-height: 100svh;
   max-width: 100%;
   overflow-x: clip;
+  padding-bottom: 4.5rem;
   background:
     radial-gradient(1200px 600px at 10% -10%, rgba(255, 45, 106, 0.18), transparent 55%),
     radial-gradient(900px 500px at 100% 8%, rgba(61, 240, 255, 0.12), transparent 50%),
@@ -674,11 +675,11 @@ footer {
 }
 
 .art-portal-portal .art-portal-base {
-  opacity: 0.58;
+  opacity: 0.68;
 }
 
 .art-portal-portal .art-portal-blend {
-  opacity: 0.62;
+  opacity: 0.72;
 }
 
 .art-portal-scrim {
@@ -699,22 +700,65 @@ footer {
 
 .paint-divider {
   position: relative;
-  z-index: 4;
+  z-index: 6;
   display: block;
   width: 100%;
-  margin: -1.4rem 0 -1.6rem;
+  margin: -0.4rem 0 -0.6rem;
   line-height: 0;
-  overflow: hidden;
+  overflow: visible;
 }
 
 .paint-divider-svg {
   display: block;
   width: 100%;
-  height: 4.6rem;
+  height: 5.4rem;
 }
 
-.paint-divider-drip .paint-divider-svg {
-  height: 5.4rem;
+.paint-divider-drip {
+  height: 6.8rem;
+}
+
+.paint-divider-torn .paint-divider-svg {
+  height: 5.8rem;
+}
+
+.drip-curtain {
+  position: relative;
+  height: 6.8rem;
+  overflow: visible;
+}
+
+.drip-lip {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 1.15rem;
+  background:
+    linear-gradient(180deg, rgba(12, 10, 18, 0.2), #120814),
+    #120814;
+  border-bottom: 3px solid rgba(255, 45, 106, 0.35);
+  box-shadow: 0 8px 18px rgba(61, 240, 255, 0.12);
+}
+
+.paint-drip {
+  position: absolute;
+  top: 0.85rem;
+  display: block;
+  border-radius: 0 0 999px 999px;
+  transform: translateX(-50%);
+  opacity: 0.92;
+}
+
+.paint-drip::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -0.28rem;
+  width: 70%;
+  height: 0.55rem;
+  border-radius: 999px;
+  background: inherit;
+  transform: translateX(-50%);
+  filter: blur(0.2px);
 }
 
 .paint-divider.is-flipped {
@@ -961,10 +1005,22 @@ footer {
 
 html.uv-mode body {
   background:
-    radial-gradient(900px 520px at 12% -8%, rgba(182, 80, 255, 0.28), transparent 55%),
-    radial-gradient(800px 480px at 100% 0%, rgba(61, 240, 255, 0.16), transparent 50%),
-    radial-gradient(700px 420px at 70% 100%, rgba(80, 255, 170, 0.12), transparent 48%),
-    #05030c;
+    radial-gradient(900px 520px at 12% -8%, rgba(182, 80, 255, 0.42), transparent 55%),
+    radial-gradient(800px 480px at 100% 0%, rgba(61, 240, 255, 0.24), transparent 50%),
+    radial-gradient(700px 420px at 70% 100%, rgba(80, 255, 170, 0.2), transparent 48%),
+    #070214;
+}
+
+html.uv-mode::before {
+  content: "";
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 52;
+  background:
+    radial-gradient(circle at 20% 10%, rgba(182, 80, 255, 0.16), transparent 36%),
+    radial-gradient(circle at 80% 80%, rgba(80, 255, 170, 0.1), transparent 34%);
+  mix-blend-mode: screen;
 }
 
 html.uv-mode .plate,
@@ -972,11 +1028,18 @@ html.uv-mode .hud-frame,
 html.uv-mode .hud-card,
 html.uv-mode .copy-scrim,
 html.uv-mode .dig-deeper {
-  border-color: rgba(182, 80, 255, 0.45);
+  border-color: rgba(182, 80, 255, 0.75);
   box-shadow:
-    0 0 0 1px rgba(80, 255, 170, 0.18),
-    0 0 28px rgba(182, 80, 255, 0.22),
+    0 0 0 1px rgba(80, 255, 170, 0.38),
+    0 0 34px rgba(182, 80, 255, 0.38),
+    0 0 18px rgba(80, 255, 170, 0.18),
     0 18px 40px rgba(0, 0, 0, 0.35);
+}
+
+html.uv-mode .polaroid,
+html.uv-mode .chromatic-frame,
+html.uv-mode .wheatpaste-card img {
+  box-shadow: 0 0 22px rgba(80, 255, 170, 0.35), 0 0 28px rgba(182, 80, 255, 0.28);
 }
 
 html.uv-mode .uv-quartz {
@@ -1001,10 +1064,21 @@ html.uv-mode .chapter-mobile-kicker {
 
 @media (max-width: 720px) {
   .chrome-seal {
-    top: 5.4rem;
+    top: auto;
+    bottom: 7.5rem;
     right: 0.55rem;
-    width: 4.4rem;
-    height: 4.4rem;
+    width: 4.1rem;
+    height: 4.1rem;
+  }
+
+  .hero-stage .chrome-seal {
+    top: 5.1rem;
+    bottom: auto;
+  }
+
+  #cinema .display {
+    padding-right: 0.2rem;
+    font-size: clamp(2.6rem, 13vw, 3.4rem);
   }
 
   .corner-crop {
@@ -1013,12 +1087,46 @@ html.uv-mode .chapter-mobile-kicker {
   }
 
   .paint-divider-svg {
-    height: 3.4rem;
+    height: 4.2rem;
+  }
+
+  .paint-divider-drip {
+    height: 5.4rem;
   }
 
   .studio-pill {
     right: 0.55rem;
     bottom: 0.55rem;
+  }
+
+  .art-portal-portal .art-portal-base {
+    opacity: 0.88;
+  }
+
+  .art-portal-portal .art-portal-blend {
+    opacity: 0.8;
+  }
+
+  .hero-stage .cinema-vignette {
+    background:
+      radial-gradient(ellipse at center, transparent 28%, rgba(7, 6, 12, 0.35) 72%, rgba(7, 6, 12, 0.78) 100%),
+      linear-gradient(180deg, rgba(7, 6, 12, 0.12), rgba(7, 6, 12, 0.22) 34%, rgba(7, 6, 12, 0.78));
+  }
+
+  .hero-stage .hud-frame {
+    background: rgba(7, 6, 12, 0.7);
+  }
+
+  .hero-stage .relative.mx-auto {
+    padding-bottom: 5.5rem;
+  }
+
+  .drip-curtain {
+    height: 5.4rem;
+  }
+
+  .paint-drip {
+    width: 11px !important;
   }
 }
 

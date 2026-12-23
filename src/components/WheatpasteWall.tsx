@@ -17,7 +17,7 @@ export function WheatpasteWall() {
         <h2 id="murals-title" className="display mt-2 max-w-4xl text-5xl md:text-7xl">
           Ten murals, plastered like a night wall
         </h2>
-        <p className="mt-4 max-w-2xl text-lg leading-relaxed text-muted">
+        <p className="copy-scrim mt-4 max-w-2xl p-4 text-lg leading-relaxed text-muted">
           Chrome, neon, and spray. These 2026 pieces lead the page. The recovered 1998–2003 originals wait in the vault
           and on the flip cards.
         </p>

@@ -35,7 +35,7 @@ export function CinemaHub({ onPlay }: { onPlay: (video: Playable) => void }) {
       <ChromeSeal label="CIVILX" />
       <div className="relative mx-auto max-w-7xl px-4 py-16 md:px-8 md:py-24">
       <Eyebrow index="08">Music & cinema</Eyebrow>
-      <h2 id="cinema-title" className="display mt-4 text-5xl md:text-7xl">
+      <h2 id="cinema-title" className="display mt-4 max-w-[16ch] text-5xl md:max-w-none md:text-7xl">
         Playable CiViLX hub
       </h2>
       <SprayUnderline className="mt-2" />

@@ -16,7 +16,7 @@ export function StudioModes() {
   const reduced = useReducedMotion();
   const [uv, setUv] = useState(false);
   const [spray, setSpray] = useState(false);
-  const [open, setOpen] = useState(true);
+  const [open, setOpen] = useState(() => (typeof window === "undefined" ? true : window.innerWidth >= 768));
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const dotsRef = useRef<SprayDot[]>([]);
   const pointerRef = useRef({ x: -999, y: -999, drawing: false });
