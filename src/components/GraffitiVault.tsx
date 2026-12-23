@@ -1,5 +1,7 @@
 import { useMemo, useState } from "react";
+import { fineArt } from "../fineArt";
 import { classicArt } from "../media";
+import { ArtPortal } from "./ArtPortal";
 import { Lightbox } from "./Lightbox";
 import { Eyebrow } from "./ui";
 
@@ -23,8 +25,9 @@ export function GraffitiVault() {
   }, [filter]);
 
   return (
-    <section id="vault" className="band spray" aria-labelledby="vault-title">
-      <div className="mx-auto max-w-7xl px-4 py-16 md:px-8 md:py-24">
+    <section id="vault" className="band spray world-stage relative isolate overflow-hidden" aria-labelledby="vault-title">
+      <ArtPortal art={fineArt["pnw-tapestry"]} tone="soft-light" intensity="veil" />
+      <div className="relative mx-auto max-w-7xl px-4 py-16 md:px-8 md:py-24">
         <Eyebrow index="07">1998–2003 Originals Vault</Eyebrow>
         <h2 id="vault-title" className="display mt-4 max-w-4xl text-5xl md:text-7xl">
           1998–2003 Originals Vault

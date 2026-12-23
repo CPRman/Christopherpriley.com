@@ -9,7 +9,7 @@ export function MuralBanner({
   children?: ReactNode;
 }) {
   return (
-    <section className="mural-banner" aria-label={mural.title}>
+    <section className="mural-banner chromatic-banner" aria-label={mural.title}>
       <img src={mural.file} alt={mural.alt} width={mural.width} height={mural.height} />
       <div className="mural-banner-copy">
         <p className="marker text-lg text-gold">{mural.kicker}</p>

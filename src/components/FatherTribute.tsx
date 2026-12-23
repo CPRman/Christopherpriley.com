@@ -1,5 +1,7 @@
 import type { Playable } from "../content";
+import { fineArt } from "../fineArt";
 import { galleryStills } from "../media";
+import { ArtPortal } from "./ArtPortal";
 import { PlayGlyph } from "./ui";
 
 const fatherStill = galleryStills.find((still) => still.file.includes("13-civilx-father"));
@@ -20,8 +22,10 @@ export function FatherTribute({ onPlay }: { onPlay: (video: Playable) => void })
           className="absolute inset-0 h-full w-full object-cover opacity-35"
         />
       ) : null}
+      <ArtPortal art={fineArt["pnw-tapestry"]} tone="soft-light" intensity="veil" />
       <div className="absolute inset-0 bg-gradient-to-b from-void via-void/80 to-void" />
       <div className="relative mx-auto max-w-5xl px-4 py-20 text-center md:px-8 md:py-28">
+        <div className="copy-scrim mx-auto max-w-3xl p-6 md:p-8">
         <p className="marker text-2xl text-gold">A tribute</p>
         <h2 id="father-title" className="display mt-3 text-5xl md:text-8xl">
           For his father
@@ -39,6 +43,7 @@ export function FatherTribute({ onPlay }: { onPlay: (video: Playable) => void })
           <PlayGlyph />
           Play “Father” — CiViLX tribute
         </button>
+        </div>
       </div>
     </section>
   );

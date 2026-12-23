@@ -1,13 +1,18 @@
+import { fineArt } from "../fineArt";
 import { projectsByWorld, statusCopy, universeProjects, worldCopy, type ProjectWorld } from "../projects";
+import { ArtPortal } from "./ArtPortal";
 import { DigDeeper } from "./DigDeeper";
 import { TiltCard } from "./TiltCard";
+import { ChromeSeal } from "./ZineMarks";
 
 const worlds: ProjectWorld[] = ["games", "ai", "music", "geology", "ride", "craft"];
 
 export function ProjectUniverse() {
   return (
-    <section id="universe" className="band spray" aria-labelledby="universe-title">
-      <div className="mx-auto max-w-7xl px-4 py-16 md:px-8 md:py-24">
+    <section id="universe" className="band spray world-stage relative isolate overflow-hidden" aria-labelledby="universe-title">
+      <ArtPortal art={fineArt["uv-crystal-cathedral"]} tone="soft-light" intensity="veil" />
+      <ChromeSeal label="UV LAB" />
+      <div className="relative mx-auto max-w-7xl px-4 py-16 md:px-8 md:py-24">
         <p className="marker text-xl text-lime">Thirty named projects</p>
         <h2 id="universe-title" className="display mt-2 max-w-4xl text-5xl md:text-7xl">
           The 2026 creative universe
