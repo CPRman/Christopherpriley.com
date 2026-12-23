@@ -3,23 +3,26 @@
 @theme {
   --font-sans: "Outfit", "Avenir Next", "Segoe UI", sans-serif;
   --font-serif: "Fraunces", "Iowan Old Style", Palatino, Georgia, serif;
-  --color-obsidian: #090b10;
-  --color-ink: #10141c;
-  --color-panel: #141a24;
-  --color-ivory: #f4efe6;
-  --color-muted: #d2c9b8;
-  --color-faint: #b3a894;
+  --font-display: "Bebas Neue", "Anton", Impact, sans-serif;
+  --font-poster: "Anton", Impact, sans-serif;
+  --font-marker: "Permanent Marker", "Comic Sans MS", cursive;
+  --color-void: #07060c;
+  --color-ink: #110e18;
+  --color-panel: #181322;
+  --color-ivory: #fff6ea;
+  --color-muted: #e4d3c0;
+  --color-faint: #c4b09a;
+  --color-hot: #ff2d6a;
+  --color-cyan: #3df0ff;
+  --color-gold: #ffd166;
+  --color-lime: #b6ff3b;
   --color-jade: #8ed4bc;
-  --color-jade-deep: #143f36;
-  --color-cyan: #9ad4de;
-  --color-gold: #e0c08a;
 }
 
 html {
-  scroll-padding-top: 5.25rem;
-  background: #090b10;
+  scroll-padding-top: 5.5rem;
+  background: #07060c;
   color-scheme: dark;
-  scrollbar-color: #2a3140 transparent;
   overflow-x: clip;
 }
 
@@ -28,20 +31,23 @@ body {
   min-height: 100svh;
   max-width: 100%;
   overflow-x: clip;
-  background: #090b10;
-  color: #f4efe6;
+  background:
+    radial-gradient(1200px 600px at 10% -10%, rgba(255, 45, 106, 0.18), transparent 55%),
+    radial-gradient(900px 500px at 100% 8%, rgba(61, 240, 255, 0.12), transparent 50%),
+    #07060c;
+  color: #fff6ea;
   font-family: var(--font-sans);
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
 }
 
 ::selection {
-  background: #1d4f44;
-  color: #f4efe6;
+  background: #ff2d6a;
+  color: #fff6ea;
 }
 
 :focus-visible {
-  outline: 2px solid #e0c08a;
+  outline: 2px solid #ffd166;
   outline-offset: 3px;
 }
 
@@ -60,6 +66,12 @@ summary::marker {
   content: "";
 }
 
+img,
+video,
+iframe {
+  max-width: 100%;
+}
+
 @media (prefers-reduced-motion: no-preference) {
   html {
     scroll-behavior: smooth;
@@ -70,10 +82,10 @@ summary::marker {
   position: absolute;
   left: 1rem;
   top: -4rem;
-  z-index: 80;
+  z-index: 90;
   border-radius: 999px;
-  background: #f4efe6;
-  color: #090b10;
+  background: #fff6ea;
+  color: #07060c;
   padding: 0.65rem 1rem;
   font-weight: 600;
 }
@@ -82,20 +94,37 @@ summary::marker {
   top: 0.75rem;
 }
 
+.display {
+  font-family: var(--font-display);
+  letter-spacing: 0.02em;
+  line-height: 0.86;
+}
+
+.poster {
+  font-family: var(--font-poster);
+  letter-spacing: 0.01em;
+}
+
+.marker {
+  font-family: var(--font-marker);
+}
+
 .plate {
-  border: 1px solid rgba(244, 239, 230, 0.12);
+  border: 1px solid rgba(255, 246, 234, 0.14);
   background:
-    linear-gradient(180deg, rgba(244, 239, 230, 0.045), rgba(244, 239, 230, 0.02)),
-    #10141c;
-  border-radius: 1.25rem;
+    linear-gradient(180deg, rgba(255, 246, 234, 0.06), rgba(255, 246, 234, 0.02)),
+    #110e18;
+  border-radius: 1.15rem;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
 }
 
 .band {
   background:
-    radial-gradient(900px 420px at 0% 0%, rgba(20, 63, 54, 0.45), transparent 55%),
-    #0c1118;
-  border-top: 1px solid rgba(244, 239, 230, 0.08);
-  border-bottom: 1px solid rgba(244, 239, 230, 0.08);
+    radial-gradient(800px 380px at 0% 0%, rgba(255, 45, 106, 0.16), transparent 55%),
+    radial-gradient(700px 320px at 100% 100%, rgba(61, 240, 255, 0.1), transparent 50%),
+    #0c0a12;
+  border-top: 1px solid rgba(255, 246, 234, 0.08);
+  border-bottom: 1px solid rgba(255, 246, 234, 0.08);
 }
 
 .chip-row {
@@ -104,4 +133,149 @@ summary::marker {
 
 .chip-row::-webkit-scrollbar {
   display: none;
+}
+
+.cinema-vignette {
+  background:
+    radial-gradient(ellipse at center, transparent 22%, rgba(7, 6, 12, 0.58) 70%, rgba(7, 6, 12, 0.94) 100%),
+    linear-gradient(180deg, rgba(7, 6, 12, 0.42), rgba(7, 6, 12, 0.28) 38%, rgba(7, 6, 12, 0.92));
+}
+
+.hero-copy {
+  text-shadow: 0 2px 18px rgba(7, 6, 12, 0.85), 0 1px 2px rgba(7, 6, 12, 0.9);
+}
+
+.sticker {
+  display: block;
+  height: auto;
+  max-width: min(42vw, 220px);
+  filter: drop-shadow(0 10px 16px rgba(0, 0, 0, 0.55));
+  image-rendering: auto;
+}
+
+.sticker-tape {
+  position: relative;
+}
+
+.sticker-tape::before {
+  content: "";
+  position: absolute;
+  top: -8px;
+  left: 18%;
+  width: 42%;
+  height: 14px;
+  background: rgba(255, 246, 234, 0.38);
+  transform: rotate(-8deg);
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.2);
+}
+
+.marquee {
+  overflow: hidden;
+  border-block: 2px solid rgba(255, 209, 102, 0.45);
+  background: #120814;
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  gap: 2.5rem;
+  padding: 0.7rem 0;
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .marquee-track {
+    animation: marquee-x 28s linear infinite;
+  }
+
+  .marquee-track.reverse {
+    animation-direction: reverse;
+    animation-duration: 34s;
+  }
+
+  .float-sticker {
+    animation: float-y 5.5s ease-in-out infinite;
+  }
+
+  .float-sticker.delay {
+    animation-delay: 1.4s;
+  }
+
+  .float-sticker.slow {
+    animation-duration: 7.2s;
+  }
+}
+
+@keyframes marquee-x {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes float-y {
+  0%,
+  100% {
+    transform: translateY(0) rotate(var(--tilt, 0deg));
+  }
+  50% {
+    transform: translateY(-10px) rotate(var(--tilt, 0deg));
+  }
+}
+
+.art-strip {
+  display: flex;
+  gap: 0.85rem;
+  overflow-x: auto;
+  padding: 0.85rem 1rem;
+  scrollbar-width: none;
+}
+
+.art-strip::-webkit-scrollbar {
+  display: none;
+}
+
+.art-strip img {
+  height: 64px;
+  width: auto;
+  max-width: 220px;
+  object-fit: contain;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 246, 234, 0.12);
+  border-radius: 0.4rem;
+  padding: 0.25rem;
+}
+
+.spray {
+  position: relative;
+}
+
+.spray::after {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(circle at 12% 18%, rgba(255, 45, 106, 0.16) 0 2px, transparent 3px),
+    radial-gradient(circle at 78% 32%, rgba(61, 240, 255, 0.14) 0 2px, transparent 3px),
+    radial-gradient(circle at 44% 82%, rgba(182, 255, 59, 0.12) 0 2px, transparent 3px);
+  mix-blend-mode: screen;
+}
+
+.neon-rule {
+  height: 3px;
+  background: linear-gradient(90deg, #ff2d6a, #ffd166, #3df0ff, #b6ff3b);
+}
+
+.vault-tile img {
+  max-height: 140px;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.lightbox-backdrop {
+  background: rgba(4, 3, 8, 0.92);
 }

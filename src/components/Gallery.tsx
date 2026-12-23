@@ -21,7 +21,7 @@ export function Gallery({ onPlay }: { onPlay: (video: Playable) => void }) {
   const count = filter === "all" ? videos.length : videos.filter((video) => video.category === filter).length;
 
   return (
-    <section id="gallery" className="mx-auto max-w-6xl px-5 py-20 md:px-8 md:py-28" aria-labelledby="gallery-title">
+    <section id="films-gallery" className="mx-auto max-w-6xl px-5 py-20 md:px-8 md:py-28" aria-labelledby="gallery-title">
       <Eyebrow index="04">Picture</Eyebrow>
       <h2 id="gallery-title" className="mt-4 max-w-3xl font-serif text-4xl leading-[1.05] tracking-tight text-balance md:text-6xl">
         Standout films, ready when you are.

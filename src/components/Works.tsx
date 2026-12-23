@@ -26,10 +26,10 @@ export function Works({ onPlay }: { onPlay: (video: Playable) => void }) {
           </h2>
           <p className="mt-2 text-sm text-cyan">cprextreme.com</p>
           <p className="mt-5 max-w-2xl text-pretty text-lg leading-relaxed text-muted">
-            CPR Extreme was the flagship gaming and web network Christopher built and ran. It hosted CPRcade and his
-            broader gaming and web properties, alongside SkiSurfing.com. The site is archived from December 5, 1998, with
-            gaming news, reviews, chat, radio, and CPRcade. The February 2, 1999 staff page lists him as Editor in Chief
-            / Prez.
+            At its peak, CPR Extreme was the 3rd largest gaming news website in the world. Christopher built and ran the
+            flagship gaming and web network. It hosted CPRcade and his broader gaming and web properties, alongside
+            SkiSurfing.com. The site is archived from December 5, 1998, with gaming news, reviews, chat, radio, and
+            CPRcade. The February 2, 1999 staff page lists him as Editor in Chief / Prez.
           </p>
 
           <div className="mt-10 grid gap-4 lg:grid-cols-3">
@@ -71,7 +71,9 @@ export function Works({ onPlay }: { onPlay: (video: Playable) => void }) {
           <p className="mt-5 max-w-2xl text-pretty text-lg leading-relaxed text-muted">
             Christopher created CPRcade and led the development team. It is the multiplayer gaming interface he is proud
             of: chat, a server finder, a streaming MP3 radio, and drag-and-drop file email, released free in 2000.
-            HotMods.com, signed “ModMaster (CPRman),” carried the add-on packs.
+            HotMods.com, signed “ModMaster (CPRman),” carried the add-on packs. He interviewed at RealNetworks in Seattle
+            across three day-long interviews under NDAs before they launched RealArcade, and he describes inventions
+            inside CPRcade that still do not exist today.
           </p>
 
           <div className="mt-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
@@ -166,8 +168,9 @@ export function Works({ onPlay }: { onPlay: (video: Playable) => void }) {
         <p className="mt-5 max-w-2xl text-pretty text-lg leading-relaxed text-muted">
           From 2001 to 2007 he built JetSkiNews.com to 20,000 pages of content, the personal-watercraft site his resume
           calls the world’s largest, and sold it for $60,000. He kept the forums, the rankings, and the advertising,
-          negotiated the sale, and consulted for a year. From 2003 to 2008 he wrote, produced, directed, and released
-          four films that sold in 50+ countries.
+          negotiated the sale, and consulted for a year. He is a 3-time regional freestyle champion jetskier and hosted
+          bi-monthly jetski wave-surfing beach events at Long Beach and Westport, Washington. From 2003 to 2008 he wrote,
+          produced, directed, and released four films that sold in 50+ countries.
         </p>
         <dl className="mt-8 grid max-w-2xl grid-cols-2 overflow-hidden rounded-2xl border border-white/10">
           <div className="border-r border-white/10 px-4 py-4">
@@ -308,8 +311,8 @@ export function Works({ onPlay }: { onPlay: (video: Playable) => void }) {
           </h2>
           <p className="mt-5 max-w-2xl text-pretty text-lg leading-relaxed text-muted">
             Seattle EDM and drum & bass. About 130 published tracks, distributed through Symphonic, on Spotify, Apple
-            Music, Bandcamp, ReverbNation, and Mixcloud, alongside extensive DJ work and live mixes. The public story
-            runs from “The Hack” in 2013 through the 2026 remakes.
+            Music, Bandcamp, ReverbNation, and Mixcloud. This CiViLX chapter is separate from his retired ~10-year
+            Seattle nightlife club DJ run. The public story runs from “The Hack” in 2013 through the 2026 remakes.
           </p>
           <p className="mt-4 max-w-2xl text-sm leading-relaxed text-faint">
             As of {`December 17, 2026`}, @civilxmusic held 139 videos on its Videos tab, totaling 9:38:02. Three live

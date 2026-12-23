@@ -90,6 +90,20 @@ export const timeline: TimelineEntry[] = [
     details: ["The January 1998 CPR International resume records the move."],
   },
   {
+    id: "dangerous-meat",
+    years: "1990s",
+    title: "Dangerous Meat",
+    place: "Seattle, Washington",
+    disciplines: ["music"],
+    summary:
+      "A 1990s Seattle band origin. The 2017 staff bio says he moved to Seattle in 1993 to play guitar in a grunge band and ended up on bass in a metal band. The recovered 1998 handmade Dangerous Meat logo survives in the SitePix vault.",
+    details: [
+      "The original 1998 handmade Dangerous Meat logo is preserved as sitepix danger.gif from cprinternational.com/sitepix.html.",
+      "This band chapter is separate from the later CiViLX electronic music project.",
+    ],
+    more: { href: "#dangerous-meat", label: "Dangerous Meat" },
+  },
+  {
     id: "practice",
     years: "May 1993–present",
     title: "Christopher Computing · CPR International · Seattle Software Manufacturing Operations",
@@ -130,12 +144,13 @@ export const timeline: TimelineEntry[] = [
     place: "cprextreme.com",
     disciplines: ["tech", "gaming"],
     summary:
-      "The flagship gaming and web network he built and ran. It hosted CPRcade and his broader gaming and web properties, alongside SkiSurfing.com.",
+      "At its peak, CPR Extreme was the 3rd largest gaming news website in the world. It hosted CPRcade and his broader gaming and web properties, alongside SkiSurfing.com.",
     details: [
       "Archived pages cover gaming news, reviews, chat, radio, and CPRcade.",
       "February 2, 1999 staff listing: Christopher Riley, aka CPRman, Editor in Chief / Prez.",
       "He covered Microsoft Meltdown 99, three days downtown Seattle focused on DirectX, including a private Matrox G400 showing.",
       "The CPR Extreme Beta Pool organized game testing. CPRcade itself was served from cprextreme.com/cprcade/, including the August 17, 2000 release page.",
+      "Christopher interviewed at RealNetworks in Seattle across three day-long interviews under NDAs before they launched RealArcade. He describes inventions inside CPRcade that still do not exist today.",
     ],
     more: { href: "#cprextreme", label: "CPR Extreme" },
   },
@@ -210,15 +225,27 @@ export const timeline: TimelineEntry[] = [
     place: "Seattle, Washington",
     disciplines: ["sports"],
     summary:
-      "Wrote, produced, directed, and released four sports movies that sold in 50+ countries. The resume dates the films 2003–2008. The site itself is archived from June 5, 2002.",
+      "Wrote, produced, directed, and released four sports movies that sold in 50+ countries. He is a 3-time regional freestyle champion jetskier and hosted bi-monthly jetski wave-surfing beach events at Long Beach and Westport, WA. The resume dates the films 2003–2008. The site itself is archived from June 5, 2002.",
     details: [
       "He reworked the osCommerce sales site. The resume records #1 Google rankings for categories including “jet ski video” and “jet ski DVD.”",
       "All four DVD titles were recovered from the catalog. v3.0 Waterproof was added July 19, 2005; v4 The Breakers was added September 13, 2005. On June 15 and November 5, 2006 they are the top four bestsellers.",
-      "The 2002–2009 rider profile and the 2004 sponsor page record freestyle riding and competition in region #3.",
+      "He is a 3-time regional freestyle champion jetskier. The 2002–2009 rider profile and the 2004 sponsor page record freestyle riding and competition in region #3.",
+      "He hosted bi-monthly jetski wave-surfing beach events at Long Beach and Westport, Washington.",
       "Tagline on the early site: “SkiSurfing.Com - JetSki Surfing - The New Age of Surfing is Powered!”",
       "DVD masters and rips were not on the public YouTube channels inventoried December 17, 2026.",
     ],
     more: { href: "#films", label: "The four DVDs" },
+  },
+  {
+    id: "nightlife-dj",
+    years: "~10 years, retired",
+    title: "Seattle nightlife club DJ",
+    place: "Seattle nightlife clubs",
+    disciplines: ["music"],
+    summary:
+      "A distinct ~10-year run, now retired, as a Seattle nightlife club DJ. This chapter is separate from CiViLX, his EDM and drum-and-bass music project.",
+    details: ["Venue names stay general: Seattle nightlife clubs."],
+    more: { href: "#dj-era", label: "The DJ era" },
   },
   {
     id: "early-civilx",
@@ -320,8 +347,8 @@ export const timeline: TimelineEntry[] = [
     title: "186 motorcycles",
     place: "A lifetime of riding",
     disciplines: ["aviation"],
-    summary: "Christopher has owned 186 motorcycles over his lifetime.",
-    details: ["A standout count across the riding years, kept here with the outdoor record."],
+    summary: "Christopher has owned 186 motorcycles, 4 Corvettes, 2 Porsches, and several big boats.",
+    details: ["A garage and dock legacy kept with the outdoor record: 186 motorcycles, 4 Corvettes, 2 Porsches, and several big boats."],
   },
   {
     id: "coast",
@@ -329,10 +356,13 @@ export const timeline: TimelineEntry[] = [
     title: "Onewheel & the coast",
     place: "Seattle, Orcas Island, Ocean Shores, Crescent Beach",
     disciplines: ["aviation"],
-    summary: "Onewheel, scooter, and bike rides around Seattle, Orcas Island, Ocean Shores, and Crescent Beach.",
+    summary:
+      "Onewheel, scooter, and bike rides around Seattle, Orcas Island, Ocean Shores, and Crescent Beach. For several years he ruled the local Seattle scooter scene as Scooter Bobomb, and he managed large Onewheel and electric-vehicle group rides around downtown Seattle.",
     details: [
       "The onewheel, scooter, and bike catalog is 17 videos, about 73 minutes.",
       "The OneWheelin playlist holds 10 films, about 48 minutes.",
+      "For several years he ruled the local Seattle scooter scene as Scooter Bobomb.",
+      "He managed large Onewheel and electric-vehicle group rides around downtown Seattle.",
     ],
     more: { href: "#gallery", label: "Coast films" },
   },
@@ -825,34 +855,41 @@ export const videoPlaces = [
 ];
 
 export const heroJumps = [
+  { href: "#story", label: "Living biography" },
+  { href: "#vault", label: "1998–2003 graffiti vault" },
+  { href: "#gallery", label: "High-res stills" },
+  { href: "#cinema", label: "Music & cinema hub" },
   { href: "#timeline", label: "Timeline, 1984–2026" },
-  { href: "#archive", label: "Career archive & resume timeline" },
-  { href: "#cprextreme", label: "CPR Extreme" },
-  { href: "#cprcade", label: "CPRcade & HotMods" },
-  { href: "#films", label: "JetSkiNews & SkiSurfing" },
-  { href: "#civilx", label: "CiViLX" },
-  { href: "#stones", label: "Gemstones & ECHOES" },
-  { href: "#gallery", label: "Video gallery" },
   { href: "#reel", label: "The hour, production tracker" },
-  { href: "#ch03-master", label: "Chapter 3 Taking Flight master" },
 ];
 
 export const nav = [
-  { href: "#timeline", label: "Timeline" },
-  { href: "#archive", label: "Archive" },
-  { href: "#works", label: "Works" },
+  { href: "#stats", label: "Stats" },
+  { href: "#story", label: "Story" },
+  { href: "#gaming", label: "Gaming" },
+  { href: "#ride", label: "Ride" },
+  { href: "#vault", label: "Vault" },
   { href: "#gallery", label: "Gallery" },
-  { href: "#reel", label: "Reel" },
+  { href: "#cinema", label: "Cinema" },
+  { href: "#father", label: "Father" },
+  { href: "#links", label: "Links" },
 ];
 
-export const heroStats = [
-  { value: "260+", label: "Websites, portals, and communities" },
-  { value: "186", label: "Motorcycles owned over a lifetime" },
-  { value: "20,000", label: "Pages on JetSkiNews.com" },
-  { value: "4", label: "SkiSurfing DVDs, sold in 50+ countries" },
+export const lifetimeStats = [
+  { value: "35+", label: "Years building" },
+  { value: "260+", label: "Websites" },
+  { value: "3rd", label: "Largest gaming news site in the world — CPR Extreme" },
+  { value: "20,000", label: "Pages & $60k sale — JetSkiNews.com" },
+  { value: "3×", label: "Regional freestyle champion jetskier" },
+  { value: "4", label: "DVDs in 50+ countries — SkiSurfing" },
+  { value: "186", label: "Motorcycles" },
+  { value: "4", label: "Corvettes" },
+  { value: "2", label: "Porsches" },
+  { value: "Boats", label: "Several big boats" },
   { value: "~130", label: "Published CiViLX tracks" },
-  { value: "141", label: "Flying videos on @CPRman" },
 ];
+
+export const heroStats = lifetimeStats;
 
 export const companyArchives: ArchiveLink[] = [
   {
