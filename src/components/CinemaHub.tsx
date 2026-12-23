@@ -1,9 +1,12 @@
 import { useState } from "react";
 import { videos, type Playable } from "../content";
+import { fineArt } from "../fineArt";
 import { civilxStoryVideos, publicLinks } from "../media";
 import { embedUrl, thumbUrl } from "../youtube";
+import { ArtPortal } from "./ArtPortal";
 import { ArtStrip, stripSets } from "./ArtBits";
 import { Eyebrow, PlayGlyph } from "./ui";
+import { ChromeSeal, SprayUnderline } from "./ZineMarks";
 
 const aviationHighlights = videos.filter((video) => video.category === "flying" || video.category === "drone").slice(0, 6);
 
@@ -27,12 +30,16 @@ export function CinemaHub({ onPlay }: { onPlay: (video: Playable) => void }) {
   const src = playing ? embedUrl(current.id) : null;
 
   return (
-    <section id="cinema" className="mx-auto max-w-7xl px-4 py-16 md:px-8 md:py-24" aria-labelledby="cinema-title">
+    <section id="cinema" className="world-stage relative isolate overflow-hidden" aria-labelledby="cinema-title">
+      <ArtPortal art={fineArt["soundwave-chaos"]} tone="screen" intensity="lush" />
+      <ChromeSeal label="CIVILX" />
+      <div className="relative mx-auto max-w-7xl px-4 py-16 md:px-8 md:py-24">
       <Eyebrow index="08">Music & cinema</Eyebrow>
-      <h2 id="cinema-title" className="display mt-4 text-5xl md:text-7xl">
+      <h2 id="cinema-title" className="display mt-4 max-w-[16ch] text-5xl md:max-w-none md:text-7xl">
         Playable CiViLX hub
       </h2>
-      <p className="mt-4 max-w-3xl text-lg leading-relaxed text-muted">
+      <SprayUnderline className="mt-2" />
+      <p className="copy-scrim mt-4 max-w-3xl p-5 text-lg leading-relaxed text-muted">
         Stream the CiViLX artist page, then open the story videos and @CPRman action films. The System and I Made This
         sit in the published catalog beside the 2026 remakes.
       </p>
@@ -125,6 +132,7 @@ export function CinemaHub({ onPlay }: { onPlay: (video: Playable) => void }) {
         ))}
       </ul>
       <ArtStrip names={stripSets.gaming} label="Cinema art strip" />
+      </div>
     </section>
   );
 }

@@ -12,6 +12,8 @@ import {
   videoPlaces,
   type Playable,
 } from "../content";
+import { fineArt } from "../fineArt";
+import { ArtPortal } from "./ArtPortal";
 import { ArchiveList, Eyebrow, PlayGlyph, Quote } from "./ui";
 
 export function Works({ onPlay }: { onPlay: (video: Playable) => void }) {
@@ -159,11 +161,13 @@ export function Works({ onPlay }: { onPlay: (video: Playable) => void }) {
         </div>
       </section>
 
-      <section id="films" className="mx-auto max-w-6xl px-5 py-20 md:px-8 md:py-28" aria-labelledby="films-title">
+      <section id="films" className="world-stage relative isolate overflow-hidden" aria-labelledby="films-title">
+        <ArtPortal art={fineArt["pacific-wave-seattle"]} tone="soft-light" intensity="veil" />
+        <div className="relative mx-auto max-w-6xl px-5 py-20 md:px-8 md:py-28">
         <h2 id="films-title" className="max-w-3xl font-serif text-4xl leading-[1.05] tracking-tight text-balance md:text-6xl">
           JetSkiNews.com & the four SkiSurfing DVDs
         </h2>
-        <p className="mt-5 max-w-2xl text-pretty text-lg leading-relaxed text-muted">
+        <p className="copy-scrim mt-5 max-w-2xl p-5 text-pretty text-lg leading-relaxed text-muted">
           From 2001 to 2007 he built JetSkiNews.com into a busy personal-watercraft community, then later sold the site.
           He kept the forums, the rankings, and the advertising, negotiated the sale, and consulted for a year. He hosted
           bi-monthly jetski wave-surfing beach events at Long Beach and Westport, Washington. From 2003 to 2008 he wrote,
@@ -300,14 +304,16 @@ export function Works({ onPlay }: { onPlay: (video: Playable) => void }) {
           </article>
         </div>
         <ArchiveList links={filmArchives} />
+        </div>
       </section>
 
-      <section className="band" id="civilx" aria-labelledby="civilx-title">
-        <div className="mx-auto max-w-6xl px-5 py-20 md:px-8 md:py-28">
+      <section className="world-stage relative isolate overflow-hidden" id="civilx" aria-labelledby="civilx-title">
+        <ArtPortal art={fineArt["soundwave-chaos"]} tone="overlay" intensity="veil" />
+        <div className="relative mx-auto max-w-6xl px-5 py-20 md:px-8 md:py-28">
           <h2 id="civilx-title" className="max-w-3xl font-serif text-4xl leading-[1.05] tracking-tight text-balance md:text-6xl">
             CiViLX
           </h2>
-          <p className="mt-5 max-w-2xl text-pretty text-lg leading-relaxed text-muted">
+          <p className="copy-scrim mt-5 max-w-2xl p-5 text-pretty text-lg leading-relaxed text-muted">
             Seattle EDM and drum & bass. About 130 published tracks, distributed through Symphonic, on Spotify, Apple
             Music, Bandcamp, ReverbNation, and Mixcloud. This CiViLX chapter is separate from his retired ~10-year
             Seattle nightlife club DJ run. The public story runs from “The Hack” in 2013 through the 2026 remakes.
@@ -400,8 +406,10 @@ export function Works({ onPlay }: { onPlay: (video: Playable) => void }) {
         </div>
       </section>
 
-      <section className="mx-auto grid max-w-6xl gap-4 px-5 py-20 md:px-8 md:py-28 lg:grid-cols-2">
-        <article id="stones" className="plate p-6 md:p-8" aria-labelledby="stones-title">
+      <section className="world-stage relative isolate overflow-hidden">
+        <ArtPortal art={fineArt["uv-crystal-cathedral"]} tone="screen" intensity="lush" />
+        <div className="relative mx-auto grid max-w-6xl gap-4 px-5 py-20 md:px-8 md:py-28 lg:grid-cols-2">
+        <article id="stones" className="plate copy-scrim p-6 md:p-8" aria-labelledby="stones-title">
           <p className="text-[0.72rem] uppercase tracking-[0.24em] text-gold">Gem Stone Wood</p>
           <h2 id="stones-title" className="mt-3 font-serif text-4xl leading-tight tracking-tight">
             Jade, quartz, and the cut of the stone.
@@ -456,6 +464,7 @@ export function Works({ onPlay }: { onPlay: (video: Playable) => void }) {
           </p>
           <ArchiveList links={companyArchives} />
         </article>
+        </div>
       </section>
     </div>
   );

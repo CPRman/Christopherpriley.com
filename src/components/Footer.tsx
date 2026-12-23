@@ -3,7 +3,7 @@ import { publicLinks } from "../media";
 
 export function Footer() {
   return (
-    <footer className="border-t border-white/10">
+    <footer className="relative overflow-hidden">
       <div className="neon-rule" />
       <div className="mx-auto flex max-w-7xl flex-col gap-8 px-4 py-12 md:flex-row md:items-end md:justify-between md:px-8">
         <div>

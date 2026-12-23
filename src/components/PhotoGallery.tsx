@@ -1,5 +1,7 @@
 import { useMemo, useState } from "react";
+import { fineArt } from "../fineArt";
 import { galleryStills, type GalleryCategory } from "../media";
+import { ArtPortal } from "./ArtPortal";
 import { Lightbox } from "./Lightbox";
 import { Eyebrow } from "./ui";
 
@@ -21,7 +23,9 @@ export function PhotoGallery() {
   );
 
   return (
-    <section id="gallery" className="mx-auto max-w-7xl px-4 py-16 md:px-8 md:py-24" aria-labelledby="gallery-title">
+    <section id="gallery" className="world-stage relative isolate overflow-hidden" aria-labelledby="gallery-title">
+      <ArtPortal art={fineArt["pacific-wave-seattle"]} tone="overlay" intensity="veil" />
+      <div className="relative mx-auto max-w-7xl px-4 py-16 md:px-8 md:py-24">
       <Eyebrow index="06">Photography & film stills</Eyebrow>
       <h2 id="gallery-title" className="display mt-4 text-5xl md:text-7xl">
         High-res lightbox gallery
@@ -92,6 +96,7 @@ export function PhotoGallery() {
         onClose={() => setIndex(null)}
         onIndex={setIndex}
       />
+      </div>
     </section>
   );
 }

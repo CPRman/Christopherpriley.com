@@ -1,4 +1,6 @@
+import { fineArt } from "../fineArt";
 import { videoLoops } from "../media";
+import { ArtPortal } from "./ArtPortal";
 import { ArtStrip, stripSets } from "./ArtBits";
 import { LoopVideo } from "./LoopVideo";
 import { Marquee } from "./Marquee";
@@ -13,6 +15,7 @@ export function DroneInterlude() {
           title={videoLoops.drone.title}
           className="h-full w-full object-cover"
         />
+        <ArtPortal art={fineArt["pacific-wave-seattle"]} tone="soft-light" intensity="veil" />
         <div className="cinema-vignette absolute inset-0" />
       </div>
       <div className="relative mx-auto flex min-h-[78svh] max-w-7xl flex-col justify-end px-4 py-16 md:px-8">
