@@ -70,6 +70,36 @@ export const archiveTimeline: ArchiveEntry[] = [
     hrefLabel: "Wayback capture · May 23, 1998",
   },
   {
+    id: "dangerous-meat-1997",
+    years: "May 30, 1997",
+    title: "Dangerous Meat official site",
+    place: "cprinternational.com/dm/",
+    tags: ["music"],
+    summary:
+      "The earliest recovered capture of the official Dangerous Meat site. The lineup line lists Christopher Riley aka CPRman on bass. The page copyright reads 1997.",
+    details: [
+      "The recovered lineup names vocals, lead, rhythm, drums, and bass. This public page keeps Christopher’s own credit: Christopher Riley aka CPRman on bass.",
+      "The page offers RoadKill.zip and sample audio. Contact addresses from the archived page are omitted.",
+    ],
+    href: "https://web.archive.org/web/19970530210741/http://www.cprinternational.com:80/dm/",
+    hrefLabel: "Wayback capture · May 30, 1997",
+  },
+  {
+    id: "vrml-1998",
+    years: "May 23, 1998",
+    title: "CPR International VRML worlds",
+    place: "cprinternational.com/vrml/",
+    tags: ["gaming", "companies"],
+    summary:
+      "A recovered directory of early 3D virtual-reality web worlds on CPR International, including a mall and Wellroom.wrl.",
+    details: [
+      "The May 23, 1998 capture is an index of /vrml, with mall/ dated December 14, 1997 on that listing.",
+      "These pages sit with the late-1990s web practice, beside the later gaming network.",
+    ],
+    href: "https://web.archive.org/web/19980523144128/http://www.cprinternational.com:80/vrml/",
+    hrefLabel: "Wayback capture · May 23, 1998",
+  },
+  {
     id: "staff-1999",
     years: "February 2, 1999",
     title: "Editor in Chief / Prez",
@@ -161,6 +191,7 @@ export const archiveTimeline: ArchiveEntry[] = [
       "Menu names: Rank Note, AC Map, Macros, Commands, Dereth Maps, Lifestones, Portal Coords, Screenshots.",
       "The Agency clan site, footer “Copyright © 2001, CPRInternational.Com,” says “YOU MUST BE a Secret Agent to ENTER this site!”",
       "Agency news dated February 28, 2002: “Alive and strong, we are currently 120 people strong!”",
+      "Christopher’s later account is that he ran one of the game’s larger allegiances from this Asheron’s Call work.",
       "A January 11, 2006 CPR International network menu lists The Agency Clan CPRAC.Com beside CPRcade, CPR Extreme, HotMods, SubSpace.Nu, JetskiMechanic, and SkiSurfing.",
     ],
     href: "https://web.archive.org/web/20020608191722/http://www.cprac.com:80/inside.htm",
@@ -474,6 +505,14 @@ export const gamingArchives: ArchiveLink[] = [
   {
     label: "The Agency clan · 120 people strong · 2002",
     href: "https://web.archive.org/web/20020608085854/http://www.cprac.com:80/agency/inside.html",
+  },
+  {
+    label: "Dangerous Meat · May 30, 1997 · Christopher Riley aka CPRman on bass",
+    href: "https://web.archive.org/web/19970530210741/http://www.cprinternational.com:80/dm/",
+  },
+  {
+    label: "VRML directory · May 23, 1998",
+    href: "https://web.archive.org/web/19980523144128/http://www.cprinternational.com:80/vrml/",
   },
 ];
 

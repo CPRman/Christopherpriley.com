@@ -13,7 +13,8 @@ export function Footer() {
           <p className="mt-4 max-w-xl text-sm leading-relaxed text-faint">
             A public living biography. Dates, titles, quotes, and links come from recovered resumes, Christopher’s own
             account, Wayback Machine captures, a YouTube inventory dated December 17, 2026, and the verified media pack.
-            Personal phone numbers, email addresses, and home addresses are omitted.
+            Captain Christopher is a personal handle. Personal phone numbers, email addresses, and home addresses are
+            omitted.
           </p>
           <p className="mt-3 max-w-xl text-sm leading-relaxed text-faint">{archiveSourceNote}</p>
         </div>

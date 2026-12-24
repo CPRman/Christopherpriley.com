@@ -2,6 +2,7 @@ import { fineArt } from "../fineArt";
 import { videoLoops } from "../media";
 import { ArtPortal } from "./ArtPortal";
 import { ArtStrip, stripSets } from "./ArtBits";
+import { DigDeeper } from "./DigDeeper";
 import { LoopVideo } from "./LoopVideo";
 import { Marquee } from "./Marquee";
 
@@ -24,9 +25,29 @@ export function DroneInterlude() {
           Drone / Aviation / Film
         </h2>
         <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted">
-          Captain Christopher flies the San Juans, Mt. Baker, Copalis Beach, and the Cascades. Drone Life takes the same
-          eye higher, from Northwest weather to later Hawaii trips. The longer catalog counts wait in the gallery notes.
+          Captain Christopher is a personal handle on the flying films: San Juans, Mt. Baker, Copalis Beach, and the
+          Cascades. Drone Life takes the same eye higher, from Northwest weather to later Hawaii trips. The longer
+          catalog counts wait in the gallery notes.
         </p>
+        <div className="copy-scrim mt-5 max-w-2xl p-4">
+          <DigDeeper label="Flight school, the handle, and the later geology turn">
+            <ul className="space-y-2">
+              <li>
+                After a life-altering event, he put a 30-year IT business on hold and went back to flight school, after
+                tens of thousands of simulator hours. His line from those years: “I fly like a bird, swim like a fish.”
+              </li>
+              <li>Six months in, he closed the IT business: “I’ll never do IT again!!!”</li>
+              <li>
+                He trained in flight school and did not complete a formal pilot’s license. Captain Christopher is a
+                personal title for the films.
+              </li>
+              <li>
+                He then took geology at the University of Washington online and never looked back, prospecting local
+                Washington minerals with his Jeep and dirt bikes.
+              </li>
+            </ul>
+          </DigDeeper>
+        </div>
       </div>
       <Marquee
         items={["DRONE LIFE", "CAPTAIN CHRISTOPHER", "4K60", "8K60 HAWAII", "OCEAN SHORES", "SAN JUAN ISLANDS", "MT. BAKER"]}

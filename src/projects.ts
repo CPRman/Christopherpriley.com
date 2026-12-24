@@ -65,7 +65,8 @@ export const universeProjects: UniverseProject[] = [
       "Christopher’s electronic music identity: a self-taught producer writing cinematic, drum-and-bass, and concept-driven work under CiViLX.",
     deeper: [
       "The catalog is distributed across Spotify, Apple Music, Bandcamp, Mixcloud, ReverbNation, SoundCloud, and Beatport.",
-      "He writes music and lyrics, plays many instruments, and prefers to score his own films and games with original CiViLX tracks.",
+      "He writes music and lyrics, plays most instruments and sings, with guitar as his favorite, and prefers to score his own films and games with original CiViLX tracks.",
+      "He composed the 12-track electronic rock opera The System.",
       "CiViLX Records is the independent branding and publishing identity around the catalog.",
     ],
     mural: "/media/murals/civilx.webp",
@@ -95,7 +96,7 @@ export const universeProjects: UniverseProject[] = [
     world: "music",
     status: "published",
     statusLabel: "Concept album",
-    summary: "A 12-track electronic concept album and rock opera, one of the flagship CiViLX projects.",
+    summary: "A 12-track electronic rock opera he composed, one of the flagship CiViLX projects.",
     deeper: [
       "Track list: Dark Tripper, Drones, Girls and Boys, In A Dream, Our Time, Railguns, Sing With Me, Sinister, The Bassment, The System, Utopia, Winged Things.",
       "The later career-reel chapters reuse pieces from this world, including Winged Things and In A Dream.",
@@ -123,6 +124,7 @@ export const universeProjects: UniverseProject[] = [
     summary:
       "Christopher’s mineral, gemstone, and lapidary practice: prospecting, cutting, polishing, teaching, and selling Pacific Northwest material.",
     deeper: [
+      "After geology at the University of Washington online, he prospected local Washington minerals with his Jeep and dirt bikes, including an 80-mile electric dirt bike.",
       "The workshop covers jade, quartz, calcite, fluorescent minerals, lapidary rough, handmade jewelry, and educational specimens.",
       "Pixie Dust UV Quartz and Moonglow Calcite are trade or descriptive names, not formal mineralogical classifications.",
       "Public doors: gemstonewood.com and the Gem Stone Wood Facebook page.",
@@ -432,6 +434,7 @@ export const universeProjects: UniverseProject[] = [
     summary: "Drone, aviation, and action-camera films that feed music videos, geology trips, and the career reel.",
     deeper: [
       "Captain Christopher flying films and Drone Life aerials live on @CPRman.",
+      "Captain Christopher is a personal handle for the flying-film chapter. He trained in flight school and did not complete a formal pilot’s license.",
       "The work favors high-resolution footage, careful color, and cinematic pacing.",
     ],
     mural: "/media/murals/captain-christopher.webp",

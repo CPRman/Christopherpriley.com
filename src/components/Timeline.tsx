@@ -18,8 +18,8 @@ export function Timeline() {
         A life built in public, one chapter at a time.
       </h2>
       <p className="mt-5 max-w-2xl text-pretty text-lg leading-relaxed text-muted">
-        From an Atari 800 at age 6 and Monte Vista High School to a Seattle practice that is still open, then the games,
-        the water, the music, the sky, the motorcycles, and the stones. Filter by the work.
+        From an Atari 800 at age 6 and Monte Vista High School to a long Seattle practice, then the games, the water, the
+        music, flight school, the motorcycles, and the stones. Filter by the work.
       </p>
 
       <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">

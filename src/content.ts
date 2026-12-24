@@ -1,5 +1,8 @@
 export const INVENTORY_DATE = "December 17, 2026";
 
+export const creatorCreed =
+  "Investigate. Explore. Identify. Prospect. Locate. Collect. Classify. Process. Create. Produce. Display. Sell.";
+
 export const channels = {
   cprman: "https://www.youtube.com/@CPRman",
   civilx: "https://www.youtube.com/@civilxmusic",
@@ -49,8 +52,14 @@ export const timeline: TimelineEntry[] = [
     place: "Cupertino, California",
     disciplines: ["tech"],
     summary:
-      "The January 1998 CPR International resume records that he got his first computer, an Atari 800, at age 6.",
-    details: ["By junior high school he was already teaching computer classes."],
+      "The January 1998 CPR International resume records that he got his first computer, an Atari 800, at age 6. He grew up in Cupertino with an electrician father and a recreational-therapist mother.",
+    details: [
+      "His father’s work sat with systems and machines. His mother’s work sat with play, the outdoors, and community. Both sides stayed with him.",
+      "In fifth grade he taught his teachers how to use the school’s TRS-80 computers.",
+      "At Kennedy Junior High in Cupertino he served as a TA for Mr. Ogden’s computer classes.",
+      "Childhood time around video-game creator David Heller came through his best friend Adam.",
+      "By junior high school he was already teaching computer classes.",
+    ],
   },
   {
     id: "monte-vista",
@@ -78,7 +87,11 @@ export const timeline: TimelineEntry[] = [
     disciplines: ["tech"],
     summary:
       "Graphic designer, and project-management lead on logo and advertising layouts. The resume describes him as a key player in advertising design distributed to thousands of customers.",
-    details: ["These years overlap the last of college and the opening of his own practice."],
+    details: [
+      "Around ages 18–19 he helped his buddy Stuart Pike at Pike Graphics in Cupertino, working Macs and Adobe desktop publishing, in exchange for stick time on Stuart’s WWII flight sim.",
+      "That shop time opened a long design and IT career.",
+      "These years overlap the last of college and the opening of his own practice.",
+    ],
   },
   {
     id: "seattle-move",
@@ -91,27 +104,29 @@ export const timeline: TimelineEntry[] = [
   },
   {
     id: "dangerous-meat",
-    years: "1990s",
+    years: "1997",
     title: "Dangerous Meat",
     place: "Seattle, Washington",
     disciplines: ["music"],
     summary:
-      "A 1990s Seattle band origin. The 2017 staff bio says he moved to Seattle in 1993 to play guitar in a grunge band and ended up on bass in a metal band. The recovered 1998 handmade Dangerous Meat logo survives in the SitePix vault.",
+      "A 1990s Seattle band origin. The 2017 staff bio says he moved to Seattle in 1993 to play guitar in a grunge band and ended up on bass in a metal band. The recovered 1997 Dangerous Meat page lists Christopher Riley aka CPRman on bass.",
     details: [
-      "The original 1998 handmade Dangerous Meat logo is preserved as sitepix danger.gif from cprinternational.com/sitepix.html.",
+      "The official Dangerous Meat site at cprinternational.com/dm/ is archived from May 30, 1997. The lineup line reads “Christopher Riley aka:CPRman on bass.” The page copyright is 1997.",
+      "The original handmade Dangerous Meat logo is preserved as sitepix danger.gif from cprinternational.com/sitepix.html.",
       "This band chapter is separate from the later CiViLX electronic music project.",
     ],
     more: { href: "#dangerous-meat", label: "Dangerous Meat" },
   },
   {
     id: "practice",
-    years: "May 1993–present",
+    years: "May 1993–later closed",
     title: "Christopher Computing · CPR International · Seattle Software Manufacturing Operations",
     place: "Seattle, Washington",
     disciplines: ["tech"],
     summary:
-      "Owner and operator. The 2020 resume credits 260+ commercial and end-user websites, portals, and web communities.",
+      "Owner and operator of a long Seattle IT practice. The 2020 resume credits 260+ commercial and end-user websites, portals, and web communities. He later put that practice on hold and closed the IT business.",
     details: [
+      "The downtown Seattle IT office sat on the 29th floor of 1000 2nd Ave.",
       "The same resume lists him as co-founder and developer of Biziful Business Development.",
       "CPR International is archived from May 30, 1997, with sections for design, advertising, a network, chat, and gaming, plus later jet-ski and skisurfing areas.",
       "Two 1998 captures of cprinternational.com/resume.html survive: a January 20, 1998 “Christopher Riley Resume,” and a May 23, 1998 page headed “Resume 10/97.”",
@@ -165,7 +180,10 @@ export const timeline: TimelineEntry[] = [
     details: [
       "cprinternational.com is archived from May 30, 1997.",
       "Gaming areas on that site included Asheron's Call with a CPRmap, plus Quake, a sim section, and Dominion.",
-      "cprac.com, captured in June 2002, is “CPRmans Asherons Call Site,” with The Agency clan listed at 120 people on February 28, 2002.",
+      "cprinternational.com/vrml/ held early 3D virtual-reality web worlds, including a mall and a well room. The directory is archived from May 23, 1998.",
+      "cprac.com, captured in June 2002, is “CPRmans Asherons Call Site,” with The Agency clan listed at 120 people on February 28, 2002. He ran one of the game’s larger allegiances.",
+      "Christopher’s account: in SubSpace he led the #1 squad Assassin’s, with Leader CPRman, and took 1st Place in WarZoneWest in October 1997.",
+      "Later years included World of Warcraft, PUBG, and lifelong flight simming.",
     ],
     more: { href: "#cprcade", label: "Read CPRcade & HotMods" },
   },
@@ -210,6 +228,8 @@ export const timeline: TimelineEntry[] = [
     summary:
       "Built JetSkiNews.com to 20,000 pages of content, the personal-watercraft site his resume calls the world’s largest, and sold it for $60,000. He kept the forums as admin and as a user, held the search rankings, managed advertising, negotiated the sale, and consulted for a year through the transition.",
     details: [
+      "Christopher’s account of the start: he built the business plan, brand, website jetskimechanic.com, and tagline “Because no one remembers second place” for early client Robert Sand. That shop is still running more than 25 years later.",
+      "When the top PWC news site twice refused to sell ad space, he launched JetSkiNews.com himself. His account is that it overtook that site and became the world’s largest PWC news and information source within 3 months.",
       "The recovered record puts the site at 20,000 pages of content and the sale at $60,000. Those two figures are Christopher’s own; they do not appear in the archived page text.",
       "Homepage “Total JSN Users” grows from 724 on February 24, 2004 to 13,115 on October 12, 2007.",
       "Homepage captures begin March 27, 2002. Full content pages fall in July–November 2003. Later captures run through 2020 under subsequent ownership.",
@@ -231,6 +251,8 @@ export const timeline: TimelineEntry[] = [
       "All four DVD titles were recovered from the catalog. v3.0 Waterproof was added July 19, 2005; v4 The Breakers was added September 13, 2005. On June 15 and November 5, 2006 they are the top four bestsellers.",
       "He is a 3-time regional freestyle champion jetskier. The 2002–2009 rider profile and the 2004 sponsor page record freestyle riding and competition in region #3.",
       "He hosted bi-monthly jetski wave-surfing beach events at Long Beach and Westport, Washington.",
+      "SkiSurfing also sold freestyle and racing accessories and apparel alongside the DVDs.",
+      "Breaking his leg practicing backflip pre-jumps shifted him, in his words, “from an athlete to an administrator.” He bought into PNW PWC racing, served as PWC liaison on the Washington State Boating Safety Council, and worked with the American Watercraft Association on rider rights.",
       "Tagline on the early site: “SkiSurfing.Com - JetSki Surfing - The New Age of Surfing is Powered!”",
       "DVD masters and rips were not on the public YouTube channels inventoried December 17, 2026.",
     ],
@@ -257,6 +279,7 @@ export const timeline: TimelineEntry[] = [
       "Seattle electronic music. The oldest YouTube upload is “Civil X - The Hack,” April 18, 2013. The 2016 originals of “I Don’t Know You” and “There Was A Time” went up April 24, 2016.",
     details: [
       "The 2017 staff bio says he moved to Seattle in 1993 to play guitar in a grunge band and ended up on bass in a metal band, then built CiViLX as a self-taught producer.",
+      "He plays most instruments and sings, with guitar as his favorite, and composed the 12-track electronic rock opera The System.",
       "ReverbNation ranked CiViLX #1 Seattle EDM on March 25, 2013. civilxmusic.com is archived from January 10, 2015.",
       "CiViLX Radio, the ElectroGoGo Night series, and Virtual Raver are recovered from the 2015–2019 site.",
     ],
@@ -299,17 +322,33 @@ export const timeline: TimelineEntry[] = [
     more: { href: "#civilx", label: "Hear the arc" },
   },
   {
+    id: "flight-school",
+    years: "After the IT years",
+    title: "Flight school",
+    place: "Washington",
+    disciplines: ["aviation"],
+    summary:
+      "After a life-altering event, he put a 30-year IT business on hold and went back to flight school, after tens of thousands of simulator hours. Captain Christopher is a personal handle for this chapter.",
+    details: [
+      "His own line from those years: “I fly like a bird, swim like a fish.”",
+      "Six months into flight school he closed the IT business: “I’ll never do IT again!!!”",
+      "He trained in flight school and did not complete a formal pilot’s license. Captain Christopher is a personal title, not a license.",
+    ],
+    more: { href: "#aviation", label: "Flying films" },
+  },
+  {
     id: "captain",
     years: "2020–2026",
     title: "Captain Christopher",
     place: "Washington skies",
     disciplines: ["aviation"],
     summary:
-      "141 flying videos on @CPRman, about 874 minutes. Cessna 150M flights, beach-airport landings at Copalis Beach and Ocean Shores, Mt. Baker, the San Juan Islands, and the Cascades.",
+      "141 flying videos on @CPRman, about 874 minutes. Cessna 150M films, beach-airport landings at Copalis Beach and Ocean Shores, Mt. Baker, the San Juan Islands, and the Cascades. Captain Christopher is the personal handle on those films.",
     details: [
       "The catalog includes a film he marks as his 100th flying video.",
       "It also includes a Campbell River helicopter ride on Vancouver Island, filmed July 29, 2022.",
       "The My Flying Videos playlist holds 136 films, about 875 minutes. The 141 figure is the broader flying catalog.",
+      "Catalog titles stay as published on YouTube. Captain Christopher remains a personal handle for the films.",
     ],
     more: { href: "#gallery", label: "Flying films" },
   },
@@ -334,7 +373,7 @@ export const timeline: TimelineEntry[] = [
     place: "Washington trails",
     disciplines: ["aviation"],
     summary:
-      "Jeep 4xe and ORV wheeling, a Sur Ron electric dirt bike, and 21 RC crawling videos.",
+      "Jeep 4xe and ORV wheeling, a Sur Ron electric dirt bike with about 80 miles of range, and 21 RC crawling videos. The same Jeep and dirt bikes later carried the mineral prospecting.",
     details: [
       "The off-road catalog is about 42 videos and 219 minutes.",
       "Named passages include Walker Valley ORV, Split Rock, and the Sur Ron film “Walker Valley Sur Ron Electric Dirt Bike Action FULL.”",
@@ -373,8 +412,10 @@ export const timeline: TimelineEntry[] = [
     place: "Washington, and the shows",
     disciplines: ["gems"],
     summary:
-      "A mineral business selling local minerals and jade. He cuts and polishes his own stones and runs large Facebook mineral and jade groups.",
+      "A mineral business selling local minerals and jade. After geology at the University of Washington online, he never looked back. He prospects local Washington minerals, cuts and polishes his own stones, and runs large Facebook mineral and jade groups.",
     details: [
+      "The 12-verb creator creed sits with this work: Investigate. Explore. Identify. Prospect. Locate. Collect. Classify. Process. Create. Produce. Display. Sell. Each venture fuels the next.",
+      "He took geology at UW online, then prospected local Washington minerals with his Jeep and dirt bikes, including an 80-mile electric dirt bike.",
       "An ultraviolet mineral he calls Pixie Dust Quartz. A short under that name was uploaded June 3, 2026, and as of October 2026 it is described as a new discovery.",
       "The GemStoneWood playlist holds 119 films, about 309 minutes.",
       "The rockhounding catalog counted separately is 102 videos (about 310 minutes) and 36 shorts.",
@@ -426,7 +467,7 @@ export const galleryFilters: { id: "all" | GalleryCategory; label: string }[] = 
 ];
 
 export const galleryLedes: Record<GalleryCategory, string> = {
-  flying: "141 flying videos on @CPRman, about 874 minutes. Five standouts.",
+  flying: "141 flying videos on @CPRman, about 874 minutes. Five standouts. Titles stay as published. Captain Christopher is a personal handle.",
   drone: "119 drone videos, about 522 minutes, from 4K60 to the 2026 8K60 pieces.",
   offroad: "About 42 off-road videos and 21 RC crawling videos. Four standouts.",
   coast: "Seventeen onewheel, scooter, and bike videos, about 73 minutes. Three standouts.",
