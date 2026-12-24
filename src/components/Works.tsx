@@ -56,7 +56,8 @@ export function Works({ onPlay }: { onPlay: (video: Playable) => void }) {
               <h3 className="mt-2 font-serif text-2xl tracking-tight">Asheron’s Call & The Agency</h3>
               <p className="mt-3 text-sm leading-relaxed text-muted">
                 cprac.com is “CPRmans Asherons Call Site,” with his AC Map 1.3 and macro scripts. The Agency clan page
-                records 120 people on February 28, 2002.
+                records 120 people on February 28, 2002. He ran one of the game’s larger allegiances. Nearby 1990s work
+                included VRML worlds at cprinternational.com/vrml/.
               </p>
             </article>
           </div>
@@ -171,7 +172,8 @@ export function Works({ onPlay }: { onPlay: (video: Playable) => void }) {
           From 2001 to 2007 he built JetSkiNews.com into a busy personal-watercraft community, then later sold the site.
           He kept the forums, the rankings, and the advertising, negotiated the sale, and consulted for a year. He hosted
           bi-monthly jetski wave-surfing beach events at Long Beach and Westport, Washington. From 2003 to 2008 he wrote,
-          produced, directed, and released four SkiSurfing films.
+          produced, directed, and released four SkiSurfing films. The shop also sold freestyle and racing accessories and
+          apparel beside those DVDs.
         </p>
         <details className="dig-deeper mt-6 max-w-2xl">
           <summary>
@@ -179,9 +181,13 @@ export function Works({ onPlay }: { onPlay: (video: Playable) => void }) {
             <span>JetSkiNews figures and competition notes</span>
           </summary>
           <div className="dig-body">
-            Recovered notes put the site at 20,000 pages of content and the sale at $60,000. Those two figures are
-            Christopher’s own. He has also described a 3-time regional freestyle championship run. The four films later
-            traveled widely.
+            For early client Robert Sand he built the business plan, brand, website jetskimechanic.com, and tagline
+            “Because no one remembers second place.” When the top PWC news site twice refused ad space, he launched
+            JetSkiNews.com himself. Recovered notes put the site at 20,000 pages of content and the sale at $60,000.
+            Those two figures are Christopher’s own. He has also described a 3-time regional freestyle championship run.
+            After a broken leg in backflip practice, he moved from riding to administration: PNW PWC racing, PWC liaison
+            on the Washington State Boating Safety Council, and rider-rights work with the American Watercraft
+            Association. The four films later traveled widely.
           </div>
         </details>
         <p className="mt-4 max-w-2xl text-sm leading-relaxed text-faint">
@@ -329,8 +335,10 @@ export function Works({ onPlay }: { onPlay: (video: Playable) => void }) {
               <h3 className="mt-2 font-serif text-2xl tracking-tight">From Seattle bands to CiViLX</h3>
               <p className="mt-3 text-sm leading-relaxed text-muted">
                 The 2017 staff bio says he moved to Seattle in 1993 to be a guitarist in a grunge band and ended up
-                playing bass for a metal band. He describes himself as a self-taught musician who plays over 20
-                instruments. “I Made This,” January 2011, is the first true electronica album page: 11 tracks.
+                playing bass for a metal band. The recovered 1997 Dangerous Meat page lists Christopher Riley aka CPRman
+                on bass. He plays most instruments and sings, with guitar as his favorite, and composed the 12-track
+                electronic rock opera The System. “I Made This,” January 2011, is the first true electronica album page:
+                11 tracks.
               </p>
             </article>
             <article className="plate p-5 md:p-6">
@@ -415,9 +423,10 @@ export function Works({ onPlay }: { onPlay: (video: Playable) => void }) {
             Jade, quartz, and the cut of the stone.
           </h2>
           <p className="mt-4 leading-relaxed text-muted">
-            A mineral business selling local minerals and jade. He cuts and polishes his own stones and runs large
-            Facebook mineral and jade groups. The films take in Washington material and also Canadian jade, Wyoming
-            jade, and ultraviolet calcite.
+            A mineral business selling local minerals and jade. After geology at the University of Washington online, he
+            never looked back. He prospects local Washington minerals with his Jeep and dirt bikes, cuts and polishes his
+            own stones, and runs large Facebook mineral and jade groups. The films take in Washington material and also
+            Canadian jade, Wyoming jade, and ultraviolet calcite.
           </p>
           <p className="mt-4 leading-relaxed text-muted">
             An ultraviolet mineral he calls Pixie Dust Quartz. A short by that name was uploaded June 3, 2026, and as of
@@ -454,8 +463,9 @@ export function Works({ onPlay }: { onPlay: (video: Playable) => void }) {
           <h3 className="font-serif text-2xl">Company record</h3>
           <p className="mt-3 max-w-3xl text-sm leading-relaxed text-muted">
             Christopher Computing, CPR International, and Seattle Software Manufacturing Operations, owner and operator
-            from May 1993, after the move from Cupertino on May 15, 1993. The 2020 resume credits 260+ commercial and
-            end-user websites, portals, and web communities, and lists him as co-founder and developer of Biziful
+            from May 1993, after the move from Cupertino on May 15, 1993. The downtown Seattle IT office sat on the 29th
+            floor of 1000 2nd Ave. He later put that practice on hold and closed the IT business. The 2020 resume
+            credits 260+ commercial and end-user websites, portals, and web communities, and lists him as co-founder and developer of Biziful
             Business Development. The 2019 resume traces the same practice from CPR International to Christopher
             Computing to Seattle Software Manufacturing Ops. CPR International is archived from May 30, 1997, including
             two 1998 resume captures. CPR Extreme is archived from December 5, 1998. Christopher Computing’s recovered

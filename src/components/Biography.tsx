@@ -1,3 +1,4 @@
+import { creatorCreed } from "../content";
 import { fineArt } from "../fineArt";
 import { artByFilename } from "../media";
 import { murals } from "../murals";
@@ -26,21 +27,35 @@ export function Biography() {
         <div className="mt-8 grid gap-6 lg:grid-cols-[minmax(0,1.2fr)_minmax(16rem,0.8fr)]">
           <div className="copy-scrim space-y-4 p-5 text-lg leading-relaxed text-muted md:p-6">
             <p>
-              Christopher P. Riley got his first computer young, taught classmates how to use one, and never really
-              stopped taking things apart to see how they work. He grew up in Cupertino and moved to Seattle on May 15,
-              1993.
+              Christopher P. Riley grew up in Cupertino with an electrician father and a recreational-therapist mother:
+              systems and machines on one side, play, outdoors, and community on the other. He got his first computer
+              young, taught classmates how to use one, and never really stopped taking things apart to see how they work.
+              He moved to Seattle on May 15, 1993.
             </p>
             <p>
               The through-line is simple: if a tool does not exist yet, he tries to build it. That habit runs through
               websites, games, music, flying films, and the rock shop.
             </p>
-            <DigDeeper label="School, first computer, and the early Seattle practice">
+            <p className="font-serif text-xl leading-snug text-ivory md:text-2xl">{creatorCreed}</p>
+            <p>
+              Each venture fuels the next. The same twelve verbs later sit with the stones: find it, learn it, make
+              something, and put it where people can see it.
+            </p>
+            <DigDeeper label="School, first computer, Pike Graphics, and the early Seattle practice">
               <ul className="space-y-2">
                 <li>The January 1998 resume records a first computer, an Atari 800, at age 6, and computer classes by junior high.</li>
-                <li>Monte Vista High School, De Anza Junior College, and design work at Pike Graphics sit in the Cupertino years.</li>
+                <li>In fifth grade he taught his teachers how to use the school’s TRS-80 computers.</li>
+                <li>At Kennedy Junior High in Cupertino he served as a TA for Mr. Ogden’s computer classes.</li>
+                <li>Childhood time around video-game creator David Heller came through his best friend Adam.</li>
+                <li>Monte Vista High School and De Anza Junior College sit in the Cupertino years.</li>
                 <li>
-                  Since May 1993 he has owned and operated Christopher Computing, CPR International, and later Seattle
-                  Software Manufacturing Operations.
+                  Around ages 18–19 he helped his buddy Stuart Pike at Pike Graphics, working Macs and Adobe desktop
+                  publishing, in exchange for stick time on Stuart’s WWII flight sim. That shop time opened a long design
+                  and IT career.
+                </li>
+                <li>
+                  Since May 1993 he owned and operated Christopher Computing, CPR International, and later Seattle
+                  Software Manufacturing Operations. The downtown Seattle IT office sat on the 29th floor of 1000 2nd Ave.
                 </li>
                 <li>
                   Early Seattle work included laptop troubleshooting, custom graphics workstations, network wiring, alpha
@@ -88,14 +103,17 @@ export function Biography() {
               Dangerous Meat
             </h2>
             <p className="mt-5 text-lg leading-relaxed text-muted">
-              Christopher moved north to play guitar in a grunge band and ended up on bass in a metal band. Dangerous
-              Meat is that chapter: loud rooms, handmade graphics, and a recovered 1998 logo.
+              Christopher moved north to play guitar in a grunge band and ended up on bass in a metal band. The recovered
+              1997 Dangerous Meat page lists Christopher Riley aka CPRman on bass. Dangerous Meat is that chapter: loud
+              rooms, handmade graphics, and a recovered logo.
             </p>
             <DigDeeper label="Band years and the later self-taught musician">
               <p>
-                The 2017 CiViLX staff bio keeps the through-line: a self-taught musician who plays many instruments,
-                writes music and lyrics, and later built CiViLX as a producer. Dangerous Meat stays its own chapter,
-                separate from the later electronic catalog.
+                The official Dangerous Meat site at cprinternational.com/dm/ is archived from May 30, 1997, with a 1997
+                copyright. The 2017 CiViLX staff bio keeps the through-line: a self-taught musician who plays most
+                instruments and sings, with guitar as his favorite, writes music and lyrics, and later built CiViLX as a
+                producer. He composed the 12-track electronic rock opera The System. Dangerous Meat stays its own
+                chapter, separate from the later electronic catalog.
               </p>
             </DigDeeper>
           </div>
@@ -125,11 +143,25 @@ export function Biography() {
             </h2>
             <p className="mt-5 text-lg leading-relaxed text-muted">
               Christopher built and ran a gaming and web network that hosted news, chat, radio, add-on packs, and the
-              CPRcade multiplayer interface. He still talks about CPRcade as the piece he is proudest of.
+              CPRcade multiplayer interface. He still talks about CPRcade as the piece he is proudest of. The same years
+              held early VRML worlds, squad play, and long nights in other people’s games.
             </p>
-            <DigDeeper label="Archive notes, CPRcade tools, and the RealNetworks interviews">
+            <DigDeeper label="Archive notes, VRML, squads, CPRcade tools, and the RealNetworks interviews">
               <ul className="space-y-2">
                 <li>CPR Extreme is archived from December 5, 1998. The February 2, 1999 staff page lists him as Editor in Chief / Prez.</li>
+                <li>
+                  cprinternational.com/vrml/ held 1990s VRML worlds: early 3D virtual-reality web spaces, including a mall
+                  and a well room.
+                </li>
+                <li>
+                  In SubSpace he led the #1 squad Assassin’s, Leader CPRman, and took 1st Place in WarZoneWest in October
+                  1997.
+                </li>
+                <li>
+                  In Asheron’s Call he ran one of the game’s larger allegiances. cprac.com is the recovered CPRman site
+                  for that work.
+                </li>
+                <li>Later years included World of Warcraft, PUBG, and lifelong flight simming.</li>
                 <li>CPRcade gathered MiniTeXt chat, Server Finder, CPR Radio, and File Friend in one free interface, released to the public in 2000.</li>
                 <li>HotMods carried game add-ons signed “ModMaster (CPRman).”</li>
                 <li>
@@ -169,11 +201,25 @@ export function Biography() {
                 For several years he rode and organized around Seattle as Scooter Bobomb, including Onewheel and
                 electric-vehicle group rides downtown.
               </p>
-              <DigDeeper label="SkiSurfing films, JetSkiNews, and the ride archive">
+              <DigDeeper label="JetSkiNews origin, SkiSurfing films, and water leadership">
                 <ul className="space-y-2">
+                  <li>
+                    For early client Robert Sand he built the business plan, brand, website jetskimechanic.com, and
+                    tagline “Because no one remembers second place.” That shop is still running more than 25 years later.
+                  </li>
+                  <li>
+                    When the top PWC news site twice refused to sell ad space, Christopher launched JetSkiNews.com
+                    himself. His account is that it overtook that site and became the world’s largest PWC news and
+                    information source within 3 months. The site was later sold. Sale figures stay inside this card.
+                  </li>
                   <li>He hosted bi-monthly jetski wave-surfing beach events at Long Beach and Westport, Washington.</li>
                   <li>He wrote, produced, directed, and released four SkiSurfing films that traveled widely.</li>
-                  <li>JetSkiNews.com grew into a large personal-watercraft site and was later sold. Sale figures stay inside this card.</li>
+                  <li>SkiSurfing also sold freestyle and racing accessories and apparel alongside the DVDs.</li>
+                  <li>
+                    Breaking his leg practicing backflip pre-jumps shifted him “from an athlete to an administrator.” He
+                    bought into PNW PWC racing, served as PWC liaison on the Washington State Boating Safety Council, and
+                    worked with the American Watercraft Association on rider rights.
+                  </li>
                   <li>Competition results and lifetime vehicle counts stay in the archive timeline for anyone who wants them.</li>
                 </ul>
               </DigDeeper>
@@ -209,6 +255,10 @@ export function Biography() {
         <h2 id="system-title" className="display text-4xl md:text-6xl">
           The System · 12 tracks
         </h2>
+        <p className="mt-4 max-w-3xl text-lg leading-relaxed text-muted">
+          He plays most instruments and sings, with guitar as his favorite. The System is the 12-track electronic rock
+          opera he composed.
+        </p>
         <ol className="mt-6 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
           {systemTracks.map((track, index) => (
             <li key={track} className="hud-frame px-4 py-3 text-sm">
