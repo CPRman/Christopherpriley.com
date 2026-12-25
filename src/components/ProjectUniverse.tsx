@@ -49,6 +49,24 @@ export function ProjectUniverse() {
                       </div>
                       <h4 className="display mt-3 text-3xl">{project.title}</h4>
                       <p className="mt-2 text-sm leading-relaxed text-muted">{project.summary}</p>
+                      {project.links?.some((link) => link.href.includes("genisly.com")) ? (
+                        <p className="live-jump-row mt-3">
+                          {project.links
+                            .filter((link) => link.href.includes("genisly.com"))
+                            .map((link) => (
+                              <a
+                                key={link.href}
+                                href={link.href}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="live-jump"
+                              >
+                                <strong>{link.label}</strong>
+                                <span aria-hidden="true">↗</span>
+                              </a>
+                            ))}
+                        </p>
+                      ) : null}
                       <DigDeeper label={`More on ${project.title}`}>
                         <p className="text-xs uppercase tracking-[0.16em] text-faint">{statusCopy[project.status]}</p>
                         <ul className="mt-3 space-y-2 text-sm leading-relaxed text-muted">
@@ -59,7 +77,13 @@ export function ProjectUniverse() {
                         {project.links?.length ? (
                           <p className="mt-3 flex flex-wrap gap-3 text-sm">
                             {project.links.map((link) => (
-                              <a key={link.href} href={link.href} target="_blank" rel="noreferrer" className="text-cyan underline">
+                              <a
+                                key={link.href}
+                                href={link.href}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="text-cyan underline"
+                              >
                                 {link.label}
                               </a>
                             ))}

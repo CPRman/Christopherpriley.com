@@ -16,7 +16,17 @@ export const publicLinks = {
   bases: "https://bases.site",
   echoes: "https://echoesracing.com",
   genisly: "https://genisly.com",
+  chris_coder: "https://cc.genisly.com",
+  gemtrail: "https://gt.genisly.com",
+  civilx_video_studio: "https://cvs.genisly.com",
 } as const;
+
+export const genislyLiveSites = [
+  { label: "Genisly", href: publicLinks.genisly, host: "genisly.com", note: "Main software portal" },
+  { label: "Chris Coder", href: publicLinks.chris_coder, host: "cc.genisly.com", note: "Programming lab" },
+  { label: "GemTrail", href: publicLinks.gemtrail, host: "gt.genisly.com", note: "Field maps" },
+  { label: "CiViLX Video Studio", href: publicLinks.civilx_video_studio, host: "cvs.genisly.com", note: "Video studio" },
+] as const;
 
 export const sameAs = [
   "https://music.apple.com/us/artist/civilx/910755622",
@@ -33,6 +43,9 @@ export const sameAs = [
   "https://bases.site",
   "https://echoesracing.com",
   "https://genisly.com",
+  "https://cc.genisly.com",
+  "https://gt.genisly.com",
+  "https://cvs.genisly.com",
 ] as const;
 
 export const civilxStoryVideos = [
