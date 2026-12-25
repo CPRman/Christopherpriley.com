@@ -81,10 +81,13 @@ export function GenislySpotlight() {
                   >
                     <img src={item.mural.file} alt="" width={1600} height={900} />
                     <span>
-                      <strong>{item.title}</strong>
-                      <em>
-                        {item.note} <span aria-hidden="true">↗</span>
-                      </em>
+                      <strong>
+                        {item.title}{" "}
+                        <span className="live-arrow" aria-hidden="true">
+                          ↗
+                        </span>
+                      </strong>
+                      <em>{item.note}</em>
                     </span>
                   </a>
                 ) : (
