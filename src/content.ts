@@ -226,11 +226,11 @@ export const timeline: TimelineEntry[] = [
     place: "Seattle practice",
     disciplines: ["tech", "sports"],
     summary:
-      "Built JetSkiNews.com to 20,000 pages of content, the personal-watercraft site his resume calls the world’s largest, and sold it for $60,000. He kept the forums as admin and as a user, held the search rankings, managed advertising, negotiated the sale, and consulted for a year through the transition.",
+      "Built JetSkiNews.com to 20,000 pages of content, the personal-watercraft site his resume calls the world’s largest, and later sold the site. He kept the forums as admin and as a user, held the search rankings, managed advertising, negotiated the sale, and consulted for a year through the transition.",
     details: [
       "Christopher’s account of the start: he built the business plan, brand, website jetskimechanic.com, and tagline “Because no one remembers second place” for early client Robert Sand. That shop is still running more than 25 years later.",
       "When the top PWC news site twice refused to sell ad space, he launched JetSkiNews.com himself. His account is that it overtook that site and became the world’s largest PWC news and information source within 3 months.",
-      "The recovered record puts the site at 20,000 pages of content and the sale at $60,000. Those two figures are Christopher’s own; they do not appear in the archived page text.",
+      "The recovered record puts the site at 20,000 pages of content. That figure is Christopher’s own; it does not appear in the archived page text.",
       "Homepage “Total JSN Users” grows from 724 on February 24, 2004 to 13,115 on October 12, 2007.",
       "Homepage captures begin March 27, 2002. Full content pages fall in July–November 2003. Later captures run through 2020 under subsequent ownership.",
       "An archived user profile for CPRman exists from January 31, 2004. The later Chris_Riley forum profile lists Administrator, 2,494 posts, joined June 11, 2003.",
@@ -908,6 +908,7 @@ export const nav = [
   { href: "#murals", label: "Murals" },
   { href: "#story", label: "Story" },
   { href: "#universe", label: "Universe" },
+  { href: "#software", label: "Software" },
   { href: "#games", label: "Games" },
   { href: "#ai-lab", label: "AI Lab" },
   { href: "#vault", label: "Vault" },

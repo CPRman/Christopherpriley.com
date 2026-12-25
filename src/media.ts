@@ -15,6 +15,7 @@ export const publicLinks = {
   civilx_facebook: "https://www.facebook.com/DJCiViLX/",
   bases: "https://bases.site",
   echoes: "https://echoesracing.com",
+  genisly: "https://genisly.com",
 } as const;
 
 export const sameAs = [
@@ -31,6 +32,7 @@ export const sameAs = [
   "https://www.facebook.com/DJCiViLX/",
   "https://bases.site",
   "https://echoesracing.com",
+  "https://genisly.com",
 ] as const;
 
 export const civilxStoryVideos = [

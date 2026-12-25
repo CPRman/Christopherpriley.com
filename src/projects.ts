@@ -474,7 +474,7 @@ export const universeProjects: UniverseProject[] = [
     statusLabel: "Ongoing practice",
     summary: "Decades of websites, communities, and project pages across music, minerals, games, and software.",
     deeper: [
-      "Recent public project sites include Gem Stone Wood, BASES, and ECHOES.",
+      "Recent public project sites include Genisly, Gem Stone Wood, BASES, and ECHOES.",
       "The practice covers hosting, DNS, HTTPS, and companion pages for apps and games.",
     ],
     mural: "/media/murals/cpr-extreme-cprcade.webp",
