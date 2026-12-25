@@ -13,6 +13,7 @@ const links = [
   { label: "Gem Stone Wood", href: publicLinks.gem_stone_wood, note: "Minerals, jade, and the lapidary shop" },
   { label: "Gem Stone Wood Facebook", href: publicLinks.gem_stone_wood_facebook, note: "Local minerals and jade" },
   { label: "DJ CiViLX", href: publicLinks.civilx_facebook, note: "CiViLX on Facebook" },
+  { label: "Genisly", href: publicLinks.genisly, note: "Independent software from the Pacific Northwest" },
   { label: "BASES", href: publicLinks.bases, note: "Fight for the Way Home" },
   { label: "ECHOES", href: publicLinks.echoes, note: "Off-road simulator experiment archive" },
   { label: "GitHub", href: publicLinks.github, note: "CPRman" },

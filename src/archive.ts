@@ -235,7 +235,7 @@ export const archiveTimeline: ArchiveEntry[] = [
     place: "Homepage “Total JSN Users”",
     tags: ["water"],
     summary:
-      "Archived homepages show registered users growing from 724 on February 24, 2004 to 13,115 on October 12, 2007. The 20,000 pages of content and the $60,000 sale remain Christopher’s own figures; neither number appears in the recovered archive text.",
+      "Archived homepages show registered users growing from 724 on February 24, 2004 to 13,115 on October 12, 2007. The 20,000 pages of content remain Christopher’s own figure; that number does not appear in the recovered archive text.",
     details: [
       "February 24, 2004: 724. August 14, 2004: 2,138. December 30, 2004: 2,880.",
       "March 6, 2005: 3,268. August 2, 2005: 4,887. March 20, 2006: 6,115. October 19, 2006: 7,931.",

@@ -183,15 +183,15 @@ export function Works({ onPlay }: { onPlay: (video: Playable) => void }) {
           <div className="dig-body">
             For early client Robert Sand he built the business plan, brand, website jetskimechanic.com, and tagline
             “Because no one remembers second place.” When the top PWC news site twice refused ad space, he launched
-            JetSkiNews.com himself. Recovered notes put the site at 20,000 pages of content and the sale at $60,000.
-            Those two figures are Christopher’s own. He has also described a 3-time regional freestyle championship run.
+            JetSkiNews.com himself. Recovered notes put the site at 20,000 pages of content. That figure is Christopher’s
+            own. He has also described a 3-time regional freestyle championship run.
             After a broken leg in backflip practice, he moved from riding to administration: PNW PWC racing, PWC liaison
             on the Washington State Boating Safety Council, and rider-rights work with the American Watercraft
             Association. The four films later traveled widely.
           </div>
         </details>
         <p className="mt-4 max-w-2xl text-sm leading-relaxed text-faint">
-          The 20,000 pages and the $60,000 sale are Christopher’s own figures. Archived homepages independently show
+          The 20,000 pages are Christopher’s own figure. Archived homepages independently show
           registered users growing from 724 in February 2004 to 13,115 in October 2007. The resume records #1 Google
           rankings for categories including “jet ski video” and “jet ski DVD.” The store ran on osCommerce.
           SkiSurfing.com is archived from June 5, 2002, described as a PWCToday partner, with meta credits to CPR

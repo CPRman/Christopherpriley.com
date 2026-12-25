@@ -19,6 +19,9 @@ export function Footer() {
           <p className="mt-3 max-w-xl text-sm leading-relaxed text-faint">{archiveSourceNote}</p>
         </div>
         <div className="flex flex-col gap-3 text-sm">
+          <a href={publicLinks.genisly} target="_blank" rel="noreferrer" className="text-gold underline decoration-gold/30 underline-offset-4">
+            Genisly
+          </a>
           <a href={publicLinks.youtube_cprman} target="_blank" rel="noreferrer" className="text-gold underline decoration-gold/30 underline-offset-4">
             @CPRman
           </a>

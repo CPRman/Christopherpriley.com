@@ -210,7 +210,7 @@ export function Biography() {
                   <li>
                     When the top PWC news site twice refused to sell ad space, Christopher launched JetSkiNews.com
                     himself. His account is that it overtook that site and became the world’s largest PWC news and
-                    information source within 3 months. The site was later sold. Sale figures stay inside this card.
+                    information source within 3 months. The site was later sold.
                   </li>
                   <li>He hosted bi-monthly jetski wave-surfing beach events at Long Beach and Westport, Washington.</li>
                   <li>He wrote, produced, directed, and released four SkiSurfing films that traveled widely.</li>

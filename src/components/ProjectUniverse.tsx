@@ -1,4 +1,5 @@
 import { fineArt } from "../fineArt";
+import { publicLinks } from "../media";
 import { projectsByWorld, statusCopy, universeProjects, worldCopy, type ProjectWorld } from "../projects";
 import { ArtPortal } from "./ArtPortal";
 import { DigDeeper } from "./DigDeeper";
@@ -22,6 +23,27 @@ export function ProjectUniverse() {
           card. Open a card only if you want the longer story.
         </p>
         <p className="mt-3 text-sm text-faint">{universeProjects.length} indexed projects from the December 2026 handoff.</p>
+
+        <article id="software" className="plate mt-10 max-w-4xl p-6 md:p-8" aria-labelledby="genisly-title">
+          <p className="text-[0.72rem] uppercase tracking-[0.22em] text-gold">Software · Seattle · December 2026</p>
+          <h3 id="genisly-title" className="display mt-2 text-4xl md:text-5xl">
+            Genisly
+          </h3>
+          <p className="mt-2 font-serif text-lg italic text-gold/90">Independent software from the Pacific Northwest</p>
+          <p className="mt-4 max-w-3xl text-base leading-relaxed text-muted">
+            Christopher P. Riley’s independent software company in Seattle, launched in December 2026. Genisly is the
+            umbrella software portal for his multiplayer worlds BASES and ECHOES, local AI tools Elivanna, Odysseus, and
+            Chris Coder, and the field app GemTrail.
+          </p>
+          <a
+            href={publicLinks.genisly}
+            target="_blank"
+            rel="noreferrer"
+            className="mt-5 inline-flex min-h-11 items-center text-sm text-cyan underline decoration-cyan/30 underline-offset-4"
+          >
+            Visit genisly.com
+          </a>
+        </article>
 
         {worlds.map((world) => (
           <div key={world} id={world === "games" ? "games" : world === "ai" ? "ai-lab" : world === "geology" ? "geology" : undefined} className="mt-12">

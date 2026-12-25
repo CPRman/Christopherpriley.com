@@ -17,6 +17,7 @@ const ticker = [
   "CAPTAIN CHRISTOPHER",
   "GEM STONE WOOD",
   "BASES",
+  "GENISLY",
   "SKISURFING",
   "ELIVANNA",
   "ONE LIFE, MANY WORLDS",
