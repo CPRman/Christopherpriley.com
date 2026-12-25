@@ -26,11 +26,11 @@ export function PhotoGallery() {
     <section id="gallery" className="world-stage relative isolate overflow-hidden" aria-labelledby="gallery-title">
       <ArtPortal art={fineArt["pacific-wave-seattle"]} tone="overlay" intensity="veil" />
       <div className="relative mx-auto max-w-7xl px-4 py-16 md:px-8 md:py-24">
-      <Eyebrow index="06">Photography & film stills</Eyebrow>
-      <h2 id="gallery-title" className="display mt-4 text-5xl md:text-7xl">
+      <Eyebrow index="07">Photography & film stills</Eyebrow>
+      <h2 id="gallery-title" className="display mt-4 max-w-4xl text-5xl md:text-7xl">
         High-res lightbox gallery
       </h2>
-      <p className="mt-4 max-w-2xl text-lg leading-relaxed text-muted">
+      <p className="copy-scrim mt-4 max-w-2xl p-4 text-lg leading-relaxed text-muted">
         Sixteen verified 1600×900 stills across Aviation, Drone, CiViLX, Jade, and Off-Road. Tap to zoom. Use Esc or
         arrow keys, or tap Close on a phone.
       </p>
@@ -64,7 +64,7 @@ export function PhotoGallery() {
             <button
               type="button"
               onClick={() => setIndex(stillIndex)}
-              className="plate group block w-full overflow-hidden text-left"
+              className="plate iridescent-frame group block w-full overflow-hidden text-left"
             >
               <img
                 src={still.file}

@@ -2,7 +2,9 @@ import { useCallback, useEffect, useState } from "react";
 import type { Playable } from "./content";
 import { ArchiveTimeline } from "./components/ArchiveTimeline";
 import { Biography } from "./components/Biography";
+import { ChapterBar } from "./components/ChapterBar";
 import { ChapterShell } from "./components/ChapterShell";
+import { CommunityService } from "./components/CommunityService";
 import { CinemaHub } from "./components/CinemaHub";
 import { DroneInterlude } from "./components/DroneInterlude";
 import { FatherTribute } from "./components/FatherTribute";
@@ -45,6 +47,7 @@ export default function App() {
       <div className="grain" aria-hidden="true" />
       <div className="halftone" aria-hidden="true" />
       <Header />
+      <ChapterBar />
       <main id="content">
         <Hero />
         <PaintDivider kind="torn" />
@@ -55,42 +58,46 @@ export default function App() {
         <ChapterShell numeral="CH. II" kicker="Origins">
           <Biography />
         </ChapterShell>
+        <PaintDivider kind="stroke" />
+        <ChapterShell numeral="CH. III" kicker="Service">
+          <CommunityService />
+        </ChapterShell>
         <PaintDivider kind="stroke" flip />
-        <ChapterShell numeral="CH. III" kicker="Universe">
+        <ChapterShell numeral="CH. IV" kicker="Universe">
           <ProjectUniverse />
         </ChapterShell>
         <PaintDivider kind="torn" flip />
-        <ChapterShell numeral="CH. IV" kicker="Works">
+        <ChapterShell numeral="CH. V" kicker="Works">
           <Works onPlay={setVideo} />
         </ChapterShell>
         <PaintDivider kind="drip" flip />
-        <ChapterShell numeral="CH. V" kicker="Flight">
+        <ChapterShell numeral="CH. VI" kicker="Flight">
           <DroneInterlude />
         </ChapterShell>
         <PaintDivider kind="stroke" />
-        <ChapterShell numeral="CH. VI" kicker="Stills">
+        <ChapterShell numeral="CH. VII" kicker="Stills">
           <PhotoGallery />
         </ChapterShell>
         <PaintDivider kind="torn" />
-        <ChapterShell numeral="CH. VII" kicker="Vault">
+        <ChapterShell numeral="CH. VIII" kicker="Vault">
           <GraffitiVault />
         </ChapterShell>
         <PaintDivider kind="drip" />
-        <ChapterShell numeral="CH. VIII" kicker="Cinema">
+        <ChapterShell numeral="CH. IX" kicker="Cinema">
           <CinemaHub onPlay={setVideo} />
         </ChapterShell>
         <PaintDivider kind="stroke" flip />
-        <ChapterShell numeral="CH. IX" kicker="Father">
+        <ChapterShell numeral="CH. X" kicker="Father">
           <FatherTribute onPlay={setVideo} />
         </ChapterShell>
         <PaintDivider kind="torn" flip />
-        <ChapterShell numeral="CH. X" kicker="Record">
+        <ChapterShell numeral="CH. XI" kicker="Record">
           <Timeline />
           <ArchiveTimeline />
           <Gallery onPlay={setVideo} />
         </ChapterShell>
         <PaintDivider kind="drip" flip />
-        <ChapterShell numeral="CH. XI" kicker="Reel">
+        <ChapterShell numeral="CH. XII" kicker="Reel">
           <Reel />
           <PublicLinks />
         </ChapterShell>

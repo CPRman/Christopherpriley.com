@@ -23,7 +23,7 @@ export function Works({ onPlay }: { onPlay: (video: Playable) => void }) {
         <div className="mx-auto max-w-6xl px-5 py-20 md:px-8 md:py-28">
           <Eyebrow index="03">Signature works</Eyebrow>
           <p className="mt-4 text-[0.72rem] uppercase tracking-[0.24em] text-gold">Flagship network</p>
-          <h2 id="cprextreme-title" className="mt-3 max-w-3xl font-serif text-4xl leading-[1.05] tracking-tight text-balance md:text-6xl">
+          <h2 id="cprextreme-title" className="display mt-3 max-w-3xl text-5xl md:text-7xl">
             CPR Extreme
           </h2>
           <p className="mt-2 text-sm text-cyan">cprextreme.com</p>
@@ -67,7 +67,7 @@ export function Works({ onPlay }: { onPlay: (video: Playable) => void }) {
 
       <section className="band" id="cprcade" aria-labelledby="cprcade-title">
         <div className="mx-auto max-w-6xl px-5 py-20 md:px-8 md:py-28">
-          <h2 id="cprcade-title" className="max-w-3xl font-serif text-4xl leading-[1.05] tracking-tight text-balance md:text-6xl">
+          <h2 id="cprcade-title" className="display max-w-3xl text-5xl md:text-7xl">
             CPRcade & HotMods.com
           </h2>
           <p className="mt-5 max-w-2xl text-pretty text-lg leading-relaxed text-muted">
@@ -165,7 +165,7 @@ export function Works({ onPlay }: { onPlay: (video: Playable) => void }) {
       <section id="films" className="world-stage relative isolate overflow-hidden" aria-labelledby="films-title">
         <ArtPortal art={fineArt["pacific-wave-seattle"]} tone="soft-light" intensity="veil" />
         <div className="relative mx-auto max-w-6xl px-5 py-20 md:px-8 md:py-28">
-        <h2 id="films-title" className="max-w-3xl font-serif text-4xl leading-[1.05] tracking-tight text-balance md:text-6xl">
+        <h2 id="films-title" className="display max-w-3xl text-5xl md:text-7xl">
           JetSkiNews.com & the four SkiSurfing DVDs
         </h2>
         <p className="copy-scrim mt-5 max-w-2xl p-5 text-pretty text-lg leading-relaxed text-muted">
@@ -316,7 +316,7 @@ export function Works({ onPlay }: { onPlay: (video: Playable) => void }) {
       <section className="world-stage relative isolate overflow-hidden" id="civilx" aria-labelledby="civilx-title">
         <ArtPortal art={fineArt["soundwave-chaos"]} tone="overlay" intensity="veil" />
         <div className="relative mx-auto max-w-6xl px-5 py-20 md:px-8 md:py-28">
-          <h2 id="civilx-title" className="max-w-3xl font-serif text-4xl leading-[1.05] tracking-tight text-balance md:text-6xl">
+          <h2 id="civilx-title" className="display max-w-3xl text-5xl md:text-7xl">
             CiViLX
           </h2>
           <p className="copy-scrim mt-5 max-w-2xl p-5 text-pretty text-lg leading-relaxed text-muted">

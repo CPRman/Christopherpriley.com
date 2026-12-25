@@ -18,17 +18,17 @@ export function Footer() {
           </p>
           <p className="mt-3 max-w-xl text-sm leading-relaxed text-faint">{archiveSourceNote}</p>
         </div>
-        <div className="flex flex-col gap-3 text-sm">
-          <a href={publicLinks.genisly} target="_blank" rel="noreferrer" className="text-gold underline decoration-gold/30 underline-offset-4">
+        <div className="flex flex-col gap-2 text-sm">
+          <a href={publicLinks.genisly} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center text-gold underline decoration-gold/30 underline-offset-4">
             Genisly
           </a>
-          <a href={publicLinks.youtube_cprman} target="_blank" rel="noreferrer" className="text-gold underline decoration-gold/30 underline-offset-4">
+          <a href={publicLinks.youtube_cprman} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center text-gold underline decoration-gold/30 underline-offset-4">
             @CPRman
           </a>
-          <a href={publicLinks.youtube_civilx} target="_blank" rel="noreferrer" className="text-cyan underline decoration-cyan/30 underline-offset-4">
+          <a href={publicLinks.youtube_civilx} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center text-cyan underline decoration-cyan/30 underline-offset-4">
             @civilxmusic
           </a>
-          <a href="#top" className="text-muted underline decoration-white/20 underline-offset-4">
+          <a href="#top" className="inline-flex min-h-11 items-center text-muted underline decoration-white/20 underline-offset-4">
             Back to the top
           </a>
         </div>

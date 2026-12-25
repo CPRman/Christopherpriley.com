@@ -34,7 +34,7 @@ export function CinemaHub({ onPlay }: { onPlay: (video: Playable) => void }) {
       <ArtPortal art={fineArt["soundwave-chaos"]} tone="screen" intensity="lush" />
       <ChromeSeal label="CIVILX" />
       <div className="relative mx-auto max-w-7xl px-4 py-16 md:px-8 md:py-24">
-      <Eyebrow index="08">Music & cinema</Eyebrow>
+      <Eyebrow index="09">Music & cinema</Eyebrow>
       <h2 id="cinema-title" className="display mt-4 max-w-[16ch] text-5xl md:max-w-none md:text-7xl">
         Playable CiViLX hub
       </h2>
@@ -121,7 +121,7 @@ export function CinemaHub({ onPlay }: { onPlay: (video: Playable) => void }) {
                 setCurrent(video);
                 setPlaying(true);
               }}
-              className={`flex min-h-12 w-full items-center justify-between rounded-xl border px-4 text-left text-sm ${
+              className={`copy-scrim flex min-h-12 w-full items-center justify-between rounded-xl border px-4 text-left text-sm ${
                 current.id === video.id ? "border-hot/50 bg-hot/10" : "border-white/10 hover:border-white/30"
               }`}
             >

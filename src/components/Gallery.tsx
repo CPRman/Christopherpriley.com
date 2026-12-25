@@ -21,12 +21,12 @@ export function Gallery({ onPlay }: { onPlay: (video: Playable) => void }) {
   const count = filter === "all" ? videos.length : videos.filter((video) => video.category === filter).length;
 
   return (
-    <section id="films-gallery" className="mx-auto max-w-6xl px-5 py-20 md:px-8 md:py-28" aria-labelledby="gallery-title">
+    <section id="films-gallery" className="mx-auto max-w-6xl px-5 py-20 md:px-8 md:py-28" aria-labelledby="films-gallery-title">
       <Eyebrow index="04">Picture</Eyebrow>
-      <h2 id="gallery-title" className="mt-4 max-w-3xl font-serif text-4xl leading-[1.05] tracking-tight text-balance md:text-6xl">
+      <h2 id="films-gallery-title" className="display mt-4 max-w-3xl text-5xl md:text-7xl">
         Standout films, ready when you are.
       </h2>
-      <p className="mt-5 max-w-2xl text-pretty text-lg leading-relaxed text-muted">
+      <p className="copy-scrim mt-5 max-w-2xl p-4 text-pretty text-lg leading-relaxed text-muted">
         Thumbnails only, until a film is chosen. Playback opens here. As of December 17, 2026, the @CPRman Videos tab
         held 436 uploads — 33:02:40, 47,131 views — and @civilxmusic held 139 videos, 9:38:02.
       </p>
@@ -65,7 +65,7 @@ export function Gallery({ onPlay }: { onPlay: (video: Playable) => void }) {
           const label = galleryFilters.find((item) => item.id === category)?.label ?? category;
           return (
             <div key={category}>
-              <h3 className="font-serif text-3xl tracking-tight">{label}</h3>
+              <h3 className="display text-4xl">{label}</h3>
               <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">{galleryLedes[category]}</p>
               <ul className="mt-5 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
                 {items.map((video) => (
@@ -89,7 +89,7 @@ function FilmCard({ video, onPlay }: { video: GalleryVideo; onPlay: (video: Play
     <button
       type="button"
       onClick={() => onPlay(video)}
-      className="plate group flex h-full w-full flex-col overflow-hidden text-left"
+      className="plate iridescent-frame group flex h-full w-full flex-col overflow-hidden text-left"
     >
       <span className="relative block aspect-video overflow-hidden bg-panel">
         {failed ? (
@@ -107,19 +107,19 @@ function FilmCard({ video, onPlay }: { video: GalleryVideo; onPlay: (video: Play
           />
         )}
         <span className="absolute inset-0 flex items-center justify-center">
-          <span className="flex h-12 w-12 items-center justify-center rounded-full bg-obsidian/75 text-ivory ring-1 ring-white/40">
+          <span className="flex h-12 w-12 items-center justify-center rounded-full bg-void/75 text-ivory ring-1 ring-white/40">
             <PlayGlyph />
           </span>
         </span>
         {video.badge ? (
-          <span className="absolute top-3 left-3 rounded-full bg-obsidian/80 px-2.5 py-1 text-[0.68rem] uppercase tracking-[0.14em] text-gold">
+          <span className="absolute top-3 left-3 rounded-full bg-void/80 px-2.5 py-1 text-[0.68rem] uppercase tracking-[0.14em] text-gold">
             {video.badge}
           </span>
         ) : null}
       </span>
       <span className="flex flex-1 flex-col gap-2 p-4">
         <span className="text-[0.68rem] uppercase tracking-[0.18em] text-gold">{video.channel}</span>
-        <span className="font-serif text-lg leading-snug">{video.title}</span>
+        <span className="text-lg leading-snug">{video.title}</span>
         {meta ? <span className="mt-auto text-sm text-faint">{meta}</span> : null}
         {video.note ? <span className="text-sm leading-relaxed text-muted">{video.note}</span> : null}
       </span>

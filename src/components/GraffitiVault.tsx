@@ -28,11 +28,11 @@ export function GraffitiVault() {
     <section id="vault" className="band spray world-stage relative isolate overflow-hidden" aria-labelledby="vault-title">
       <ArtPortal art={fineArt["pnw-tapestry"]} tone="soft-light" intensity="veil" />
       <div className="relative mx-auto max-w-7xl px-4 py-16 md:px-8 md:py-24">
-        <Eyebrow index="07">1998–2003 Originals Vault</Eyebrow>
+        <Eyebrow index="08">1998–2003 Originals Vault</Eyebrow>
         <h2 id="vault-title" className="display mt-4 max-w-4xl text-5xl md:text-7xl">
           1998–2003 Originals Vault
         </h2>
-        <p className="mt-4 max-w-3xl text-lg leading-relaxed text-muted">
+        <p className="copy-scrim mt-4 max-w-3xl p-4 text-lg leading-relaxed text-muted">
           The authentic recovered logos, banners, and animated GIFs live here in a framed vault. The main page leads with
           the 2026 murals. Tap any original to inspect it.
         </p>
@@ -66,7 +66,7 @@ export function GraffitiVault() {
               <button
                 type="button"
                 onClick={() => setIndex(artIndex)}
-                className="vault-tile plate flex h-full w-full flex-col items-center justify-center gap-3 p-3 text-left"
+                className="vault-tile plate iridescent-frame flex h-full w-full flex-col items-center justify-center gap-3 p-3 text-left"
               >
                 <img
                   src={art.file}

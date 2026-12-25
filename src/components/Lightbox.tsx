@@ -61,7 +61,7 @@ export function Lightbox({
         role="dialog"
         aria-modal="true"
         aria-label={item.alt}
-        className="relative z-10 flex max-h-[94svh] w-full max-w-6xl flex-col overflow-hidden rounded-2xl border border-white/15 bg-ink"
+        className="lightbox-panel relative z-10 flex max-h-[96svh] w-full max-w-6xl flex-col overflow-hidden rounded-2xl border border-white/15 bg-ink"
       >
         <div className="flex items-center justify-between gap-3 border-b border-white/10 px-4 py-3">
           <p className="min-w-0 truncate text-sm text-muted">
@@ -98,7 +98,7 @@ export function Lightbox({
             alt={item.alt}
             width={item.width}
             height={item.height}
-            className="max-h-[72svh] w-auto max-w-full object-contain"
+            className="max-h-[78svh] w-auto max-w-full object-contain"
           />
         </div>
         <p className="border-t border-white/10 px-4 py-3 text-sm leading-relaxed text-muted">{item.caption}</p>

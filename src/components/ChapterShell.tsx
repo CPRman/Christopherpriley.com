@@ -15,7 +15,7 @@ export function ChapterShell({
         <span className="chapter-numeral-code">{numeral}</span>
         <span className="chapter-numeral-kicker">{kicker}</span>
       </p>
-      <p className="chapter-mobile-kicker">
+      <p className="chapter-mobile-kicker reveal is-revealed">
         <span>{numeral}</span> {kicker}
       </p>
       {children}
