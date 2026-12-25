@@ -161,9 +161,10 @@ export const universeProjects: UniverseProject[] = [
     deeper: [
       "Objectives include private mineral locations, offline maps, trail recording, community submissions, tide information, and educational media.",
       "Android builds have been compiled and tested; development reached the 0.5.x series. Web and iOS expansion has been explored.",
-      "Do not describe GemTrail as publicly released on every platform. Mining-claim coordinates stay private.",
+      "The public product site is gt.genisly.com. Do not describe GemTrail as publicly released on every platform. Mining-claim coordinates stay private.",
     ],
     mural: "/media/murals/gem-stone-wood.webp",
+    links: [{ label: "Visit gt.genisly.com", href: "https://gt.genisly.com" }],
   },
   {
     n: "08",
@@ -339,9 +340,10 @@ export const universeProjects: UniverseProject[] = [
     deeper: [
       "The editor grew out of Odysseus work and moved toward a native desktop application.",
       "Development covers timeline editing, color workflows for drone footage, transcription, and local processing.",
-      "Standalone reliability, long preview sessions, and export behavior remain areas that still need verification.",
+      "The public product site is cvs.genisly.com. Standalone reliability, long preview sessions, and export behavior remain areas that still need verification.",
     ],
     mural: "/media/murals/elivanna-ai-lab.webp",
+    links: [{ label: "Visit cvs.genisly.com", href: "https://cvs.genisly.com" }],
   },
   {
     n: "21",
@@ -354,9 +356,10 @@ export const universeProjects: UniverseProject[] = [
     deeper: [
       "Former project identity: Helix, later reused for internal project-intelligence work.",
       "Goals include source editing, debugging, persistent project memory, and beginner teaching projects.",
-      "Release functionality and complete standalone operation should be verified before public claims.",
+      "The public product site is cc.genisly.com. Release functionality and complete standalone operation should be verified before public claims.",
     ],
     mural: "/media/murals/elivanna-ai-lab.webp",
+    links: [{ label: "Visit cc.genisly.com", href: "https://cc.genisly.com" }],
   },
   {
     n: "22",
@@ -474,10 +477,16 @@ export const universeProjects: UniverseProject[] = [
     statusLabel: "Ongoing practice",
     summary: "Decades of websites, communities, and project pages across music, minerals, games, and software.",
     deeper: [
-      "Recent public project sites include Genisly, Gem Stone Wood, BASES, and ECHOES.",
+      "Recent public project sites include Genisly, Chris Coder, GemTrail, CiViLX Video Studio, Gem Stone Wood, BASES, and ECHOES.",
       "The practice covers hosting, DNS, HTTPS, and companion pages for apps and games.",
     ],
     mural: "/media/murals/cpr-extreme-cprcade.webp",
+    links: [
+      { label: "Visit genisly.com", href: "https://genisly.com" },
+      { label: "Visit cc.genisly.com", href: "https://cc.genisly.com" },
+      { label: "Visit gt.genisly.com", href: "https://gt.genisly.com" },
+      { label: "Visit cvs.genisly.com", href: "https://cvs.genisly.com" },
+    ],
   },
 ];
 

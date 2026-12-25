@@ -19,13 +19,22 @@ export function Footer() {
           <p className="mt-3 max-w-xl text-sm leading-relaxed text-faint">{archiveSourceNote}</p>
         </div>
         <div className="flex flex-col gap-2 text-sm">
-          <a href={publicLinks.genisly} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center text-gold underline decoration-gold/30 underline-offset-4">
-            Genisly
+          <a href={publicLinks.genisly} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center text-gold underline decoration-gold/30 underline-offset-4">
+            Genisly · genisly.com
           </a>
-          <a href={publicLinks.youtube_cprman} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center text-gold underline decoration-gold/30 underline-offset-4">
+          <a href={publicLinks.chris_coder} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center text-gold underline decoration-gold/30 underline-offset-4">
+            Chris Coder · cc.genisly.com
+          </a>
+          <a href={publicLinks.gemtrail} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center text-gold underline decoration-gold/30 underline-offset-4">
+            GemTrail · gt.genisly.com
+          </a>
+          <a href={publicLinks.civilx_video_studio} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center text-gold underline decoration-gold/30 underline-offset-4">
+            CiViLX Video Studio · cvs.genisly.com
+          </a>
+          <a href={publicLinks.youtube_cprman} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center text-gold underline decoration-gold/30 underline-offset-4">
             @CPRman
           </a>
-          <a href={publicLinks.youtube_civilx} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center text-cyan underline decoration-cyan/30 underline-offset-4">
+          <a href={publicLinks.youtube_civilx} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center text-cyan underline decoration-cyan/30 underline-offset-4">
             @civilxmusic
           </a>
           <a href="#top" className="inline-flex min-h-11 items-center text-muted underline decoration-white/20 underline-offset-4">
