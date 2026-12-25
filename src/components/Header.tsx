@@ -31,9 +31,14 @@ export function Header() {
       <header className="site-header">
         <div className="neon-rule" />
         <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-3 px-4 md:px-8">
-          <a href="#top" className="flex min-w-0 items-center gap-3">
-            <img src="/media/murals/civilx.webp" alt="" width={1600} height={900} className="h-8 w-14 rounded object-cover" />
-            <span className="display truncate text-2xl tracking-[0.12em]">Riley</span>
+          <a href="#top" className="brand-lockup" aria-label="Christopher Riley, back to top">
+            <span className="brand-monogram" aria-hidden="true">
+              CR
+            </span>
+            <span className="brand-wordmark">
+              <span>Christopher</span>
+              <span>Riley</span>
+            </span>
           </a>
           <nav className="hidden items-center gap-1 text-sm text-muted xl:flex" aria-label="Primary">
             {nav.map((item) => {

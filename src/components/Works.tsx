@@ -22,15 +22,22 @@ export function Works({ onPlay }: { onPlay: (video: Playable) => void }) {
       <section className="band" id="cprextreme" aria-labelledby="cprextreme-title">
         <div className="mx-auto max-w-6xl px-5 py-20 md:px-8 md:py-28">
           <Eyebrow index="03">Signature works</Eyebrow>
-          <p className="mt-4 text-[0.72rem] uppercase tracking-[0.24em] text-gold">Flagship network</p>
+          <p className="mt-4 text-[0.72rem] uppercase tracking-[0.24em] text-gold">Late 1990s · gaming news website</p>
           <h2 id="cprextreme-title" className="display mt-3 max-w-3xl text-5xl md:text-7xl">
             CPR Extreme
           </h2>
           <p className="mt-2 text-sm text-cyan">cprextreme.com</p>
+          <img
+            src="/media/murals/cpr-extreme.webp"
+            alt="Chrome wildstyle mural for CPR Extreme, the late-1990s gaming news website"
+            width={1600}
+            height={900}
+            className="mt-6 w-full rounded-2xl border border-white/15 object-cover"
+          />
           <p className="mt-5 max-w-2xl text-pretty text-lg leading-relaxed text-muted">
-            Christopher built and ran the flagship gaming and web network. It hosted CPRcade and his broader gaming and
-            web properties, alongside SkiSurfing.com. The site is archived from December 5, 1998, with gaming news,
-            reviews, chat, radio, and CPRcade. The February 2, 1999 staff page lists him as Editor in Chief / Prez.
+            Christopher built and ran CPR Extreme as a late-1990s gaming news website. The site is archived from December
+            5, 1998, with gaming news, reviews, chat, and radio. The February 2, 1999 staff page lists him as Editor in
+            Chief / Prez. CPRcade is a separate 2000–2002 multiplayer gaming app and keeps its own chapter below.
           </p>
 
           <div className="mt-10 grid gap-4 lg:grid-cols-3">
@@ -67,14 +74,23 @@ export function Works({ onPlay }: { onPlay: (video: Playable) => void }) {
 
       <section className="band" id="cprcade" aria-labelledby="cprcade-title">
         <div className="mx-auto max-w-6xl px-5 py-20 md:px-8 md:py-28">
-          <h2 id="cprcade-title" className="display max-w-3xl text-5xl md:text-7xl">
-            CPRcade & HotMods.com
+          <p className="text-[0.72rem] uppercase tracking-[0.24em] text-gold">2000–2002 · multiplayer gaming app</p>
+          <h2 id="cprcade-title" className="display mt-3 max-w-3xl text-5xl md:text-7xl">
+            CPRcade
           </h2>
+          <img
+            src="/media/murals/cprcade.webp"
+            alt="Chrome wildstyle mural for CPRcade, the 2000–2002 multiplayer gaming app"
+            width={1600}
+            height={900}
+            className="mt-6 w-full rounded-2xl border border-white/15 object-cover"
+          />
           <p className="mt-5 max-w-2xl text-pretty text-lg leading-relaxed text-muted">
-            Christopher created CPRcade and led the development team. It is the multiplayer gaming interface he is proud
-            of: chat, a server finder, a streaming MP3 radio, and drag-and-drop file email, released free in 2000.
-            HotMods.com, signed “ModMaster (CPRman),” carried the add-on packs. The RealNetworks interview story sits in
-            the CPR Extreme chapter above, behind a tap-to-expand card.
+            Christopher created CPRcade and led the development team. It is the 2000–2002 multiplayer gaming app he is
+            proud of: chat, a server finder, a streaming MP3 radio, and drag-and-drop file email, released free in 2000.
+            He interviewed at RealNetworks in Seattle across three day-long interviews under NDAs before they launched
+            RealArcade. HotMods.com, signed “ModMaster (CPRman),” carried the add-on packs as a neighboring gaming
+            project.
           </p>
 
           <div className="mt-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
@@ -443,7 +459,7 @@ export function Works({ onPlay }: { onPlay: (video: Playable) => void }) {
         </article>
 
         <article id="echoes" className="plate flex flex-col p-6 md:p-8" aria-labelledby="echoes-title">
-          <p className="text-[0.72rem] uppercase tracking-[0.24em] text-gold">In development</p>
+          <p className="text-[0.72rem] uppercase tracking-[0.24em] text-gold">2026 · discontinued December 2026</p>
           <h2 id="echoes-title" className="mt-3 font-serif text-4xl leading-tight tracking-tight">
             ECHOES
           </h2>

@@ -28,6 +28,7 @@ export type UniverseProject = {
   statusLabel: string;
   summary: string;
   deeper: string[];
+  era: string;
   mural?: string;
   links?: ProjectLink[];
 };
@@ -61,6 +62,7 @@ export const universeProjects: UniverseProject[] = [
     world: "music",
     status: "published",
     statusLabel: "Published catalog",
+    era: "2013–2026",
     summary:
       "Christopher’s electronic music identity: a self-taught producer writing cinematic, drum-and-bass, and concept-driven work under CiViLX.",
     deeper: [
@@ -82,6 +84,7 @@ export const universeProjects: UniverseProject[] = [
     world: "music",
     status: "established",
     statusLabel: "Independent branding",
+    era: "2013–2026",
     summary: "The publishing and catalog identity around CiViLX releases, artwork, and promotion.",
     deeper: [
       "Used for independent music publishing, catalog management, radio submissions, and music-video production.",
@@ -96,6 +99,7 @@ export const universeProjects: UniverseProject[] = [
     world: "music",
     status: "published",
     statusLabel: "Concept album",
+    era: "CiViLX catalog",
     summary: "A 12-track electronic rock opera he composed, one of the flagship CiViLX projects.",
     deeper: [
       "Track list: Dark Tripper, Drones, Girls and Boys, In A Dream, Our Time, Railguns, Sing With Me, Sinister, The Bassment, The System, Utopia, Winged Things.",
@@ -110,6 +114,7 @@ export const universeProjects: UniverseProject[] = [
     world: "music",
     status: "published",
     statusLabel: "Original album",
+    era: "2011",
     summary: "An original CiViLX album in the published catalog, kept beside The System as a named body of work.",
     deeper: ["Presented here as a published album title from the December 2026 handoff, without invented chart or sales claims."],
     mural: "/media/murals/civilx.webp",
@@ -121,6 +126,7 @@ export const universeProjects: UniverseProject[] = [
     world: "geology",
     status: "established",
     statusLabel: "Mineral business",
+    era: "2020–2026",
     summary:
       "Christopher’s mineral, gemstone, and lapidary practice: prospecting, cutting, polishing, teaching, and selling Pacific Northwest material.",
     deeper: [
@@ -142,6 +148,7 @@ export const universeProjects: UniverseProject[] = [
     world: "geology",
     status: "active",
     statusLabel: "Active digital build",
+    era: "2020s",
     summary: "A digital companion for the mineral business: catalog, education, photography, and shop pathways.",
     deeper: [
       "Development has included a business website, mobile application work, a digital mineral catalog, and educational content.",
@@ -156,6 +163,7 @@ export const universeProjects: UniverseProject[] = [
     world: "geology",
     status: "beta",
     statusLabel: "Android beta",
+    era: "2026",
     summary:
       "A mineral-exploration and GPS mapping application grown from Christopher’s own jade and rockhounding field work.",
     deeper: [
@@ -163,7 +171,7 @@ export const universeProjects: UniverseProject[] = [
       "Android builds have been compiled and tested; development reached the 0.5.x series. Web and iOS expansion has been explored.",
       "The public product site is gt.genisly.com. Do not describe GemTrail as publicly released on every platform. Mining-claim coordinates stay private.",
     ],
-    mural: "/media/murals/gem-stone-wood.webp",
+    mural: "/media/murals/gemtrail.webp",
     links: [{ label: "Visit gt.genisly.com", href: "https://gt.genisly.com" }],
   },
   {
@@ -173,6 +181,7 @@ export const universeProjects: UniverseProject[] = [
     world: "geology",
     status: "established",
     statusLabel: "Education initiative",
+    era: "Gem Stone Wood years",
     summary: "A beginner-facing geology thread: rocks, minerals, and field curiosity for younger learners.",
     deeper: ["Sits beside jade field trips, jewelry instruction, and GemTrail educational content."],
     mural: "/media/murals/gem-stone-wood.webp",
@@ -184,9 +193,10 @@ export const universeProjects: UniverseProject[] = [
     world: "geology",
     status: "prototype",
     statusLabel: "Interactive education",
+    era: "2026 · GemTrail world",
     summary: "A multi-zone educational environment developed as part of the GemTrail world.",
     deeper: ["Presented as an interactive teaching space, not as a commercially shipped game."],
-    mural: "/media/murals/gem-stone-wood.webp",
+    mural: "/media/murals/gemtrail.webp",
   },
   {
     n: "10",
@@ -195,6 +205,7 @@ export const universeProjects: UniverseProject[] = [
     world: "games",
     status: "active",
     statusLabel: "Active multiplayer game",
+    era: "2026",
     summary:
       "A top-down multiplayer space-combat and tactics game spanning Android, Windows, and a dedicated server.",
     deeper: [
@@ -213,6 +224,7 @@ export const universeProjects: UniverseProject[] = [
     world: "games",
     status: "beta",
     statusLabel: "Beta 4 cycle",
+    era: "2026",
     summary: "The Android client: touch controls, signed packages, multiplayer repairs, and Google Play preparation.",
     deeper: ["Android work continued after the Windows-native rebuild was set aside."],
     mural: "/media/murals/bases.webp",
@@ -224,6 +236,7 @@ export const universeProjects: UniverseProject[] = [
     world: "games",
     status: "active",
     statusLabel: "Windows client",
+    era: "2026",
     summary: "The Windows game client for BASES, distinct from a later native rebuild that Christopher canceled.",
     deeper: [
       "A separate Windows-native redevelopment was undertaken, then canceled after Christopher was dissatisfied with the result.",
@@ -238,6 +251,7 @@ export const universeProjects: UniverseProject[] = [
     world: "games",
     status: "active",
     statusLabel: "Server software",
+    era: "2026",
     summary: "Dedicated Windows multiplayer server software for BASES arenas.",
     deeper: ["Supports LAN and internet multiplayer development, with configurable game modes."],
     mural: "/media/murals/bases.webp",
@@ -249,6 +263,7 @@ export const universeProjects: UniverseProject[] = [
     world: "games",
     status: "active",
     statusLabel: "Server tools",
+    era: "2026",
     summary: "A graphical controller for multiplayer server configuration, instance management, and player-count monitoring.",
     deeper: ["Part of the BASES client/server split Christopher directed."],
     mural: "/media/murals/bases.webp",
@@ -260,6 +275,7 @@ export const universeProjects: UniverseProject[] = [
     world: "games",
     status: "discontinued",
     statusLabel: "Discontinued December 2026",
+    era: "2026",
     summary:
       "Extreme Climb and Hill Offroad Endurance Simulator: a 1975-era off-road racing experiment in Unreal Engine 5.",
     deeper: [
@@ -271,18 +287,52 @@ export const universeProjects: UniverseProject[] = [
     links: [{ label: "echoesracing.com", href: "https://echoesracing.com" }],
   },
   {
+    n: "16a",
+    id: "cpr-extreme",
+    title: "CPR Extreme",
+    world: "games",
+    status: "published",
+    statusLabel: "Late-1990s website",
+    era: "Late 1990s",
+    summary:
+      "The late-1990s gaming news website Christopher built and ran at cprextreme.com. News, reviews, chat, and a Seattle staff desk.",
+    deeper: [
+      "Archived from December 5, 1998. The February 2, 1999 staff page lists him as Editor in Chief / Prez.",
+      "He covered Microsoft Meltdown 99 and ran the CPR Extreme Beta Pool for game testing.",
+      "CPR Extreme is a website chapter. CPRcade is a separate 2000–2002 multiplayer gaming app.",
+    ],
+    mural: "/media/murals/cpr-extreme.webp",
+  },
+  {
+    n: "16b",
+    id: "cprcade",
+    title: "CPRcade",
+    world: "games",
+    status: "published",
+    statusLabel: "2000–2002 gaming app",
+    era: "2000–2002",
+    summary:
+      "The 2000–2002 multiplayer gaming app he created and led: MiniTeXt chat, Server Finder, CPR Radio, and File Friend.",
+    deeper: [
+      "Released to the public by August 17, 2000. He calls CPRcade his pride.",
+      "Christopher interviewed at RealNetworks in Seattle across three day-long interviews under NDAs before they launched RealArcade.",
+      "CPRcade is an app chapter, kept separate from the CPR Extreme website.",
+    ],
+    mural: "/media/murals/cprcade.webp",
+  },
+  {
     n: "16",
     id: "battles",
     title: "BATTLES",
     world: "games",
     status: "experimental",
     statusLabel: "Experimental 3D combat",
+    era: "Experimental",
     summary: "An independent Unreal Engine combat-game experiment for Windows.",
     deeper: [
       "Development included 3D environments, combat mechanics, timed objectives, and fictional endgame systems.",
       "A complete feature list and final release status are not established from the current record.",
     ],
-    mural: "/media/murals/cpr-extreme-cprcade.webp",
   },
   {
     n: "17",
@@ -291,6 +341,7 @@ export const universeProjects: UniverseProject[] = [
     world: "games",
     status: "prototype",
     statusLabel: "Prototype world",
+    era: "2017",
     summary: "An immersive electronic-music festival experiment combining CiViLX culture with Unreal Engine spaces.",
     deeper: [
       "Historical working names include Virtual Raver 2069 and Virtual Raver 2169.",
@@ -305,6 +356,7 @@ export const universeProjects: UniverseProject[] = [
     world: "ai",
     status: "experimental",
     statusLabel: "Active experimental AI",
+    era: "2026",
     summary:
       "A personal AI assistant project aimed at spoken conversation, memory, and on-device usefulness.",
     deeper: [
@@ -321,13 +373,14 @@ export const universeProjects: UniverseProject[] = [
     world: "ai",
     status: "established",
     statusLabel: "Local AI workstation",
+    era: "2026",
     summary: "A locally operated AI computing environment used to support Christopher’s creative and technical projects.",
     deeper: [
       "Odysseus ran on Windows with Linux through WSL2 and GPU-accelerated local work.",
       "It served as an early environment for later standalone tools, including CiViLX Video Studio and Chris Coder.",
       "Specific machine credentials and private configuration details are omitted.",
     ],
-    mural: "/media/murals/elivanna-ai-lab.webp",
+    mural: "/media/murals/odysseus.webp",
   },
   {
     n: "20",
@@ -336,13 +389,14 @@ export const universeProjects: UniverseProject[] = [
     world: "ai",
     status: "active",
     statusLabel: "Active desktop editor",
+    era: "2026",
     summary: "A custom Windows video editor built for music videos, drone footage, and cinematic outdoor films.",
     deeper: [
       "The editor grew out of Odysseus work and moved toward a native desktop application.",
       "Development covers timeline editing, color workflows for drone footage, transcription, and local processing.",
       "The public product site is cvs.genisly.com. Standalone reliability, long preview sessions, and export behavior remain areas that still need verification.",
     ],
-    mural: "/media/murals/elivanna-ai-lab.webp",
+    mural: "/media/murals/civilx-video-studio.webp",
     links: [{ label: "Visit cvs.genisly.com", href: "https://cvs.genisly.com" }],
   },
   {
@@ -352,13 +406,14 @@ export const universeProjects: UniverseProject[] = [
     world: "ai",
     status: "active",
     statusLabel: "Active programming environment",
+    era: "2026",
     summary: "A native Windows AI-assisted programming environment built around project memory and local context.",
     deeper: [
       "Former project identity: Helix, later reused for internal project-intelligence work.",
       "Goals include source editing, debugging, persistent project memory, and beginner teaching projects.",
       "The public product site is cc.genisly.com. Release functionality and complete standalone operation should be verified before public claims.",
     ],
-    mural: "/media/murals/elivanna-ai-lab.webp",
+    mural: "/media/murals/chris-coder.webp",
     links: [{ label: "Visit cc.genisly.com", href: "https://cc.genisly.com" }],
   },
   {
@@ -368,9 +423,10 @@ export const universeProjects: UniverseProject[] = [
     world: "ai",
     status: "active",
     statusLabel: "Project intelligence layer",
+    era: "2026",
     summary: "Project intelligence and dependency-mapping work developed inside Chris Coder.",
     deeper: ["HELIX is a component of the programming environment, not a separate commercial product."],
-    mural: "/media/murals/elivanna-ai-lab.webp",
+    mural: "/media/murals/chris-coder.webp",
   },
   {
     n: "23",
@@ -379,12 +435,12 @@ export const universeProjects: UniverseProject[] = [
     world: "ai",
     status: "experimental",
     statusLabel: "Experimental computing concept",
+    era: "2026",
     summary: "A research concept for accelerating demanding simulation and graphics workloads on existing hardware.",
     deeper: [
       "Motivated in part by ECHOES-scale simulation demands: particles, sand, terrain, physics, and rendering.",
       "GPPU is not manufactured hardware, a patented processor, or a commercially released accelerator.",
     ],
-    mural: "/media/murals/elivanna-ai-lab.webp",
   },
   {
     n: "24",
@@ -393,6 +449,7 @@ export const universeProjects: UniverseProject[] = [
     world: "geology",
     status: "unpublished",
     statusLabel: "Unpublished archive work",
+    era: "Unpublished archive",
     summary:
       "A preservation and digitization effort for historical geological research documents, kept private until permission is granted.",
     deeper: [
@@ -409,12 +466,12 @@ export const universeProjects: UniverseProject[] = [
     world: "craft",
     status: "established",
     statusLabel: "Ministerial identity",
+    era: "Established practice",
     summary: "Christopher is an ordained minister and has officiated ceremonies for friends.",
     deeper: [
       "Public speaking and independent commentary have been explored under this identity.",
       "Sensitive family or legal history is omitted from this public page.",
     ],
-    mural: "/media/murals/captain-christopher.webp",
   },
   {
     n: "26",
@@ -423,9 +480,9 @@ export const universeProjects: UniverseProject[] = [
     world: "craft",
     status: "proposed",
     statusLabel: "Proposed commentary project",
+    era: "Proposed",
     summary: "A proposed independent podcast and video project. No published episode slate is confirmed here.",
     deeper: ["Described as proposed or in development until published episodes are confirmed."],
-    mural: "/media/murals/captain-christopher.webp",
   },
   {
     n: "27",
@@ -434,6 +491,7 @@ export const universeProjects: UniverseProject[] = [
     world: "ride",
     status: "published",
     statusLabel: "Published films",
+    era: "2020–2026",
     summary: "Drone, aviation, and action-camera films that feed music videos, geology trips, and the career reel.",
     deeper: [
       "Captain Christopher flying films and Drone Life aerials live on @CPRman.",
@@ -450,6 +508,7 @@ export const universeProjects: UniverseProject[] = [
     world: "geology",
     status: "established",
     statusLabel: "Field teaching",
+    era: "Gem Stone Wood years",
     summary: "Field trips, festivals, videos, and hands-on jewelry instruction around Pacific Northwest jade.",
     deeper: [
       "Christopher has taught beginners how to recognize jade and how to make simple handmade pieces.",
@@ -464,9 +523,9 @@ export const universeProjects: UniverseProject[] = [
     world: "ride",
     status: "established",
     statusLabel: "Hands-on practice",
+    era: "Ride years",
     summary: "Radio-controlled crawling, obstacle courses, and physical terrain experiments.",
     deeper: ["This shop-floor curiosity sits beside the off-road films and the ECHOES vehicle experiments."],
-    mural: "/media/murals/echoes.webp",
   },
   {
     n: "30",
@@ -475,12 +534,12 @@ export const universeProjects: UniverseProject[] = [
     world: "craft",
     status: "established",
     statusLabel: "Ongoing practice",
+    era: "1993–2026",
     summary: "Decades of websites, communities, and project pages across music, minerals, games, and software.",
     deeper: [
       "Recent public project sites include Genisly, Chris Coder, GemTrail, CiViLX Video Studio, Gem Stone Wood, BASES, and ECHOES.",
       "The practice covers hosting, DNS, HTTPS, and companion pages for apps and games.",
     ],
-    mural: "/media/murals/cpr-extreme-cprcade.webp",
     links: [
       { label: "Visit genisly.com", href: "https://genisly.com" },
       { label: "Visit cc.genisly.com", href: "https://cc.genisly.com" },

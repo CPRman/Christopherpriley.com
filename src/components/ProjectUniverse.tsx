@@ -16,15 +16,16 @@ export function ProjectUniverse() {
       <ChromeSeal label="UV LAB" />
       <div className="relative mx-auto max-w-7xl px-4 py-16 md:px-8 md:py-24">
         <ScrollReveal>
-          <p className="marker text-xl text-lime">Thirty named projects</p>
+          <p className="marker text-xl text-lime">Named projects across the eras</p>
           <h2 id="universe-title" className="display mt-2 max-w-4xl text-5xl md:text-7xl">
-            The 2026 creative universe
+            The creative universe
           </h2>
           <p className="copy-scrim mt-4 max-w-3xl p-4 text-lg leading-relaxed text-muted">
-            Published work, active builds, prototypes, and experiments sit on the same wall, with a status sticker on every
-            card. Open a card only if you want the longer story.
+            Published work, active builds, prototypes, and experiments sit on the same wall, with a status sticker and an
+            era label on every card. Classic 1990s–2000s chapters keep their historical years. The 2026 software wave
+            stays grouped together. Open a card only if you want the longer story.
           </p>
-          <p className="mt-3 text-sm text-faint">{universeProjects.length} indexed projects from the December 2026 handoff.</p>
+          <p className="mt-3 text-sm text-faint">{universeProjects.length} indexed projects, including the December 2026 handoff.</p>
         </ScrollReveal>
 
         <GenislySpotlight />
@@ -46,6 +47,7 @@ export function ProjectUniverse() {
                       <div className="flex flex-wrap items-center gap-2">
                         <span className="status-sticker">{project.n}</span>
                         <span className={`status-sticker status-${project.status}`}>{project.statusLabel}</span>
+                        <span className="status-sticker">{project.era}</span>
                       </div>
                       <h4 className="display mt-3 text-3xl">{project.title}</h4>
                       <p className="mt-2 text-sm leading-relaxed text-muted">{project.summary}</p>
