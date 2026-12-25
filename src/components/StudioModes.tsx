@@ -16,7 +16,7 @@ export function StudioModes() {
   const reduced = useReducedMotion();
   const [uv, setUv] = useState(false);
   const [spray, setSpray] = useState(false);
-  const [open, setOpen] = useState(() => (typeof window === "undefined" ? true : window.innerWidth >= 768));
+  const [open, setOpen] = useState(false);
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const dotsRef = useRef<SprayDot[]>([]);
   const pointerRef = useRef({ x: -999, y: -999, drawing: false });
@@ -163,7 +163,7 @@ export function StudioModes() {
           aria-controls="studio-modes"
           onClick={() => setOpen((value) => !value)}
         >
-          Studio
+          Studio modes
         </button>
         {open ? (
           <div id="studio-modes" className="studio-pill-body" role="group" aria-label="Art studio modes">
@@ -189,6 +189,7 @@ export function StudioModes() {
               onClick={() => {
                 clearSpray();
                 setSpray(false);
+                setUv(false);
               }}
             >
               Clear / Off

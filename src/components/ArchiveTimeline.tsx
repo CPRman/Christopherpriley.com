@@ -25,7 +25,7 @@ export function ArchiveTimeline() {
       <Eyebrow index="02">1997–2020</Eyebrow>
       <h2
         id="archive-title"
-        className="mt-4 max-w-3xl font-serif text-4xl leading-[1.05] tracking-tight text-balance md:text-6xl"
+        className="display mt-4 max-w-3xl text-5xl md:text-7xl"
       >
         Career archive & resume timeline
       </h2>

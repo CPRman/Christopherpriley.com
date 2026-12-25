@@ -102,7 +102,7 @@ export function Biography() {
             <h2 id="meat-title" className="display mt-4 text-5xl md:text-7xl">
               Dangerous Meat
             </h2>
-            <p className="mt-5 text-lg leading-relaxed text-muted">
+            <p className="copy-scrim mt-5 p-4 text-lg leading-relaxed text-muted">
               Christopher moved north to play guitar in a grunge band and ended up on bass in a metal band. The recovered
               1997 Dangerous Meat page lists Christopher Riley aka CPRman on bass. Dangerous Meat is that chapter: loud
               rooms, handmade graphics, and a recovered logo.
@@ -141,7 +141,7 @@ export function Biography() {
             <h2 id="gaming-title" className="display mt-4 text-5xl md:text-7xl">
               CPR Extreme, HotMods, and CPRcade
             </h2>
-            <p className="mt-5 text-lg leading-relaxed text-muted">
+            <p className="copy-scrim mt-5 p-4 text-lg leading-relaxed text-muted">
               Christopher built and ran a gaming and web network that hosted news, chat, radio, add-on packs, and the
               CPRcade multiplayer interface. He still talks about CPRcade as the piece he is proudest of. The same years
               held early VRML worlds, squad play, and long nights in other people’s games.
@@ -234,7 +234,7 @@ export function Biography() {
         <h2 id="dj-title" className="display mt-4 text-5xl md:text-7xl">
           Seattle nightlife DJ era
         </h2>
-        <p className="mt-5 max-w-3xl text-lg leading-relaxed text-muted">
+        <p className="copy-scrim mt-5 max-w-3xl p-4 text-lg leading-relaxed text-muted">
           For about ten years, Christopher worked as a Seattle nightlife club DJ. That run is now retired. It is a
           separate chapter from CiViLX, his EDM and drum-and-bass music project.
         </p>
@@ -255,7 +255,7 @@ export function Biography() {
         <h2 id="system-title" className="display text-4xl md:text-6xl">
           The System · 12 tracks
         </h2>
-        <p className="mt-4 max-w-3xl text-lg leading-relaxed text-muted">
+        <p className="copy-scrim mt-4 max-w-3xl p-4 text-lg leading-relaxed text-muted">
           He plays most instruments and sings, with guitar as his favorite. The System is the 12-track electronic rock
           opera he composed.
         </p>

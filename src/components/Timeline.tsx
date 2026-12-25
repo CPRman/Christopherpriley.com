@@ -14,10 +14,10 @@ export function Timeline() {
   return (
     <section id="timeline" className="mx-auto max-w-6xl px-5 py-20 md:px-8 md:py-28" aria-labelledby="timeline-title">
       <Eyebrow index="01">1984–2026</Eyebrow>
-      <h2 id="timeline-title" className="mt-4 max-w-3xl font-serif text-4xl leading-[1.05] tracking-tight text-balance md:text-6xl">
+      <h2 id="timeline-title" className="display mt-4 max-w-3xl text-5xl md:text-7xl">
         A life built in public, one chapter at a time.
       </h2>
-      <p className="mt-5 max-w-2xl text-pretty text-lg leading-relaxed text-muted">
+      <p className="copy-scrim mt-5 max-w-2xl p-4 text-pretty text-lg leading-relaxed text-muted">
         From an Atari 800 at age 6 and Monte Vista High School to a long Seattle practice, then the games, the water, the
         music, flight school, the motorcycles, and the stones. Filter by the work.
       </p>
@@ -34,7 +34,7 @@ export function Timeline() {
                 onClick={() => setFilter(item.id)}
                 className={`min-h-11 shrink-0 rounded-full border px-4 text-sm ${
                   active
-                    ? "border-jade/50 bg-jade-deep text-ivory"
+                    ? "border-jade/50 bg-jade/15 text-ivory"
                     : "border-white/15 text-muted hover:border-white/35 hover:text-ivory"
                 }`}
               >
@@ -55,7 +55,7 @@ export function Timeline() {
           return (
             <li key={entry.id} className="relative pl-7 md:pl-10">
               <span
-                className="absolute top-7 left-0 h-2.5 w-2.5 -translate-x-1/2 rounded-full bg-gold ring-4 ring-obsidian"
+                className="absolute top-7 left-0 h-2.5 w-2.5 -translate-x-1/2 rounded-full bg-gold ring-4 ring-void"
                 aria-hidden="true"
               />
               <article className="plate">

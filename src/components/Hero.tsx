@@ -16,6 +16,7 @@ const ticker = [
   "CIVILX",
   "CAPTAIN CHRISTOPHER",
   "GEM STONE WOOD",
+  "EVERYTHING MATTERS",
   "BASES",
   "GENISLY",
   "SKISURFING",
@@ -40,9 +41,11 @@ export function Hero() {
 
       <CornerCrop src={fineArt["pnw-tapestry"].file} className="corner-crop-tl" />
       <CornerCrop src={fineArt["uv-crystal-cathedral"].file} className="corner-crop-br" />
-      <ChromeSeal label="PROLOGUE" />
+      <div className="hero-seal">
+        <ChromeSeal label="PROLOGUE" />
+      </div>
 
-      <div className="hero-wheatpaste pointer-events-none absolute inset-0 hidden md:block" aria-hidden="true">
+      <div className="hero-wheatpaste pointer-events-none absolute inset-0 hidden xl:block" aria-hidden="true">
         <figure className="paste paste-a polaroid">
           <img src={murals.civilx.file} alt="" />
         </figure>
@@ -57,7 +60,7 @@ export function Hero() {
         </figure>
       </div>
 
-      <div className="relative mx-auto flex min-h-[100svh] max-w-7xl flex-col justify-end px-4 pb-16 pt-28 md:px-8 md:pb-14">
+      <div className="relative mx-auto flex min-h-[100svh] max-w-7xl flex-col justify-end px-4 pb-16 pt-10 md:px-8 md:pb-14 md:pt-16">
         <div className="hud-frame copy-scrim max-w-3xl p-5 md:p-8">
           <SprayCrown className="mb-2" />
           <p className="marker text-xl text-gold md:text-2xl">Living visual prologue · Pacific Northwest</p>
@@ -72,7 +75,7 @@ export function Hero() {
             websites, games, and films. These pages open the book the way a sketchbook opens: weather, color, and the
             work, with the longer story waiting if you want it.
           </p>
-          <div className="hero-ctas mt-6 flex flex-col gap-3 sm:flex-row">
+          <div className="hero-ctas mt-6 flex flex-col gap-3 pb-2 sm:flex-row">
             <a
               href="#story"
               className="inline-flex min-h-12 items-center justify-center rounded-full bg-hot px-6 text-sm font-semibold text-ivory"

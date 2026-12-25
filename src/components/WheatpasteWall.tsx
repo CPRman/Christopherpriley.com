@@ -1,10 +1,11 @@
 import { fineArt } from "../fineArt";
 import { muralList } from "../murals";
 import { ArtPortal } from "./ArtPortal";
+import { ScrollReveal } from "./ScrollReveal";
 import { TiltCard } from "./TiltCard";
 import { CornerCrop, SprayCrown } from "./ZineMarks";
 
-const tilts = [-8, 6, -4, 9, -7, 5, -3, 8, -6, 4];
+const tilts = [-3.2, 2.6, -2.1, 3.1, -2.8, 2.2, -1.8, 2.9, -2.4, 1.9];
 
 export function WheatpasteWall() {
   return (
@@ -12,19 +13,27 @@ export function WheatpasteWall() {
       <ArtPortal art={fineArt["pnw-tapestry"]} tone="overlay" intensity="veil" />
       <CornerCrop src={fineArt["soundwave-chaos"].file} className="corner-crop-tr" />
       <div className="relative mx-auto max-w-7xl px-4 py-16 md:px-8 md:py-20">
-        <SprayCrown />
-        <p className="marker text-xl text-cyan">2026 wildstyle pack</p>
-        <h2 id="murals-title" className="display mt-2 max-w-4xl text-5xl md:text-7xl">
-          Ten murals, plastered like a night wall
-        </h2>
-        <p className="copy-scrim mt-4 max-w-2xl p-4 text-lg leading-relaxed text-muted">
-          Chrome, neon, and spray. These 2026 pieces lead the page. The recovered 1998–2003 originals wait in the vault
-          and on the flip cards.
-        </p>
+        <ScrollReveal>
+          <SprayCrown />
+          <p className="marker text-xl text-cyan">2026 wildstyle pack</p>
+          <h2 id="murals-title" className="display mt-2 max-w-4xl text-5xl md:text-7xl">
+            Ten murals, plastered like a night wall
+          </h2>
+          <p className="copy-scrim mt-4 max-w-2xl p-4 text-lg leading-relaxed text-muted">
+            Chrome, neon, and spray. These 2026 pieces lead the page. The recovered 1998–2003 originals wait in the vault
+            and on the flip cards.
+          </p>
+        </ScrollReveal>
         <ul className="wheatpaste-grid mt-10">
           {muralList.map((mural, index) => (
-            <li key={mural.id} style={{ ["--tilt" as string]: `${tilts[index]}deg` }}>
-              <TiltCard className="wheatpaste-card">
+            <ScrollReveal
+              key={mural.id}
+              as="li"
+              delay={index * 55}
+              className="wheatpaste-slot"
+              styleTilt={tilts[index]}
+            >
+              <TiltCard className="wheatpaste-card iridescent-frame sticker-tape">
                 <a href={`#${anchorFor(mural.id)}`} className="block">
                   <img src={mural.file} alt={mural.alt} width={mural.width} height={mural.height} loading="lazy" className="chromatic-frame" />
                   <span className="wheatpaste-label">
@@ -33,7 +42,7 @@ export function WheatpasteWall() {
                   </span>
                 </a>
               </TiltCard>
-            </li>
+            </ScrollReveal>
           ))}
         </ul>
       </div>

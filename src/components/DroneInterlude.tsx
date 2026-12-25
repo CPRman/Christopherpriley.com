@@ -20,6 +20,7 @@ export function DroneInterlude() {
         <div className="cinema-vignette absolute inset-0" />
       </div>
       <div className="relative mx-auto flex min-h-[78svh] max-w-7xl flex-col justify-end px-4 py-16 md:px-8">
+        <div className="copy-scrim drone-copy max-w-3xl p-5 md:p-6">
         <p className="marker text-xl text-cyan">Pacific Northwest & Hawaii</p>
         <h2 id="drone-title" className="display mt-3 max-w-4xl text-5xl md:text-8xl">
           Drone / Aviation / Film
@@ -29,7 +30,7 @@ export function DroneInterlude() {
           Cascades. Drone Life takes the same eye higher, from Northwest weather to later Hawaii trips. The longer
           catalog counts wait in the gallery notes.
         </p>
-        <div className="copy-scrim mt-5 max-w-2xl p-4">
+        <div className="mt-5 max-w-2xl">
           <DigDeeper label="Flight school, the handle, and the later geology turn">
             <ul className="space-y-2">
               <li>
@@ -47,6 +48,7 @@ export function DroneInterlude() {
               </li>
             </ul>
           </DigDeeper>
+        </div>
         </div>
       </div>
       <Marquee

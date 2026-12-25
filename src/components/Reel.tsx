@@ -13,7 +13,7 @@ export function Reel() {
     <section className="band" id="reel" aria-labelledby="reel-title">
       <div className="mx-auto max-w-6xl px-5 py-20 md:px-8 md:py-28">
         <Eyebrow index="05">Production tracker</Eyebrow>
-        <h2 id="reel-title" className="mt-4 max-w-3xl font-serif text-4xl leading-[1.05] tracking-tight text-balance md:text-6xl">
+        <h2 id="reel-title" className="display mt-4 max-w-3xl text-5xl md:text-7xl">
           One-hour 4K60 career highlight reel & photography showcase
         </h2>
         <p className="mt-5 max-w-2xl text-pretty text-lg leading-relaxed text-muted">

@@ -406,6 +406,22 @@ export const timeline: TimelineEntry[] = [
     more: { href: "#gallery", label: "Coast films" },
   },
   {
+    id: "emf",
+    years: "Well before COVID",
+    title: "The Everything Matters Foundation",
+    place: "Seattle, including Georgetown and the International District",
+    disciplines: [],
+    summary:
+      "Well before COVID, Christopher rallied his Scooter Bobomb community, volunteers, and nurse friends to bring sanitary supplies and hot meals into Seattle streets that needed them. After the runs he took the volunteer crew to Kau Kau in the International District.",
+    details: [
+      "Nurse friends offered free checkups while the crew handed out supplies.",
+      "Where pre-cooked hot food was not legally allowed, they boiled huge pots of water and handed out Cup Noodles and instant hot food.",
+      "The routes included tough spots even police avoided, including under I-5 near Georgetown.",
+      "The Everything Matters Foundation sits with the Scooter Bobomb years as a community and service chapter.",
+    ],
+    more: { href: "#community", label: "Community & service" },
+  },
+  {
     id: "gems",
     years: "2020–2026",
     title: "Gem Stone Wood",
@@ -897,6 +913,8 @@ export const videoPlaces = [
 
 export const heroJumps = [
   { href: "#story", label: "Living biography" },
+  { href: "#community", label: "Everything Matters Foundation" },
+  { href: "#universe", label: "2026 creative universe" },
   { href: "#vault", label: "1998–2003 graffiti vault" },
   { href: "#gallery", label: "High-res stills" },
   { href: "#cinema", label: "Music & cinema hub" },
@@ -904,18 +922,29 @@ export const heroJumps = [
   { href: "#reel", label: "The hour, production tracker" },
 ];
 
+export const chapterJumps = [
+  { href: "#top", id: "top", label: "Prologue" },
+  { href: "#murals", id: "murals", label: "Murals" },
+  { href: "#story", id: "story", label: "Story" },
+  { href: "#community", id: "community", label: "Community" },
+  { href: "#universe", id: "universe", label: "Creative Universe" },
+  { href: "#gallery", id: "gallery", label: "Gallery" },
+  { href: "#vault", id: "vault", label: "Originals Vault" },
+  { href: "#cinema", id: "cinema", label: "Cinema & CiViLX" },
+];
+
 export const nav = [
-  { href: "#murals", label: "Murals" },
-  { href: "#story", label: "Story" },
-  { href: "#universe", label: "Universe" },
-  { href: "#software", label: "Software" },
-  { href: "#games", label: "Games" },
-  { href: "#ai-lab", label: "AI Lab" },
-  { href: "#vault", label: "Vault" },
-  { href: "#gallery", label: "Gallery" },
-  { href: "#cinema", label: "Cinema" },
-  { href: "#father", label: "Father" },
-  { href: "#reel", label: "Reel" },
+  { href: "#top", id: "top", label: "Prologue" },
+  { href: "#murals", id: "murals", label: "Murals" },
+  { href: "#story", id: "story", label: "Story" },
+  { href: "#community", id: "community", label: "Community" },
+  { href: "#universe", id: "universe", label: "Universe" },
+  { href: "#software", id: "software", label: "Genisly" },
+  { href: "#gallery", id: "gallery", label: "Gallery" },
+  { href: "#vault", id: "vault", label: "Vault" },
+  { href: "#cinema", id: "cinema", label: "Cinema" },
+  { href: "#father", id: "father", label: "Father" },
+  { href: "#reel", id: "reel", label: "Reel" },
 ];
 
 export const companyArchives: ArchiveLink[] = [
