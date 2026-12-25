@@ -34,7 +34,7 @@ export function GraffitiVault() {
         </h2>
         <p className="copy-scrim mt-4 max-w-3xl p-4 text-lg leading-relaxed text-muted">
           The authentic recovered logos, banners, and animated GIFs live here in a framed vault. The main page leads with
-          the 2026 murals. Tap any original to inspect it.
+          the chrome murals. Tap any original to inspect it.
         </p>
         <div role="toolbar" aria-label="Filter the vault" className="mt-8 flex flex-wrap gap-2">
           {filters.map((item) => {

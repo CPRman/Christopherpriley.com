@@ -130,7 +130,7 @@ export const timeline: TimelineEntry[] = [
       "The same resume lists him as co-founder and developer of Biziful Business Development.",
       "CPR International is archived from May 30, 1997, with sections for design, advertising, a network, chat, and gaming, plus later jet-ski and skisurfing areas.",
       "Two 1998 captures of cprinternational.com/resume.html survive: a January 20, 1998 “Christopher Riley Resume,” and a May 23, 1998 page headed “Resume 10/97.”",
-      "CPR Extreme, at cprextreme.com, is the flagship gaming and web network he built and ran. It is archived from December 5, 1998.",
+      "CPR Extreme, at cprextreme.com, is the late-1990s gaming news website he built and ran. It is archived from December 5, 1998.",
       "cprin.com is archived from March 2002.",
       "Christopher Computing’s recovered homepage says the practice was founded in 1993. SEASMO’s April 7, 2019 about page says Seattle Software Manufacturing Operations was founded in 2018.",
     ],
@@ -154,18 +154,17 @@ export const timeline: TimelineEntry[] = [
   },
   {
     id: "cpr-extreme",
-    years: "Archived from December 5, 1998",
+    years: "Late 1990s · archived from December 5, 1998",
     title: "CPR Extreme",
     place: "cprextreme.com",
     disciplines: ["tech", "gaming"],
     summary:
-      "At its peak, CPR Extreme was the 3rd largest gaming news website in the world. It hosted CPRcade and his broader gaming and web properties, alongside SkiSurfing.com.",
+      "CPR Extreme was the late-1990s gaming news website Christopher built and ran. At its peak it was described as the 3rd largest gaming news website in the world.",
     details: [
-      "Archived pages cover gaming news, reviews, chat, radio, and CPRcade.",
+      "Archived pages cover gaming news, reviews, chat, and radio.",
       "February 2, 1999 staff listing: Christopher Riley, aka CPRman, Editor in Chief / Prez.",
       "He covered Microsoft Meltdown 99, three days downtown Seattle focused on DirectX, including a private Matrox G400 showing.",
-      "The CPR Extreme Beta Pool organized game testing. CPRcade itself was served from cprextreme.com/cprcade/, including the August 17, 2000 release page.",
-      "Christopher interviewed at RealNetworks in Seattle across three day-long interviews under NDAs before they launched RealArcade. He describes inventions inside CPRcade that still do not exist today.",
+      "The CPR Extreme Beta Pool organized game testing.",
     ],
     more: { href: "#cprextreme", label: "CPR Extreme" },
   },
@@ -189,17 +188,18 @@ export const timeline: TimelineEntry[] = [
   },
   {
     id: "cprcade",
-    years: "c. 1998–2002",
+    years: "2000–2002",
     title: "CPRcade",
-    place: "CPR International",
+    place: "Multiplayer gaming app",
     disciplines: ["gaming"],
     summary:
-      "The multiplayer gaming interface he created and led. MiniTeXt chat, Server Finder, CPR Radio, and File Friend. The August 17, 2000 archive page says he released it to the public.",
+      "The 2000–2002 multiplayer gaming app he created and led. MiniTeXt chat, Server Finder, CPR Radio, and File Friend. The August 17, 2000 archive page says he released it to the public.",
     details: [
       "The 2020 resume says he “created and lead the development team in the creation of the first multiplayer gaming interface ever named ‘CPRcade.’”",
       "He calls CPRcade his pride.",
-      "The earliest archived CPRcade page is a bug-report form from October 10, 1999.",
+      "The earliest archived CPRcade page is a bug-report form from October 10, 1999. The public app years are 2000–2002.",
       "2002 cprcade.com snapshots are framesets that load the site from cprextreme.com/cprcade/ (April 6, 2002) and later cprin.com/cprcade/ (October 16, 2002).",
+      "Christopher interviewed at RealNetworks in Seattle across three day-long interviews under NDAs before they launched RealArcade. He describes inventions inside CPRcade that still do not exist today.",
       "Later cprcade.com snapshots from 2004–2006 are unrelated parked pages.",
     ],
     more: { href: "#cprcade", label: "The CPRcade chapter" },
@@ -441,17 +441,48 @@ export const timeline: TimelineEntry[] = [
   },
   {
     id: "echoes",
-    years: "In development",
+    years: "2026 · discontinued December 2026",
     title: "ECHOES",
     place: "Southern California & Baja",
     disciplines: ["gaming", "gems"],
     summary:
-      "Extreme Climb and Hill Offroad Endurance Simulator. A 1975-era Southern California and Baja desert off-road racing game.",
+      "Extreme Climb and Hill Offroad Endurance Simulator. A 1975-era Southern California and Baja desert off-road racing experiment from the 2026 software wave.",
     details: [
       "Cinematic trailers have been produced. None are on YouTube.",
+      "ECHOES was discontinued in December 2026 after persistent driving and visual-quality issues.",
       "The closing chapter of the hour-long reel is planned to use those cinematics, then a Seattle aerial.",
     ],
     more: { href: "#echoes", label: "The simulator" },
+  },
+  {
+    id: "bases-2026",
+    years: "2026",
+    title: "BASES: Fight for the Way Home",
+    place: "Seattle software wave",
+    disciplines: ["gaming", "tech"],
+    summary:
+      "A 2026 top-down multiplayer space-combat and tactics game spanning Android, Windows, and a dedicated server.",
+    details: [
+      "Play includes team warfare, capture-the-flag, survival, holdout, computer opponents, and original CiViLX soundtrack work.",
+      "The public project site is bases.site.",
+    ],
+    more: { href: "#games", label: "BASES in the creative universe" },
+  },
+  {
+    id: "genisly-2026",
+    years: "December 2026",
+    title: "Genisly and the 2026 software wave",
+    place: "Seattle, Washington",
+    disciplines: ["tech", "gaming", "gems"],
+    summary:
+      "Genisly launched in December 2026 as Christopher’s independent software company. The same wave holds BASES, ECHOES, Elivanna, Odysseus, Chris Coder, GemTrail, and CiViLX Video Studio.",
+    details: [
+      "Genisly is the umbrella portal at genisly.com.",
+      "Chris Coder lives at cc.genisly.com. GemTrail lives at gt.genisly.com. CiViLX Video Studio lives at cvs.genisly.com.",
+      "Elivanna is the local AI assistant. Odysseus is the local AI workstation that supported later standalone tools.",
+      "BASES and ECHOES sit with this 2026 software wave as the multiplayer and off-road experiments.",
+    ],
+    more: { href: "#software", label: "Open the Genisly spotlight" },
   },
 ];
 
@@ -914,7 +945,7 @@ export const videoPlaces = [
 export const heroJumps = [
   { href: "#story", label: "Living biography" },
   { href: "#community", label: "Everything Matters Foundation" },
-  { href: "#universe", label: "2026 creative universe" },
+  { href: "#universe", label: "Creative universe" },
   { href: "#vault", label: "1998–2003 graffiti vault" },
   { href: "#gallery", label: "High-res stills" },
   { href: "#cinema", label: "Music & cinema hub" },

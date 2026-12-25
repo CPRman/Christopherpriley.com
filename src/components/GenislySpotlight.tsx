@@ -6,17 +6,17 @@ const umbrella = [
   { title: "BASES", mural: murals.bases, note: "Multiplayer worlds" },
   { title: "ECHOES", mural: murals.echoes, note: "Off-road experiment" },
   { title: "Elivanna", mural: murals["elivanna-ai-lab"], note: "Local AI" },
-  { title: "Odysseus", mural: murals["elivanna-ai-lab"], note: "Local compute" },
+  { title: "Odysseus", mural: murals.odysseus, note: "Local compute" },
   {
     title: "Chris Coder",
-    mural: murals["elivanna-ai-lab"],
+    mural: murals["chris-coder"],
     note: "cc.genisly.com",
     href: publicLinks.chris_coder,
   },
-  { title: "GemTrail", mural: murals["gem-stone-wood"], note: "gt.genisly.com", href: publicLinks.gemtrail },
+  { title: "GemTrail", mural: murals.gemtrail, note: "gt.genisly.com", href: publicLinks.gemtrail },
   {
     title: "CiViLX Video Studio",
-    mural: murals.civilx,
+    mural: murals["civilx-video-studio"],
     note: "cvs.genisly.com",
     href: publicLinks.civilx_video_studio,
   },
@@ -27,9 +27,7 @@ export function GenislySpotlight() {
     <ScrollReveal>
       <article id="software" className="genisly-spotlight iridescent-frame mt-10" aria-labelledby="genisly-title">
         <div className="genisly-spotlight-art" aria-hidden="true">
-          <img src={murals.bases.file} alt="" width={1600} height={900} />
-          <img src={murals["elivanna-ai-lab"].file} alt="" width={1600} height={900} />
-          <img src={murals.echoes.file} alt="" width={1600} height={900} />
+          <img src={murals.genisly.file} alt="" width={1600} height={900} />
         </div>
         <div className="genisly-spotlight-scrim" />
         <div className="relative z-10 grid gap-6 p-5 md:p-8 lg:grid-cols-[minmax(0,1.15fr)_minmax(16rem,0.85fr)] lg:items-end">

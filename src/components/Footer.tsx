@@ -7,7 +7,15 @@ export function Footer() {
       <div className="neon-rule" />
       <div className="mx-auto flex max-w-7xl flex-col gap-8 px-4 py-12 md:flex-row md:items-end md:justify-between md:px-8">
         <div>
-          <img src="/media/murals/civilx.webp" alt="" width={1600} height={900} className="h-16 w-auto rounded-md" />
+          <p className="brand-lockup brand-lockup-footer">
+            <span className="brand-monogram" aria-hidden="true">
+              CR
+            </span>
+            <span className="brand-wordmark">
+              <span>Christopher</span>
+              <span>Riley</span>
+            </span>
+          </p>
           <p className="display mt-4 text-4xl">Christopher P. Riley</p>
           <p className="mt-2 text-sm text-muted">Seattle, Washington · originally Cupertino, California · moved May 15, 1993</p>
           <p className="mt-4 max-w-xl text-sm leading-relaxed text-faint">

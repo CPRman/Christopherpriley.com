@@ -14,6 +14,7 @@ import { SprayArrow } from "./ZineMarks";
 export function Biography() {
   const meat = artByFilename("danger.gif");
   const extreme = artByFilename("extreme2.gif");
+  const cade = artByFilename("cprcade.jpg");
 
   return (
     <div id="story">
@@ -66,15 +67,15 @@ export function Biography() {
           </div>
           <aside className="hud-frame polaroid-card p-5">
             <img
-              src={murals["elivanna-ai-lab"].file}
-              alt={murals["elivanna-ai-lab"].alt}
+              src={murals.genisly.file}
+              alt={murals.genisly.alt}
               width={1600}
               height={900}
               className="chromatic-frame w-full rounded-xl"
             />
             <p className="mt-4 text-sm leading-relaxed text-faint">
-              The same builder instinct now shows up in local AI tools, game servers, and a mineral app grown from field
-              work.
+              The same builder instinct now shows up in Genisly, the December 2026 software studio for local AI tools,
+              game servers, and a mineral app grown from field work.
             </p>
           </aside>
         </div>
@@ -120,33 +121,33 @@ export function Biography() {
         </div>
       </section>
 
-      <MuralBanner mural={murals["cpr-extreme-cprcade"]}>
+      <MuralBanner mural={murals["cpr-extreme"]}>
         <p className="mt-4 max-w-2xl text-base leading-relaxed text-ivory/90">
-          A late-90s gaming network, a multiplayer lobby, and a lot of handmade web art.
+          A late-1990s gaming news website, with handmade web art and a Seattle staff desk.
         </p>
       </MuralBanner>
 
       <section id="gaming" className="mx-auto max-w-7xl px-4 py-16 md:px-8 md:py-24" aria-labelledby="gaming-title">
         <div className="grid gap-8 lg:grid-cols-2">
           <FlipCompare
-            title="CPR Extreme / CPRcade"
-            muralSrc={murals["cpr-extreme-cprcade"].file}
-            muralAlt={murals["cpr-extreme-cprcade"].alt}
+            title="CPR Extreme"
+            muralSrc={murals["cpr-extreme"].file}
+            muralAlt={murals["cpr-extreme"].alt}
             originalSrc={extreme.file}
             originalAlt={extreme.title}
             originalCaption="Recovered CPR Extreme artwork from the 1998–2003 graphics vault."
           />
           <div>
-            <Eyebrow index="03">Early web & games</Eyebrow>
+            <Eyebrow index="03">Late 1990s website</Eyebrow>
             <h2 id="gaming-title" className="display mt-4 text-5xl md:text-7xl">
-              CPR Extreme, HotMods, and CPRcade
+              CPR Extreme
             </h2>
             <p className="copy-scrim mt-5 p-4 text-lg leading-relaxed text-muted">
-              Christopher built and ran a gaming and web network that hosted news, chat, radio, add-on packs, and the
-              CPRcade multiplayer interface. He still talks about CPRcade as the piece he is proudest of. The same years
-              held early VRML worlds, squad play, and long nights in other people’s games.
+              Christopher built and ran CPR Extreme as a gaming news website at cprextreme.com. The recovered pages cover
+              news, reviews, chat, radio, and a Seattle staff listing. The same years held early VRML worlds, squad play,
+              and long nights in other people’s games.
             </p>
-            <DigDeeper label="Archive notes, VRML, squads, CPRcade tools, and the RealNetworks interviews">
+            <DigDeeper label="Archive notes, VRML, squads, and the news-site years">
               <ul className="space-y-2">
                 <li>CPR Extreme is archived from December 5, 1998. The February 2, 1999 staff page lists him as Editor in Chief / Prez.</li>
                 <li>
@@ -162,15 +163,51 @@ export function Biography() {
                   for that work.
                 </li>
                 <li>Later years included World of Warcraft, PUBG, and lifelong flight simming.</li>
-                <li>CPRcade gathered MiniTeXt chat, Server Finder, CPR Radio, and File Friend in one free interface, released to the public in 2000.</li>
                 <li>HotMods carried game add-ons signed “ModMaster (CPRman).”</li>
-                <li>
-                  Christopher’s account: he interviewed at RealNetworks in Seattle across three day-long interviews,
-                  under NDAs, before they launched RealArcade.
-                </li>
                 <li>
                   Later recovered notes describe CPR Extreme as a large gaming news site of its era. That ranking stays
                   here, off the front of the page.
+                </li>
+              </ul>
+            </DigDeeper>
+          </div>
+        </div>
+      </section>
+
+      <MuralBanner mural={murals.cprcade}>
+        <p className="mt-4 max-w-2xl text-base leading-relaxed text-ivory/90">
+          A 2000–2002 multiplayer gaming app, kept as its own chapter.
+        </p>
+      </MuralBanner>
+
+      <section id="cprcade-story" className="mx-auto max-w-7xl px-4 py-16 md:px-8 md:py-24" aria-labelledby="cprcade-story-title">
+        <div className="grid gap-8 lg:grid-cols-2">
+          <FlipCompare
+            title="CPRcade"
+            muralSrc={murals.cprcade.file}
+            muralAlt={murals.cprcade.alt}
+            originalSrc={cade.file}
+            originalAlt={cade.title}
+            originalCaption="Recovered CPRcade artwork from the 1998–2003 graphics vault."
+          />
+          <div>
+            <Eyebrow index="03b">2000–2002 app</Eyebrow>
+            <h2 id="cprcade-story-title" className="display mt-4 text-5xl md:text-7xl">
+              CPRcade
+            </h2>
+            <p className="copy-scrim mt-5 p-4 text-lg leading-relaxed text-muted">
+              CPRcade is the multiplayer gaming app Christopher created and led. He still talks about it as the piece he
+              is proudest of. MiniTeXt chat, Server Finder, CPR Radio, and File Friend lived in that interface, released
+              to the public in 2000.
+            </p>
+            <DigDeeper label="CPRcade tools and the RealNetworks interviews">
+              <ul className="space-y-2">
+                <li>CPRcade gathered MiniTeXt chat, Server Finder, CPR Radio, and File Friend in one free interface, released to the public in 2000.</li>
+                <li>The earliest archived CPRcade page is a bug-report form from October 10, 1999. The public run is dated 2000–2002.</li>
+                <li>
+                  Christopher’s account: he interviewed at RealNetworks in Seattle across three day-long interviews,
+                  under NDAs, before they launched RealArcade. He describes inventions inside CPRcade that still do not
+                  exist today.
                 </li>
               </ul>
             </DigDeeper>
