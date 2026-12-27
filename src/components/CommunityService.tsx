@@ -44,6 +44,11 @@ export function CommunityService() {
                   The Everything Matters Foundation grew out of the Scooter Bobomb years: friends who already rode
                   together, plus volunteers who wanted to help.
                 </li>
+                <li>
+                  His Facebook archive dates the work to 2013–2014, including the August 5, 2013 “Scooter Bobomb Give
+                  Back Help The Homeless Ride II,” a September 2013 clothing drive, and an April 2014 run handing out
+                  water and clothes.
+                </li>
                 <li>Nurse friends came along to offer free checkups while the crew handed out supplies.</li>
                 <li>
                   Sanitary supplies and hot meals went first. When pre-cooked hot food could not legally be handed out,

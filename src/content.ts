@@ -228,7 +228,7 @@ export const timeline: TimelineEntry[] = [
     summary:
       "Built JetSkiNews.com to 20,000 pages of content, the personal-watercraft site his resume calls the world’s largest, and later sold the site. He kept the forums as admin and as a user, held the search rankings, managed advertising, negotiated the sale, and consulted for a year through the transition.",
     details: [
-      "Christopher’s account of the start: he built the business plan, brand, website jetskimechanic.com, and tagline “Because no one remembers second place” for early client Robert Sand. That shop is still running more than 25 years later.",
+      "Christopher’s account of the start: he built the business plan, brand, website jetskimechanic.com, and tagline “Because no one remembers second place” for early client Robert Sand. In March 2010 he shared jetskimechanic.com as a site he had recently finished. That shop is still running more than 25 years later.",
       "When the top PWC news site twice refused to sell ad space, he launched JetSkiNews.com himself. His account is that it overtook that site and became the world’s largest PWC news and information source within 3 months.",
       "The recovered record puts the site at 20,000 pages of content. That figure is Christopher’s own; it does not appear in the archived page text.",
       "Homepage “Total JSN Users” grows from 724 on February 24, 2004 to 13,115 on October 12, 2007.",
@@ -252,6 +252,8 @@ export const timeline: TimelineEntry[] = [
       "He is a 3-time regional freestyle champion jetskier. The 2002–2009 rider profile and the 2004 sponsor page record freestyle riding and competition in region #3.",
       "He hosted bi-monthly jetski wave-surfing beach events at Long Beach and Westport, Washington.",
       "SkiSurfing also sold freestyle and racing accessories and apparel alongside the DVDs.",
+      "In December 2020 he noted that the four SkiSurfing movie DVDs had sold over 5,000 copies in over 50 countries.",
+      "In 2011 he was asked to manage the Tastin’ N Racin’ freestyle event, held that June at Lake Sammamish for Region #3 APBA watercross racing. He wrote up the tentative schedule and the freestyle rules that May.",
       "Breaking his leg practicing backflip pre-jumps shifted him, in his words, “from an athlete to an administrator.” He bought into PNW PWC racing, served as PWC liaison on the Washington State Boating Safety Council, and worked with the American Watercraft Association on rider rights.",
       "Tagline on the early site: “SkiSurfing.Com - JetSki Surfing - The New Age of Surfing is Powered!”",
       "DVD masters and rips were not on the public YouTube channels inventoried December 17, 2026.",
@@ -266,7 +268,10 @@ export const timeline: TimelineEntry[] = [
     disciplines: ["music"],
     summary:
       "A distinct ~10-year run, now retired, as a Seattle nightlife club DJ. This chapter is separate from CiViLX, his EDM and drum-and-bass music project.",
-    details: ["Venue names stay general: Seattle nightlife clubs."],
+    details: [
+      "Venue names stay general: Seattle nightlife clubs.",
+      "In July and August 2011, he played DJ sets at Club Broadway in Everett and posted clips of his mixing there.",
+    ],
     more: { href: "#dj-era", label: "The DJ era" },
   },
   {
@@ -282,6 +287,7 @@ export const timeline: TimelineEntry[] = [
       "He plays most instruments and sings, with guitar as his favorite, and composed the 12-track electronic rock opera The System.",
       "ReverbNation ranked CiViLX #1 Seattle EDM on March 25, 2013. civilxmusic.com is archived from January 10, 2015.",
       "CiViLX Radio, the ElectroGoGo Night series, and Virtual Raver are recovered from the 2015–2019 site.",
+      "Earlier still, in September 2010, he shared “Whalesong” as his first track and his first finished piece of electronica. By June 2011 he had ten songs uploaded, playing all the instruments and doing the lyrics and recording himself.",
     ],
     more: { href: "#civilx", label: "The CiViLX arc" },
   },
@@ -323,8 +329,8 @@ export const timeline: TimelineEntry[] = [
   },
   {
     id: "flight-school",
-    years: "After the IT years",
-    title: "Flight school",
+    years: "Sep 2019–Apr 2021",
+    title: "Flight school & Private Pilot License",
     place: "Washington",
     disciplines: ["aviation"],
     summary:
@@ -332,7 +338,8 @@ export const timeline: TimelineEntry[] = [
     details: [
       "His own line from those years: “I fly like a bird, swim like a fish.”",
       "Six months into flight school he closed the IT business: “I’ll never do IT again!!!”",
-      "He trained in flight school and did not complete a formal pilot’s license. Captain Christopher is a personal title, not a license.",
+      "He trained at Regal Air Flight School, starting in September 2019, and earned his Part 61 Private Pilot License in April 2021. He flies regularly.",
+      "He is also certified as an FAA Part 107 drone pilot. Captain Christopher is a personal title for the flying films.",
     ],
     more: { href: "#aviation", label: "Flying films" },
   },
@@ -401,13 +408,14 @@ export const timeline: TimelineEntry[] = [
       "The onewheel, scooter, and bike catalog is 17 videos, about 73 minutes.",
       "The OneWheelin playlist holds 10 films, about 48 minutes.",
       "For several years he ruled the local Seattle scooter scene as Scooter Bobomb.",
+      "The first “Scooterbobomb” post in his Facebook archive is dated July 1, 2012.",
       "He managed large Onewheel and electric-vehicle group rides around downtown Seattle.",
     ],
     more: { href: "#gallery", label: "Coast films" },
   },
   {
     id: "emf",
-    years: "Well before COVID",
+    years: "2013–2014",
     title: "The Everything Matters Foundation",
     place: "Seattle, including Georgetown and the International District",
     disciplines: [],
@@ -418,12 +426,13 @@ export const timeline: TimelineEntry[] = [
       "Where pre-cooked hot food was not legally allowed, they boiled huge pots of water and handed out Cup Noodles and instant hot food.",
       "The routes included tough spots even police avoided, including under I-5 near Georgetown.",
       "The Everything Matters Foundation sits with the Scooter Bobomb years as a community and service chapter.",
+      "His Facebook archive dates the work to 2013–2014: an August 5, 2013 check-in for the “Scooter Bobomb Give Back Help The Homeless Ride II,” a September 21, 2013 call for donated clothing for men, women, and children, and an April 3, 2014 foundation run handing out water and clothes.",
     ],
     more: { href: "#community", label: "Community & service" },
   },
   {
     id: "gems",
-    years: "2020–2026",
+    years: "Since January 2020",
     title: "Gem Stone Wood",
     place: "Washington, and the shows",
     disciplines: ["gems"],
@@ -432,6 +441,7 @@ export const timeline: TimelineEntry[] = [
     details: [
       "The 12-verb creator creed sits with this work: Investigate. Explore. Identify. Prospect. Locate. Collect. Classify. Process. Create. Produce. Display. Sell. Each venture fuels the next.",
       "He took geology at UW online, then prospected local Washington minerals with his Jeep and dirt bikes, including an 80-mile electric dirt bike.",
+      "His Facebook profile lists him as owner of Gem Stone Wood from January 1, 2020. In June 2021 he posted that he was halfway through his geology 351 class, and that August he wrote that he had been studying geology for almost two years.",
       "An ultraviolet mineral he calls Pixie Dust Quartz. A short under that name was uploaded June 3, 2026, and as of October 2026 it is described as a new discovery.",
       "The GemStoneWood playlist holds 119 films, about 309 minutes.",
       "The rockhounding catalog counted separately is 102 videos (about 310 minutes) and 36 shorts.",
@@ -451,6 +461,7 @@ export const timeline: TimelineEntry[] = [
       "Cinematic trailers have been produced. None are on YouTube.",
       "ECHOES was discontinued in December 2026 after persistent driving and visual-quality issues.",
       "The closing chapter of the hour-long reel is planned to use those cinematics, then a Seattle aerial.",
+      "The ECHOES site, echoesracing.com, was shared on December 15, 2026.",
     ],
     more: { href: "#echoes", label: "The simulator" },
   },
@@ -465,6 +476,7 @@ export const timeline: TimelineEntry[] = [
     details: [
       "Play includes team warfare, capture-the-flag, survival, holdout, computer opponents, and original CiViLX soundtrack work.",
       "The public project site is bases.site.",
+      "On December 15, 2026 he posted his first Microsoft Store publication: BASES for Windows.",
     ],
     more: { href: "#games", label: "BASES in the creative universe" },
   },
@@ -479,6 +491,7 @@ export const timeline: TimelineEntry[] = [
     details: [
       "Genisly is the umbrella portal at genisly.com.",
       "Chris Coder lives at cc.genisly.com. GemTrail lives at gt.genisly.com. CiViLX Video Studio lives at cvs.genisly.com.",
+      "GemTrail reached Google Play in November 2026; he posted “im on google play store!” on November 12, 2026.",
       "Elivanna is the local AI assistant. Odysseus is the local AI workstation that supported later standalone tools.",
       "BASES and ECHOES sit with this 2026 software wave as the multiplayer and off-road experiments.",
     ],

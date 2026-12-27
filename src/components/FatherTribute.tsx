@@ -5,6 +5,7 @@ import { ArtPortal } from "./ArtPortal";
 import { PlayGlyph } from "./ui";
 
 const fatherStill = galleryStills.find((still) => still.file.includes("13-civilx-father"));
+const fatherPhotos = galleryStills.filter((still) => still.category === "father");
 const fatherVideo: Playable = {
   id: "OD60oG3KNlA",
   title: "CiViLX - Father [Official Music Video]",
@@ -43,6 +44,33 @@ export function FatherTribute({ onPlay }: { onPlay: (video: Playable) => void })
           <PlayGlyph />
           Play “Father” — CiViLX tribute
         </button>
+        {fatherPhotos.length ? (
+          <figure className="mt-10">
+            <ul className="grid gap-4 sm:grid-cols-3">
+              {fatherPhotos.map((photo, photoIndex) => (
+                <li
+                  key={photo.file}
+                  className={`polaroid-card iridescent-frame bg-void/70 p-3 ${photoIndex === 1 ? "sm:translate-y-3" : ""}`}
+                >
+                  <img
+                    src={photo.file}
+                    alt={photo.title}
+                    width={photo.width}
+                    height={photo.height}
+                    loading="lazy"
+                    decoding="async"
+                    className="chromatic-frame aspect-[4/3] w-full rounded-lg object-contain"
+                  />
+                  <p className="mt-3 font-serif text-lg leading-snug text-ivory">{photo.title}</p>
+                  <p className="mt-1 text-sm leading-relaxed text-muted">{photo.caption}</p>
+                </li>
+              ))}
+            </ul>
+            <figcaption className="mt-6 text-sm leading-relaxed text-faint">
+              Photos of his father, recovered from Christopher’s Facebook archive.
+            </figcaption>
+          </figure>
+        ) : null}
         </div>
       </div>
     </section>
