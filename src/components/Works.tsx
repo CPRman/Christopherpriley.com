@@ -454,7 +454,7 @@ export function Works({ onPlay }: { onPlay: (video: Playable) => void }) {
             catalog is 102 videos (about 310 minutes) and 36 shorts. The @CPRman Shorts tab, December 17, 2026: 63
             shorts, 1:22:56, dominated by jade, rock, and lapidary.
           </p>
-          <DigDeeper label="Jade field trips, lapidary cutting, JadeFest, and named stones">
+          <DigDeeper label="Jade, lapidary, and named stones">
             <ul className="space-y-2 text-sm leading-relaxed">
               <li>Washington jade field hunting sits with the Gem Stone Wood years. Sensitive mineral locations stay unpublished.</li>
               <li>In the shop he cuts slabs on a wet saw, including rhodonite and jade, then polishes the stones himself.</li>
