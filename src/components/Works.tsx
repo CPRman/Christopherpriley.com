@@ -14,6 +14,7 @@ import {
 } from "../content";
 import { fineArt } from "../fineArt";
 import { ArtPortal } from "./ArtPortal";
+import { DigDeeper } from "./DigDeeper";
 import { ArchiveList, Eyebrow, PlayGlyph, Quote } from "./ui";
 
 export function Works({ onPlay }: { onPlay: (video: Playable) => void }) {
@@ -453,6 +454,16 @@ export function Works({ onPlay }: { onPlay: (video: Playable) => void }) {
             catalog is 102 videos (about 310 minutes) and 36 shorts. The @CPRman Shorts tab, December 17, 2026: 63
             shorts, 1:22:56, dominated by jade, rock, and lapidary.
           </p>
+          <DigDeeper label="Jade field trips, lapidary cutting, JadeFest, and named stones">
+            <ul className="space-y-2 text-sm leading-relaxed">
+              <li>Washington jade field hunting sits with the Gem Stone Wood years. Sensitive mineral locations stay unpublished.</li>
+              <li>In the shop he cuts slabs on a wet saw, including rhodonite and jade, then polishes the stones himself.</li>
+              <li>Northwest JadeFest is part of the public jade circuit, beside the field trips and teaching films.</li>
+              <li>Pixie Dust UV Quartz is his name for an ultraviolet quartz. A short by that name was uploaded June 3, 2026.</li>
+              <li>Moonglow Calcite is a trade or descriptive name, not a formal mineralogical classification.</li>
+              <li>Chapter 7 of the career reel, Rockhound, is mastered at native 4K60 and scored to CiViLX Fusion through Carbon.</li>
+            </ul>
+          </DigDeeper>
           <a href="#gallery" className="mt-6 inline-flex min-h-11 items-center text-sm text-cyan underline decoration-cyan/30 underline-offset-4">
             Open the stone films
           </a>
@@ -468,7 +479,8 @@ export function Works({ onPlay }: { onPlay: (video: Playable) => void }) {
           </p>
           <p className="mt-4 leading-relaxed text-muted">
             A 1975-era Southern California and Baja desert off-road racing game. Cinematic trailers have been produced.
-            They are not on YouTube yet. The hour-long reel plans to close on them, then a Seattle aerial.
+            They are not on YouTube yet. Chapter 8 of the career reel, still in production, is planned to close on them,
+            then a Seattle aerial.
           </p>
           <a href="#reel" className="mt-auto inline-flex min-h-11 items-center pt-6 text-sm text-cyan underline decoration-cyan/30 underline-offset-4">
             See the reel blueprint
