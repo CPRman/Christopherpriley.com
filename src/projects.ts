@@ -131,6 +131,8 @@ export const universeProjects: UniverseProject[] = [
       "Christopher’s mineral, gemstone, and lapidary practice: prospecting, cutting, polishing, teaching, and selling Pacific Northwest material.",
     deeper: [
       "After geology at the University of Washington online, he prospected local Washington minerals with his Jeep and dirt bikes, including an 80-mile electric dirt bike.",
+      "Washington jade field hunting and wet-saw lapidary cutting of rhodonite and jade sit with the shop work.",
+      "Northwest JadeFest is part of the public jade circuit around that field and shop work.",
       "The workshop covers jade, quartz, calcite, fluorescent minerals, lapidary rough, handmade jewelry, and educational specimens.",
       "Pixie Dust UV Quartz and Moonglow Calcite are trade or descriptive names, not formal mineralogical classifications.",
       "Public doors: gemstonewood.com and the Gem Stone Wood Facebook page.",
@@ -495,7 +497,7 @@ export const universeProjects: UniverseProject[] = [
     summary: "Drone, aviation, and action-camera films that feed music videos, geology trips, and the career reel.",
     deeper: [
       "Captain Christopher flying films and Drone Life aerials live on @CPRman.",
-      "Captain Christopher is a personal handle for the flying-film chapter. He trained at Regal Air Flight School from 2019 and earned his Part 61 Private Pilot License in April 2021.",
+      "Captain Christopher is a personal handle for the flying-film chapter. He trained at Regal Air Flight School from 2019 and earned his Part 61 Private Pilot License in April 2021. He is also certified as an FAA Part 107 drone pilot, dated December 2024.",
       "The work favors high-resolution footage, careful color, and cinematic pacing.",
     ],
     mural: "/media/murals/captain-christopher.webp",
@@ -512,6 +514,7 @@ export const universeProjects: UniverseProject[] = [
     summary: "Field trips, festivals, videos, and hands-on jewelry instruction around Pacific Northwest jade.",
     deeper: [
       "Christopher has taught beginners how to recognize jade and how to make simple handmade pieces.",
+      "Washington jade field trips and Northwest JadeFest sit with that teaching work.",
       "Sensitive mineral locations and claim details stay unpublished.",
     ],
     mural: "/media/murals/gem-stone-wood.webp",

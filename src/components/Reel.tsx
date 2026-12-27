@@ -1,5 +1,6 @@
 import { ch03Master, reelChapters, reelRuntime, type ChapterStatus } from "../ch03Master";
 import { channels } from "../content";
+import { DigDeeper } from "./DigDeeper";
 import { Eyebrow } from "./ui";
 
 const statusClass: Record<ChapterStatus, string> = {
@@ -17,11 +18,24 @@ export function Reel() {
           One-hour 4K60 career highlight reel & photography showcase
         </h2>
         <p className="mt-5 max-w-2xl text-pretty text-lg leading-relaxed text-muted">
-          Eight chapters for the 4K60 career reel, coming to @CPRman. Planned runtime is {reelRuntime.total}, from{" "}
-          {reelRuntime.shots} across {reelRuntime.sources}. Chapter 3 is complete as a full native 4K60 master. Chapter
-          4 is in production. The other chapters are queued. A matching high-resolution photography showcase is planned
-          right after the video reel.
+          Eight chapters for the 4K60 career reel, coming to @CPRman. {reelRuntime.masteredCount} chapters are mastered
+          at native 4K60, {reelRuntime.mastered} so far. Only {reelRuntime.remaining} remains before the full 1-hour
+          premiere. A matching high-resolution photography showcase is planned right after the video reel.
         </p>
+        <dl className="mt-6 grid gap-3 sm:grid-cols-3">
+          <div className="rounded-xl border border-jade/30 bg-jade/10 px-4 py-4">
+            <dt className="text-[0.68rem] uppercase tracking-[0.16em] text-faint">Mastered</dt>
+            <dd className="mt-1 font-serif text-2xl leading-snug text-jade">{reelRuntime.masteredCount} chapters</dd>
+          </div>
+          <div className="rounded-xl border border-white/10 px-4 py-4">
+            <dt className="text-[0.68rem] uppercase tracking-[0.16em] text-faint">Runtime so far</dt>
+            <dd className="mt-1 font-serif text-2xl leading-snug">{reelRuntime.mastered} native 4K60</dd>
+          </div>
+          <div className="rounded-xl border border-gold/30 bg-gold/10 px-4 py-4">
+            <dt className="text-[0.68rem] uppercase tracking-[0.16em] text-faint">Remaining</dt>
+            <dd className="mt-1 font-serif text-2xl leading-snug text-gold">{reelRuntime.remaining}</dd>
+          </div>
+        </dl>
         <p className="mt-6">
           <a
             href={channels.cprman}
@@ -91,9 +105,9 @@ export function Reel() {
         <div id="reel-tracker" className="mt-12">
           <h3 className="font-serif text-3xl tracking-tight md:text-4xl">Eight-chapter production tracker</h3>
           <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted">
-            Live status for the 4K60 career reel. Total planned runtime: {reelRuntime.total} ({reelRuntime.shots} across{" "}
-            {reelRuntime.sources}). A matching high-resolution photography showcase is planned right after the video
-            reel.
+            Live status for the 4K60 career reel. {reelRuntime.masteredCount} chapters are mastered at native 4K60,{" "}
+            {reelRuntime.mastered} so far. {reelRuntime.remaining} is still in production. A matching high-resolution
+            photography showcase is planned right after the video reel.
           </p>
           <ol className="mt-6 grid gap-4 md:grid-cols-2">
             {reelChapters.map((chapter) => (
@@ -111,6 +125,13 @@ export function Reel() {
                   </div>
                   <h4 className="mt-4 font-serif text-2xl leading-tight tracking-tight">{chapter.title}</h4>
                   <p className="mt-3 flex-1 text-sm leading-relaxed text-muted">{chapter.body}</p>
+                  <DigDeeper label={`Chapter ${chapter.n} notes`}>
+                    <ul className="space-y-2 text-sm leading-relaxed">
+                      {chapter.details.map((line) => (
+                        <li key={line}>{line}</li>
+                      ))}
+                    </ul>
+                  </DigDeeper>
                 </article>
               </li>
             ))}
@@ -130,12 +151,13 @@ export function Reel() {
             </ul>
           </article>
           <article className="plate p-5 md:p-6">
-            <h3 className="font-serif text-2xl">The 4K60 master</h3>
+            <h3 className="font-serif text-2xl">The 4K60 masters</h3>
             <p className="mt-3 text-sm leading-relaxed text-muted">
-              Chapter 3 is complete as a native 3840×2160 4K60 master: 9:52, H.264 High, bt709, 28.9 Mbps video, and
-              330 kbps 48 kHz stereo AAC, in a 2.16 GB file. Across the wider catalog, 2024–2026 adventure uploads are
-              largely native 4K at 30 or 60 frames per second. “July 4 take 4” and “Hawaii 2026” are 8K60. The career
-              reel is planned at 4K60, with a total runtime of 1:00:36.
+              Chapters 1 through 7 are mastered at native 3840×2160 4K60, {reelRuntime.mastered} so far. Chapter 3
+              remains the published QC example: H.264 High, bt709, 28.9 Mbps video, and 330 kbps 48 kHz stereo AAC, in a
+              2.16 GB file. Chapter 8 is still in production. Across the wider catalog, 2024–2026 adventure uploads are
+              largely native 4K at 30 or 60 frames per second. “July 4 take 4” and “Hawaii 2026” are 8K60. The full
+              1-hour premiere is planned for @CPRman.
             </p>
           </article>
         </div>

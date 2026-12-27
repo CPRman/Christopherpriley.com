@@ -41,7 +41,7 @@ export function DroneInterlude() {
               <li>
                 He trained at Regal Air Flight School, starting in September 2019, and earned his Part 61 Private
                 Pilot License in April 2021. He flies regularly, and he is also certified as an FAA Part 107 drone
-                pilot. Captain Christopher is a personal title for the films.
+                pilot, dated December 2024. Captain Christopher is a personal title for the films.
               </li>
               <li>
                 He then took geology at the University of Washington online and never looked back, prospecting local
