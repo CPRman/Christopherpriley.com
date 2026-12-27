@@ -495,7 +495,7 @@ export const universeProjects: UniverseProject[] = [
     summary: "Drone, aviation, and action-camera films that feed music videos, geology trips, and the career reel.",
     deeper: [
       "Captain Christopher flying films and Drone Life aerials live on @CPRman.",
-      "Captain Christopher is a personal handle for the flying-film chapter. He trained in flight school and did not complete a formal pilot’s license.",
+      "Captain Christopher is a personal handle for the flying-film chapter. He trained at Regal Air Flight School from 2019 and earned his Part 61 Private Pilot License in April 2021.",
       "The work favors high-resolution footage, careful color, and cinematic pacing.",
     ],
     mural: "/media/murals/captain-christopher.webp",

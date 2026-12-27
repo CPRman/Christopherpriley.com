@@ -236,7 +236,8 @@ export function Biography() {
               <h3 className="display text-4xl">Scooter Bobomb</h3>
               <p className="mt-3 leading-relaxed text-muted">
                 For several years he rode and organized around Seattle as Scooter Bobomb, including Onewheel and
-                electric-vehicle group rides downtown.
+                electric-vehicle group rides downtown. The name first shows up in his Facebook archive on July 1,
+                2012.
               </p>
               <DigDeeper label="JetSkiNews origin, SkiSurfing films, and water leadership">
                 <ul className="space-y-2">

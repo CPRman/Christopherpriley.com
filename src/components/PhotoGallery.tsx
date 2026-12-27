@@ -12,6 +12,8 @@ const filters: { id: "all" | GalleryCategory; label: string }[] = [
   { id: "civilx", label: "CiViLX" },
   { id: "jade", label: "Jade" },
   { id: "offroad", label: "Off-Road" },
+  { id: "father", label: "Father" },
+  { id: "ride", label: "Scooter & Onewheel" },
 ];
 
 export function PhotoGallery() {
@@ -31,7 +33,8 @@ export function PhotoGallery() {
         High-res lightbox gallery
       </h2>
       <p className="copy-scrim mt-4 max-w-2xl p-4 text-lg leading-relaxed text-muted">
-        Sixteen verified 1600×900 stills across Aviation, Drone, CiViLX, Jade, and Off-Road. Tap to zoom. Use Esc or
+        Twenty-four stills across Aviation, Drone, CiViLX, Jade, Off-Road, Scooter & Onewheel, and a few photos of
+        Christopher’s father, including rare photos recovered from his Facebook archive. Tap to zoom. Use Esc or
         arrow keys, or tap Close on a phone.
       </p>
       <div role="toolbar" aria-label="Filter stills" className="mt-8 flex flex-wrap gap-2">
@@ -73,7 +76,7 @@ export function PhotoGallery() {
                 height={still.height}
                 loading="lazy"
                 decoding="async"
-                className="aspect-video w-full object-cover motion-safe:transition motion-safe:duration-500 motion-safe:group-hover:scale-[1.03]"
+                className="aspect-video w-full bg-void/70 object-contain motion-safe:transition motion-safe:duration-500 motion-safe:group-hover:scale-[1.03]"
               />
               <span className="block p-4">
                 <span className="text-[0.68rem] uppercase tracking-[0.18em] text-gold">{still.category}</span>

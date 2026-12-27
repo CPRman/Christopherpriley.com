@@ -106,7 +106,7 @@ export const videoLoops = {
   },
 } as const;
 
-export type GalleryCategory = "aviation" | "drone" | "civilx" | "jade" | "offroad";
+export type GalleryCategory = "aviation" | "drone" | "civilx" | "jade" | "offroad" | "father" | "ride";
 
 export type GalleryStill = {
   file: string;
@@ -252,6 +252,70 @@ export const galleryStills: GalleryStill[] = [
     title: "Walker Valley ORV Park jeep",
     caption: "Jeep on the trail at Walker Valley ORV park near Mount Vernon, Washington.",
     youtubeUrl: "https://www.youtube.com/watch?v=Pf7yZ8U3Jk0",
+  },
+  {
+    file: "/media/gallery/17-father-alps.webp",
+    width: 960,
+    height: 734,
+    category: "father",
+    title: "My father after a close call in the Alps",
+    caption: "Christopher’s father on a mountain road in the Alps, from the set of photos of his father that Christopher posted on March 24, 2017.",
+  },
+  {
+    file: "/media/gallery/18-father-germany.webp",
+    width: 960,
+    height: 795,
+    category: "father",
+    title: "My father in Germany",
+    caption: "Christopher’s father in a beret on a German street, from the same March 2017 set of travel photos.",
+  },
+  {
+    file: "/media/gallery/19-father-and-christopher-motorcycle.webp",
+    width: 778,
+    height: 665,
+    category: "father",
+    title: "My father and I",
+    caption: "Christopher as a small child on the motorcycle with his father, from a photo he shared in July 2022.",
+  },
+  {
+    file: "/media/gallery/20-flight-school-cockpit-2019.webp",
+    width: 1440,
+    height: 1424,
+    category: "aviation",
+    title: "Flight school cockpit",
+    caption: "Christopher in the cockpit during his Regal Air flight-school training, November 2019.",
+  },
+  {
+    file: "/media/gallery/21-flight-school-night-cross-country-syllabus.webp",
+    width: 1280,
+    height: 960,
+    category: "aviation",
+    title: "Lesson 18: night cross-country",
+    caption: "The Private Pilot syllabus open to Flight Lesson 18, dual night cross-country, January 2020.",
+  },
+  {
+    file: "/media/gallery/22-scooterific-ride.webp",
+    width: 1280,
+    height: 960,
+    category: "ride",
+    title: "Scooterific!",
+    caption: "Christopher and a fellow rider geared up for a scooter ride, August 2022.",
+  },
+  {
+    file: "/media/gallery/23-onewheel-seattle.webp",
+    width: 1280,
+    height: 960,
+    category: "ride",
+    title: "Onewheel in Seattle",
+    caption: "A Onewheel resting on the grass by a fence, from Christopher’s Seattle Onewheel rides, November 2017.",
+  },
+  {
+    file: "/media/gallery/24-jade-nephrite-slab-backlit.webp",
+    width: 1280,
+    height: 960,
+    category: "jade",
+    title: "Washington nephrite jade slab",
+    caption: "A 5 mm slab of Washington nephrite jade, lit from behind to show its green, June 2023.",
   },
 ];
 
