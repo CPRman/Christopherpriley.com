@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from "react";
 import type { Playable } from "./content";
 import { ArchiveTimeline } from "./components/ArchiveTimeline";
 import { Biography } from "./components/Biography";
+import { BookFeature } from "./components/BookFeature";
 import { ChapterBar } from "./components/ChapterBar";
 import { ChapterShell } from "./components/ChapterShell";
 import { CommunityService } from "./components/CommunityService";
@@ -50,6 +51,7 @@ export default function App() {
       <ChapterBar />
       <main id="content">
         <Hero />
+        <BookFeature />
         <PaintDivider kind="torn" />
         <ChapterShell numeral="CH. I" kicker="The wall">
           <WheatpasteWall />
