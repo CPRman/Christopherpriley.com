@@ -490,12 +490,12 @@ export const timeline: TimelineEntry[] = [
     place: "Seattle, Washington",
     disciplines: ["tech", "gaming", "gems"],
     summary:
-      "Genisly launched in December 2026 as Christopher’s independent software company. The same wave holds BASES, ECHOES, Elivanna, Odysseus, Chris Coder, GemTrail, and CiViLX Video Studio.",
+      "Genisly launched in December 2026 as Christopher’s independent software company. The same wave holds BASES, ECHOES, Elivanna, Chris Coder, GemTrail, and CiViLX Video Studio.",
     details: [
       "Genisly is the umbrella portal at genisly.com.",
       "Chris Coder lives at cc.genisly.com. GemTrail lives at gt.genisly.com. CiViLX Video Studio lives at cvs.genisly.com.",
       "GemTrail reached Google Play in November 2026; he posted “im on google play store!” on November 12, 2026.",
-      "Elivanna is the local AI assistant. Odysseus is the local AI workstation that supported later standalone tools.",
+      "Elivanna is the local AI assistant.",
       "BASES and ECHOES sit with this 2026 software wave as the multiplayer and off-road experiments.",
     ],
     more: { href: "#software", label: "Open the Genisly spotlight" },

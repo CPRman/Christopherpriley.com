@@ -480,6 +480,15 @@ html.nav-open .chapter-bar {
   }
 }
 
+/* Odd mural count: center the final card so the wall does not end on a lone left tile. */
+@media (min-width: 820px) {
+  .wheatpaste-grid > li:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc((100% - 1.4rem) / 2);
+  }
+}
+
 .wheatpaste-grid li,
 .wheatpaste-slot {
   transform: rotate(var(--tilt, 0deg));

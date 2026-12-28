@@ -370,22 +370,6 @@ export const universeProjects: UniverseProject[] = [
   },
   {
     n: "19",
-    id: "odysseus",
-    title: "Odysseus",
-    world: "ai",
-    status: "established",
-    statusLabel: "Local AI workstation",
-    era: "2026",
-    summary: "A locally operated AI computing environment used to support Christopher’s creative and technical projects.",
-    deeper: [
-      "Odysseus ran on Windows with Linux through WSL2 and GPU-accelerated local work.",
-      "It served as an early environment for later standalone tools, including CiViLX Video Studio and Chris Coder.",
-      "Specific machine credentials and private configuration details are omitted.",
-    ],
-    mural: "/media/murals/odysseus.webp",
-  },
-  {
-    n: "20",
     id: "civilx-video-studio",
     title: "CiViLX Video Studio",
     world: "ai",
@@ -394,7 +378,7 @@ export const universeProjects: UniverseProject[] = [
     era: "2026",
     summary: "A custom Windows video editor built for music videos, drone footage, and cinematic outdoor films.",
     deeper: [
-      "The editor grew out of Odysseus work and moved toward a native desktop application.",
+      "The editor moved toward a native desktop application.",
       "Development covers timeline editing, color workflows for drone footage, transcription, and local processing.",
       "The public product site is cvs.genisly.com. Standalone reliability, long preview sessions, and export behavior remain areas that still need verification.",
     ],
@@ -402,7 +386,7 @@ export const universeProjects: UniverseProject[] = [
     links: [{ label: "Visit cvs.genisly.com", href: "https://cvs.genisly.com" }],
   },
   {
-    n: "21",
+    n: "20",
     id: "chris-coder",
     title: "Chris Coder",
     world: "ai",
@@ -419,7 +403,7 @@ export const universeProjects: UniverseProject[] = [
     links: [{ label: "Visit cc.genisly.com", href: "https://cc.genisly.com" }],
   },
   {
-    n: "22",
+    n: "21",
     id: "helix",
     title: "HELIX",
     world: "ai",
@@ -431,7 +415,7 @@ export const universeProjects: UniverseProject[] = [
     mural: "/media/murals/chris-coder.webp",
   },
   {
-    n: "23",
+    n: "22",
     id: "gppu",
     title: "GPPU",
     world: "ai",
@@ -445,7 +429,7 @@ export const universeProjects: UniverseProject[] = [
     ],
   },
   {
-    n: "24",
+    n: "23",
     id: "research-preservation",
     title: "Geological Research Preservation",
     world: "geology",
@@ -462,7 +446,7 @@ export const universeProjects: UniverseProject[] = [
     mural: "/media/murals/gem-stone-wood.webp",
   },
   {
-    n: "25",
+    n: "24",
     id: "reverend-christopher",
     title: "Reverend Christopher",
     world: "craft",
@@ -476,7 +460,7 @@ export const universeProjects: UniverseProject[] = [
     ],
   },
   {
-    n: "26",
+    n: "25",
     id: "according-to-chris",
     title: "According to Chris",
     world: "craft",
@@ -487,7 +471,7 @@ export const universeProjects: UniverseProject[] = [
     deeper: ["Described as proposed or in development until published episodes are confirmed."],
   },
   {
-    n: "27",
+    n: "26",
     id: "aerial-cinematography",
     title: "Aerial Cinematography",
     world: "ride",
@@ -504,7 +488,7 @@ export const universeProjects: UniverseProject[] = [
     links: [{ label: "@CPRman", href: "https://www.youtube.com/@CPRman" }],
   },
   {
-    n: "28",
+    n: "27",
     id: "jade-education",
     title: "Jade Education",
     world: "geology",
@@ -520,7 +504,7 @@ export const universeProjects: UniverseProject[] = [
     mural: "/media/murals/gem-stone-wood.webp",
   },
   {
-    n: "29",
+    n: "28",
     id: "rc-courses",
     title: "RC Course Development",
     world: "ride",
@@ -531,7 +515,7 @@ export const universeProjects: UniverseProject[] = [
     deeper: ["This shop-floor curiosity sits beside the off-road films and the ECHOES vehicle experiments."],
   },
   {
-    n: "30",
+    n: "29",
     id: "independent-websites",
     title: "Independent Website Development",
     world: "craft",

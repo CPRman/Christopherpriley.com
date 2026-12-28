@@ -13,7 +13,6 @@ export type MuralId =
   | "elivanna-ai-lab"
   | "captain-christopher"
   | "genisly"
-  | "odysseus"
   | "chris-coder"
   | "gemtrail"
   | "civilx-video-studio";
@@ -137,15 +136,6 @@ export const murals: Record<MuralId, Mural> = {
     kicker: "December 2026 · independent software",
     alt: "2026 chrome wildstyle mural for Genisly",
   },
-  odysseus: {
-    id: "odysseus",
-    file: "/media/murals/odysseus.webp",
-    width: 1600,
-    height: 900,
-    title: "Odysseus",
-    kicker: "2026 · local AI workstation",
-    alt: "2026 chrome wildstyle mural for Odysseus",
-  },
   "chris-coder": {
     id: "chris-coder",
     file: "/media/murals/chris-coder.webp",
@@ -180,7 +170,6 @@ export const muralList: Mural[] = [
   murals.bases,
   murals.echoes,
   murals["elivanna-ai-lab"],
-  murals.odysseus,
   murals["chris-coder"],
   murals.gemtrail,
   murals["civilx-video-studio"],
