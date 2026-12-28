@@ -270,14 +270,6 @@ export const galleryStills: GalleryStill[] = [
     caption: "Christopher’s father in a beret on a German street, from the same March 2017 set of travel photos.",
   },
   {
-    file: "/media/gallery/19-father-and-christopher-motorcycle.webp",
-    width: 778,
-    height: 665,
-    category: "father",
-    title: "My father and I",
-    caption: "Christopher as a small child on the motorcycle with his father, from a photo he shared in July 2022.",
-  },
-  {
     file: "/media/gallery/20-flight-school-cockpit-2019.webp",
     width: 1440,
     height: 1424,
