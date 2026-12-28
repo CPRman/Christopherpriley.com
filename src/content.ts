@@ -984,6 +984,7 @@ export const nav = [
   { href: "#top", id: "top", label: "Prologue" },
   { href: "/book/", id: "book", label: "Book" },
   { href: "/music/", id: "music", label: "Music" },
+  { href: "/explore/", id: "explore", label: "Explore" },
   { href: "#murals", id: "murals", label: "Murals" },
   { href: "#story", id: "story", label: "Story" },
   { href: "#community", id: "community", label: "Community" },
