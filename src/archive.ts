@@ -410,9 +410,9 @@ export const archiveTimeline: ArchiveEntry[] = [
       "Header: Christopher Riley — Web Developer, SEO, Marketing, WordPress Expert, Business Builder — Seattle, WA. Objective: 25+ years of IT experience, specializing in team management, web development, search engine optimization, graphic arts, ecommerce, and support.",
     details: [
       "Highlights include founder of Christopher Computing and Seasmo.com, co-founder of Biziful, JetSkiNews built and sold, CPRcade, and over 10 HotMods add-ons.",
-      "Work lines: Christopher Computing from May 1993; Tucker Industries April–December 2018; Henthorn Enterprises September 2016–January 2017; SkiSurfing 2003–2008; JetSkiNews 2001–2007; Pike Graphics 1990–1993.",
+      "Work lines: Christopher Computing from May 1993; Tucker Industries April–December 2018; Henthorn Enterprises September 2016–January 2017; SkiSurfing 2003–2008; JetSkiNews 2001–2007; Pike Graphics.",
       "The summary says 210 contracted commercial websites; the Christopher Computing line says over 260. Both figures are kept as written.",
-      "Education: De Anza Junior College, Cupertino, 1989–1992; Monte Vista High School, Cupertino, 1984–1988.",
+      "Education: De Anza Junior College, Cupertino, 1989–1992; Monta Vista High School, Cupertino, 1984–1988.",
     ],
   },
   {

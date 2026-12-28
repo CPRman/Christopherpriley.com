@@ -18,7 +18,7 @@ export function Timeline() {
         A life built in public, one chapter at a time.
       </h2>
       <p className="copy-scrim mt-5 max-w-2xl p-4 text-pretty text-lg leading-relaxed text-muted">
-        From an Atari 800 at age 6 and Monte Vista High School to a long Seattle practice, then the games, the water, the
+        From an Atari 800 at age 6 and Monta Vista High School to a long Seattle practice, then the games, the water, the
         music, flight school, the motorcycles, and the stones. Filter by the work.
       </p>
 
@@ -45,7 +45,7 @@ export function Timeline() {
         </div>
       </div>
       <p className="mt-4 text-sm text-faint" aria-live="polite">
-        {shown.length} {shown.length === 1 ? "chapter" : "chapters"}. Monte Vista and De Anza stay on All.
+        {shown.length} {shown.length === 1 ? "chapter" : "chapters"}. Monta Vista and De Anza stay on All.
       </p>
 
       <ol className="relative mt-10 space-y-4 border-l border-white/15 pl-0">
@@ -67,7 +67,7 @@ export function Timeline() {
                   onClick={() => setOpen((current) => ({ ...current, [entry.id]: !current[entry.id] }))}
                 >
                   <span className="flex flex-wrap items-center gap-2">
-                    <span className="font-serif text-sm italic text-gold">{entry.years}</span>
+                    {entry.years ? <span className="font-serif text-sm italic text-gold">{entry.years}</span> : null}
                     {entry.disciplines.length === 0 ? (
                       <span className="rounded-full border border-white/15 px-2 py-0.5 text-[0.68rem] uppercase tracking-[0.16em] text-faint">
                         Roots

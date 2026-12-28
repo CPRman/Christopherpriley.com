@@ -64,10 +64,10 @@ export const timeline: TimelineEntry[] = [
   {
     id: "monte-vista",
     years: "1984–1988",
-    title: "Monte Vista High School",
+    title: "Monta Vista High School",
     place: "Cupertino, California",
     disciplines: [],
-    summary: "The 2020 resume opens here: Monte Vista High School, Cupertino, California.",
+    summary: "The 2020 resume opens here: Monta Vista High School, Cupertino, California.",
     details: ["Cupertino roots, before the studios and the companies."],
   },
   {
@@ -81,7 +81,7 @@ export const timeline: TimelineEntry[] = [
   },
   {
     id: "pike",
-    years: "1990–1993",
+    years: "",
     title: "Pike Graphics",
     place: "Cupertino, California",
     disciplines: ["tech"],
@@ -90,7 +90,7 @@ export const timeline: TimelineEntry[] = [
     details: [
       "Around ages 18–19 he helped his buddy Stuart Pike at Pike Graphics in Cupertino, working Macs and Adobe desktop publishing, in exchange for stick time on Stuart’s WWII flight sim.",
       "That shop time opened a long design and IT career.",
-      "These years overlap the last of college and the opening of his own practice.",
+      "This overlapped the last of college and the opening of his own practice.",
     ],
   },
   {
