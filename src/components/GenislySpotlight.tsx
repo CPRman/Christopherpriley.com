@@ -6,7 +6,6 @@ const umbrella = [
   { title: "BASES", mural: murals.bases, note: "Multiplayer worlds" },
   { title: "ECHOES", mural: murals.echoes, note: "Off-road experiment" },
   { title: "Elivanna", mural: murals["elivanna-ai-lab"], note: "Local AI" },
-  { title: "Odysseus", mural: murals.odysseus, note: "Local compute" },
   {
     title: "Chris Coder",
     mural: murals["chris-coder"],
@@ -41,8 +40,7 @@ export function GenislySpotlight() {
             </p>
             <p className="mt-4 max-w-3xl text-base leading-relaxed text-muted md:text-lg">
               Christopher P. Riley’s independent software company in Seattle, launched in December 2026. Genisly is the
-              umbrella software portal for his multiplayer worlds BASES and ECHOES, local AI tools Elivanna, Odysseus,
-              and Chris Coder, the field app GemTrail, and CiViLX Video Studio.
+              umbrella software portal for his multiplayer worlds BASES and ECHOES, local AI tools Elivanna and Chris Coder, the field app GemTrail, and CiViLX Video Studio.
             </p>
             <a
               href={publicLinks.genisly}

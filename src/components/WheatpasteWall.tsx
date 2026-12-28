@@ -17,7 +17,7 @@ export function WheatpasteWall() {
           <SprayCrown />
           <p className="marker text-xl text-cyan">Wildstyle wall</p>
           <h2 id="murals-title" className="display mt-2 max-w-4xl text-5xl md:text-7xl">
-            Sixteen murals, plastered like a night wall
+            Fifteen murals, plastered like a night wall
           </h2>
           <p className="copy-scrim mt-4 max-w-2xl p-4 text-lg leading-relaxed text-muted">
             Chrome, neon, and spray. Each mural belongs to one project. Classic-era cards keep their historical years.
@@ -59,7 +59,7 @@ function anchorFor(id: string): string {
   if (id === "gem-stone-wood" || id === "gemtrail") return "geology";
   if (id === "scooter-bobomb") return "ride";
   if (id === "bases" || id === "echoes") return "games";
-  if (id === "elivanna-ai-lab" || id === "odysseus" || id === "chris-coder" || id === "civilx-video-studio") return "ai-lab";
+  if (id === "elivanna-ai-lab" || id === "chris-coder" || id === "civilx-video-studio") return "ai-lab";
   if (id === "genisly") return "software";
   return "aviation";
 }
