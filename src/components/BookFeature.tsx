@@ -33,7 +33,7 @@ export function BookFeature() {
               his own archive.
             </p>
             <p className="mt-4 text-sm font-medium tracking-wide text-gold md:text-base">
-              76,000+ words · 15 Chapters + Prologue, Epilogue &amp; Appendices · 143 Illustrations &amp; Archive Photos
+              84,000+ words · 15 Chapters + Prologue, Epilogue &amp; Appendices · 143 Illustrations &amp; Archive Photos · 87 Google Maps Timeline Pins · 173 CiViLX Music Entries
             </p>
             <div className="mt-6 flex flex-col gap-3 sm:flex-row">
               <a
