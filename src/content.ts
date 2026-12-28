@@ -448,7 +448,7 @@ export const timeline: TimelineEntry[] = [
       "The GemStoneWood playlist holds 119 films, about 309 minutes.",
       "The rockhounding catalog counted separately is 102 videos (about 310 minutes) and 36 shorts.",
       "As of December 17, 2026 the @CPRman Shorts tab held 63 shorts totaling 1:22:56, dominated by jade, rock, and lapidary clips.",
-      "Chapter 7 of the career reel, Rockhound, is mastered at native 4K60, 07:52, scored to CiViLX Fusion through Carbon.",
+      "Chapter 7 of the career reel, Rockhound — Jade, Quartz & Gem Stone Wood, is mastered at native 4K60, 07:52, starting at 00:43:05, scored to CiViLX Fusion through Carbon.",
     ],
     more: { href: "#stones", label: "Stones & Pixie Dust" },
   },
@@ -463,7 +463,7 @@ export const timeline: TimelineEntry[] = [
     details: [
       "Cinematic trailers have been produced. None are on YouTube.",
       "ECHOES was discontinued in December 2026 after persistent driving and visual-quality issues.",
-      "Chapter 8 of the career reel, still in production, is planned to use those cinematics, then a Seattle aerial.",
+      "Chapter 8 of the career reel, CiViLX 2026, ECHOES & The Seattle Finale, is mastered at native 4K60, 09:37, starting at 00:50:57. The cut uses those cinematics, then a Seattle aerial.",
       "The ECHOES site, echoesracing.com, was shared on December 15, 2026.",
     ],
     more: { href: "#echoes", label: "The simulator" },
@@ -966,7 +966,7 @@ export const heroJumps = [
   { href: "#gallery", label: "High-res stills" },
   { href: "#cinema", label: "Music & cinema hub" },
   { href: "#timeline", label: "Timeline, 1984–2026" },
-  { href: "#reel", label: "The hour, production tracker" },
+  { href: "#reel", label: "Career reel & photography showcase" },
 ];
 
 export const chapterJumps = [
