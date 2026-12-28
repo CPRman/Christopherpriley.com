@@ -48,7 +48,7 @@ export function Biography() {
                 <li>In fifth grade he taught his teachers how to use the school’s TRS-80 computers.</li>
                 <li>At Kennedy Junior High in Cupertino he served as a TA for Mr. Ogden’s computer classes.</li>
                 <li>Childhood time around video-game creator David Heller came through his best friend Adam.</li>
-                <li>Monte Vista High School and De Anza Junior College sit in the Cupertino years.</li>
+                <li>Monta Vista High School and De Anza Junior College sit in the Cupertino years.</li>
                 <li>
                   Around ages 18–19 he helped his buddy Stuart Pike at Pike Graphics, working Macs and Adobe desktop
                   publishing, in exchange for stick time on Stuart’s WWII flight sim. That shop time opened a long design
