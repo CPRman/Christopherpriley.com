@@ -35,12 +35,7 @@ export function PhotoGallery() {
       <p className="copy-scrim mt-4 max-w-2xl p-4 text-lg leading-relaxed text-muted">
         Twenty-four stills across Aviation, Drone, CiViLX, Jade, Off-Road, Scooter & Onewheel, and a few photos of
         Christopher’s father, including rare photos recovered from his Facebook archive. Tap to zoom. Use Esc or
-        arrow keys, or tap Close on a phone. The matching High-Res Photography Showcase, 117 curated photos at native
-        4K60, is on @CPRman YouTube.{" "}
-        <a href="#photography-showcase" className="text-cyan underline decoration-cyan/30 underline-offset-4">
-          Open the showcase
-        </a>
-        .
+        arrow keys, or tap Close on a phone.
       </p>
       <div role="toolbar" aria-label="Filter stills" className="mt-8 flex flex-wrap gap-2">
         {filters.map((item) => {

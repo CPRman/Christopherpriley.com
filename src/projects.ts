@@ -103,7 +103,6 @@ export const universeProjects: UniverseProject[] = [
     summary: "A 12-track electronic rock opera he composed, one of the flagship CiViLX projects.",
     deeper: [
       "Track list: Dark Tripper, Drones, Girls and Boys, In A Dream, Our Time, Railguns, Sing With Me, Sinister, The Bassment, The System, Utopia, Winged Things.",
-      "The later career-reel chapters reuse pieces from this world, including Winged Things and In A Dream.",
     ],
     mural: "/media/murals/civilx.webp",
   },
@@ -478,7 +477,7 @@ export const universeProjects: UniverseProject[] = [
     status: "published",
     statusLabel: "Published films",
     era: "2020–2026",
-    summary: "Drone, aviation, and action-camera films that feed music videos, geology trips, and the career reel.",
+    summary: "Drone, aviation, and action-camera films that feed music videos and geology trips.",
     deeper: [
       "Captain Christopher flying films and Drone Life aerials live on @CPRman.",
       "Captain Christopher is a personal handle for the flying-film chapter. He trained at Regal Air Flight School from 2019 and earned his Part 61 Private Pilot License in April 2021. He is also certified as an FAA Part 107 drone pilot, dated December 2024.",

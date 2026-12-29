@@ -9,7 +9,6 @@ import { CommunityService } from "./components/CommunityService";
 import { CinemaHub } from "./components/CinemaHub";
 import { DroneInterlude } from "./components/DroneInterlude";
 import { FatherTribute } from "./components/FatherTribute";
-import { FeaturedFilms } from "./components/FeaturedFilms";
 import { Footer } from "./components/Footer";
 import { Gallery } from "./components/Gallery";
 import { GraffitiVault } from "./components/GraffitiVault";
@@ -21,7 +20,6 @@ import { PhotoGallery } from "./components/PhotoGallery";
 import { Player } from "./components/Player";
 import { ProjectUniverse } from "./components/ProjectUniverse";
 import { PublicLinks } from "./components/PublicLinks";
-import { Reel } from "./components/Reel";
 import { StudioModes } from "./components/StudioModes";
 import { Timeline } from "./components/Timeline";
 import { WheatpasteWall } from "./components/WheatpasteWall";
@@ -52,7 +50,6 @@ export default function App() {
       <ChapterBar />
       <main id="content">
         <Hero />
-        <FeaturedFilms />
         <BookFeature />
         <PaintDivider kind="torn" />
         <ChapterShell numeral="CH. I" kicker="The wall">
@@ -101,8 +98,7 @@ export default function App() {
           <Gallery onPlay={setVideo} />
         </ChapterShell>
         <PaintDivider kind="drip" flip />
-        <ChapterShell numeral="CH. XII" kicker="Reel">
-          <Reel />
+        <ChapterShell numeral="CH. XII" kicker="Links">
           <PublicLinks />
         </ChapterShell>
       </main>

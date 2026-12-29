@@ -9,10 +9,6 @@ export function watchUrl(id: string, short = false): string {
   return `https://www.youtube.com/watch?v=${id}`;
 }
 
-export function shortWatchUrl(id: string): string {
-  return `https://youtu.be/${id}`;
-}
-
 export function embedUrl(id: string, autoplay = true): string | null {
   if (!VIDEO_ID.test(id)) return null;
   const params = new URLSearchParams({
