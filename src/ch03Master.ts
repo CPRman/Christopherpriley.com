@@ -33,38 +33,30 @@ export const reelRuntime = {
   total: "01:00:34",
   mastered: "01:00:34",
   masteredCount: "8 of 8",
-  remaining: "Queued for @CPRman",
+  remaining: "On @CPRman",
   shots: "360 shots",
   sources: "106 source videos",
 } as const;
 
 export const careerReelMaster = {
   title: "Career Video Reel",
-  kicker: "8 of 8 Chapters Mastered — Full 1-Hour Native 4K60 Master (01:00:34)",
-  artwork: {
-    webp: "/career-reel-1hr-thumb.webp",
-    webpLarge: "/career-reel-1hr-thumb-2560.webp",
-    jpeg: "/career-reel-1hr-thumb.jpg",
-    alt: "Career Video Reel thumbnail: Christopher Riley, native 4K 60fps, with SkiSurfing, CiViLX, Captain Christopher, mountain flight, RC crawler, Onewheel, jade, and a night portrait",
-  },
+  kicker: "8 of 8 Chapters · Full 1-Hour Native 4K60 · On @CPRman",
+  youtubeId: "LqUQalm8XYY",
+  youtubeTitle: "Christopher Riley Video Career Reel 1hr 4k60",
   summary:
-    "The full 1-hour Career Video Reel is mastered at native 4K60. Runtime is 01:00:34. All eight chapters are complete. Both native 4K60 masters are queued for @CPRman YouTube.",
+    "The full 1-hour Career Video Reel is on @CPRman. Runtime is 01:00:34, native 4K60, in eight chapters, scored to CiViLX music.",
 } as const;
 
 export const photographyShowcase = {
   title: "High-Res Photography Showcase",
-  kicker: "Native 4K60 · 117 Curated Photos · 05:46",
+  kicker: "Native 4K60 · 117 Curated Photos · 05:46 · On @CPRman",
   runtime: "05:46",
   photoCount: "117",
-  artwork: {
-    webp: "/photography-showcase-thumb.webp",
-    webpLarge: "/photography-showcase-thumb-2560.webp",
-    jpeg: "/photography-showcase-thumb.jpg",
-    alt: "Photography Showcase thumbnail: Christopher Riley, native 4K 60fps, with coastal water, snow flight, PWC riding, a waterfall canyon, forest aerials, and polished jade",
-  },
+  youtubeId: "QAoLIKzgd6s",
+  youtubeTitle: "Christopher Riley photography showcase 4k60",
   soundtrack: ["Winged Things", "Life Or A Dream", "Father"] as const,
   summary:
-    "The matching High-Res Photography Showcase is complete: 117 curated photos, 05:46, native 4K60. The original CiViLX soundtrack is Winged Things, Life Or A Dream, and Father. Both native 4K60 masters are queued for @CPRman YouTube.",
+    "The matching High-Res Photography Showcase is on @CPRman: 117 curated photos, 05:46, native 4K60. The original CiViLX soundtrack is Winged Things, Life Or A Dream, and Father.",
 } as const;
 
 export const reelChapters: {
@@ -199,7 +191,7 @@ export const reelChapters: {
       "CiViLX 2026 work includes Father, a tribute to his late father, and the later remakes.",
       "ECHOES cinematic trailers sit in the cut. They are not on YouTube yet. ECHOES was discontinued in December 2026.",
       "The hour closes on a Seattle aerial.",
-      "The full 1-hour native 4K60 master is queued for @CPRman YouTube.",
+      "The full 1-hour native 4K60 master is on @CPRman YouTube.",
     ],
   },
 ];

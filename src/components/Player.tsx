@@ -62,6 +62,7 @@ export function Player({ video, onClose }: { video: Playable | null; onClose: ()
             src={src}
             title={video.title}
             allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+            allowFullScreen
           />
         </div>
         <div className="flex items-start justify-between gap-4 p-4 md:p-5">
