@@ -448,7 +448,6 @@ export const timeline: TimelineEntry[] = [
       "The GemStoneWood playlist holds 119 films, about 309 minutes.",
       "The rockhounding catalog counted separately is 102 videos (about 310 minutes) and 36 shorts.",
       "As of December 17, 2026 the @CPRman Shorts tab held 63 shorts totaling 1:22:56, dominated by jade, rock, and lapidary clips.",
-      "Chapter 7 of the career reel, Rockhound — Jade, Quartz & Gem Stone Wood, is mastered at native 4K60, 07:52, starting at 00:43:05, scored to CiViLX Fusion through Carbon.",
     ],
     more: { href: "#stones", label: "Stones & Pixie Dust" },
   },
@@ -463,7 +462,6 @@ export const timeline: TimelineEntry[] = [
     details: [
       "Cinematic trailers have been produced. None are on YouTube.",
       "ECHOES was discontinued in December 2026 after persistent driving and visual-quality issues.",
-      "Chapter 8 of the career reel, CiViLX 2026, ECHOES & The Seattle Finale, is mastered at native 4K60, 09:37, starting at 00:50:57. The cut uses those cinematics, then a Seattle aerial.",
       "The ECHOES site, echoesracing.com, was shared on December 15, 2026.",
     ],
     more: { href: "#echoes", label: "The simulator" },
@@ -508,7 +506,7 @@ export type Playable = {
   short?: boolean;
 };
 
-export type GalleryCategory = "reel" | "flying" | "drone" | "offroad" | "coast" | "rock" | "music";
+export type GalleryCategory = "flying" | "drone" | "offroad" | "coast" | "rock" | "music";
 
 export type GalleryVideo = Playable & {
   category: GalleryCategory;
@@ -521,7 +519,6 @@ export type GalleryVideo = Playable & {
 
 export const galleryFilters: { id: "all" | GalleryCategory; label: string }[] = [
   { id: "all", label: "All" },
-  { id: "reel", label: "Career reel & showcase" },
   { id: "flying", label: "Flying" },
   { id: "drone", label: "Drone" },
   { id: "offroad", label: "Off-Road & Crawlers" },
@@ -531,7 +528,6 @@ export const galleryFilters: { id: "all" | GalleryCategory; label: string }[] = 
 ];
 
 export const galleryLedes: Record<GalleryCategory, string> = {
-  reel: "The 1-hour career reel and the photography showcase, both native 4K60, on @CPRman.",
   flying: "141 flying videos on @CPRman, about 874 minutes. Five standouts. Titles stay as published. Captain Christopher is a personal handle.",
   drone: "119 drone videos, about 522 minutes, from 4K60 to the 2026 8K60 pieces.",
   offroad: "About 42 off-road videos and 21 RC crawling videos. Four standouts.",
@@ -541,26 +537,6 @@ export const galleryLedes: Record<GalleryCategory, string> = {
 };
 
 export const videos: GalleryVideo[] = [
-  {
-    id: "LqUQalm8XYY",
-    title: "Christopher Riley Video Career Reel 1hr 4k60",
-    category: "reel",
-    channel: "@CPRman",
-    duration: "1:00:34",
-    year: "2026",
-    badge: "4K60",
-    note: "Eight chapters, scored to CiViLX music.",
-  },
-  {
-    id: "QAoLIKzgd6s",
-    title: "Christopher Riley photography showcase 4k60",
-    category: "reel",
-    channel: "@CPRman",
-    duration: "5:46",
-    year: "2026",
-    badge: "4K60",
-    note: "117 curated photos.",
-  },
   {
     id: "hXGFEhUAGTs",
     title: "Copalis Beach Washington Airport Take Off Cessna C150M 1976 Captain Christopher High Res",
@@ -988,7 +964,6 @@ export const heroJumps = [
   { href: "#gallery", label: "High-res stills" },
   { href: "#cinema", label: "Music & cinema hub" },
   { href: "#timeline", label: "Timeline, 1984–2026" },
-  { href: "#reel", label: "Career reel & photography showcase" },
 ];
 
 export const chapterJumps = [
@@ -1016,7 +991,6 @@ export const nav = [
   { href: "#vault", id: "vault", label: "Vault" },
   { href: "#cinema", id: "cinema", label: "Cinema" },
   { href: "#father", id: "father", label: "Father" },
-  { href: "#reel", id: "reel", label: "Reel" },
 ];
 
 export const companyArchives: ArchiveLink[] = [

@@ -461,7 +461,6 @@ export function Works({ onPlay }: { onPlay: (video: Playable) => void }) {
               <li>Northwest JadeFest is part of the public jade circuit, beside the field trips and teaching films.</li>
               <li>Pixie Dust UV Quartz is his name for an ultraviolet quartz. A short by that name was uploaded June 3, 2026.</li>
               <li>Moonglow Calcite is a trade or descriptive name, not a formal mineralogical classification.</li>
-              <li>Chapter 7 of the career reel, Rockhound, is mastered at native 4K60 and scored to CiViLX Fusion through Carbon.</li>
             </ul>
           </DigDeeper>
           <a href="#gallery" className="mt-6 inline-flex min-h-11 items-center text-sm text-cyan underline decoration-cyan/30 underline-offset-4">
@@ -479,12 +478,8 @@ export function Works({ onPlay }: { onPlay: (video: Playable) => void }) {
           </p>
           <p className="mt-4 leading-relaxed text-muted">
             A 1975-era Southern California and Baja desert off-road racing game. Cinematic trailers have been produced.
-            They are not on YouTube yet. Chapter 8 of the career reel, CiViLX 2026, ECHOES & The Seattle Finale, is
-            mastered at native 4K60 and closes on those cinematics, then a Seattle aerial.
+            They are not on YouTube yet.
           </p>
-          <a href="#reel" className="mt-auto inline-flex min-h-11 items-center pt-6 text-sm text-cyan underline decoration-cyan/30 underline-offset-4">
-            See the completed reel
-          </a>
         </article>
 
         <article id="archives" className="plate p-6 md:col-span-2 md:p-8">
