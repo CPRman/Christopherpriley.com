@@ -10,7 +10,7 @@ import {
 import { thumbUrl } from "../youtube";
 import { Eyebrow, PlayGlyph } from "./ui";
 
-const order: GalleryCategory[] = ["flying", "drone", "offroad", "coast", "rock", "music"];
+const order: GalleryCategory[] = ["reel", "flying", "drone", "offroad", "coast", "rock", "music"];
 
 export function Gallery({ onPlay }: { onPlay: (video: Playable) => void }) {
   const [filter, setFilter] = useState<"all" | GalleryCategory>("all");

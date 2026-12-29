@@ -9,6 +9,7 @@ import { CommunityService } from "./components/CommunityService";
 import { CinemaHub } from "./components/CinemaHub";
 import { DroneInterlude } from "./components/DroneInterlude";
 import { FatherTribute } from "./components/FatherTribute";
+import { FeaturedFilms } from "./components/FeaturedFilms";
 import { Footer } from "./components/Footer";
 import { Gallery } from "./components/Gallery";
 import { GraffitiVault } from "./components/GraffitiVault";
@@ -51,6 +52,7 @@ export default function App() {
       <ChapterBar />
       <main id="content">
         <Hero />
+        <FeaturedFilms />
         <BookFeature />
         <PaintDivider kind="torn" />
         <ChapterShell numeral="CH. I" kicker="The wall">

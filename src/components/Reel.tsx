@@ -8,39 +8,16 @@ import {
   type ChapterStatus,
 } from "../ch03Master";
 import { channels } from "../content";
+import { shortWatchUrl } from "../youtube";
 import { DigDeeper } from "./DigDeeper";
 import { Eyebrow } from "./ui";
+import { YoutubeEmbed } from "./YoutubeEmbed";
 
 const statusClass: Record<ChapterStatus, string> = {
   complete: "border-jade/40 bg-jade/10 text-jade",
   production: "border-gold/40 bg-gold/10 text-gold",
   queued: "border-white/15 text-faint",
 };
-
-function ShowcaseArt({
-  artwork,
-}: {
-  artwork: { webp: string; webpLarge: string; jpeg: string; alt: string };
-}) {
-  return (
-    <figure className="bg-ink">
-      <picture>
-        <source
-          type="image/webp"
-          srcSet={`${artwork.webp} 1920w, ${artwork.webpLarge} 2560w`}
-          sizes="(min-width: 1152px) 540px, 100vw"
-        />
-        <img
-          src={artwork.jpeg}
-          alt={artwork.alt}
-          width={1920}
-          height={1080}
-          className="aspect-video h-auto w-full object-cover"
-        />
-      </picture>
-    </figure>
-  );
-}
 
 export function Reel() {
   return (
@@ -51,10 +28,9 @@ export function Reel() {
           Career Video Reel & Photography Showcase
         </h2>
         <p className="mt-5 max-w-2xl text-pretty text-lg leading-relaxed text-muted">
-          Both native 4K60 masters are complete and queued for @CPRman YouTube. The Career Video Reel is{" "}
-          {reelRuntime.masteredCount} chapters mastered, a full 1-hour native 4K60 master at {reelRuntime.mastered}. The
-          matching High-Res Photography Showcase is {photographyShowcase.photoCount} curated photos,{" "}
-          {photographyShowcase.runtime}.
+          Both native 4K60 films are on @CPRman YouTube. The Career Video Reel is {reelRuntime.masteredCount} chapters, a
+          full 1-hour native 4K60 master at {reelRuntime.mastered}. The matching High-Res Photography Showcase is{" "}
+          {photographyShowcase.photoCount} curated photos, {photographyShowcase.runtime}.
         </p>
         <dl className="mt-6 grid gap-3 sm:grid-cols-3">
           <div className="rounded-xl border border-jade/30 bg-jade/10 px-4 py-4">
@@ -79,14 +55,14 @@ export function Reel() {
             rel="noreferrer"
             className="inline-flex min-h-12 items-center rounded-full border border-gold/50 px-5 text-sm font-medium hover:bg-gold/10"
           >
-            <span className="text-gold">Release destination</span>
+            <span className="text-gold">Watch on</span>
             <span className="ml-2">@CPRman</span>
           </a>
         </p>
 
         <div className="mt-10 grid gap-4 lg:grid-cols-2">
           <article id="career-reel-master" className="plate overflow-hidden" aria-labelledby="career-reel-master-title">
-            <ShowcaseArt artwork={careerReelMaster.artwork} />
+            <YoutubeEmbed id={careerReelMaster.youtubeId} title={careerReelMaster.youtubeTitle} />
             <div className="p-5 md:p-6">
               <p className="inline-flex rounded-full border border-jade/40 bg-jade/10 px-3 py-1 text-[0.72rem] uppercase tracking-[0.18em] text-jade">
                 {careerReelMaster.kicker}
@@ -95,6 +71,14 @@ export function Reel() {
                 {careerReelMaster.title}
               </h3>
               <p className="mt-4 text-sm leading-relaxed text-muted">{careerReelMaster.summary}</p>
+              <a
+                href={shortWatchUrl(careerReelMaster.youtubeId)}
+                target="_blank"
+                rel="noreferrer"
+                className="mt-4 inline-flex min-h-11 items-center text-sm text-cyan underline decoration-cyan/30 underline-offset-4"
+              >
+                Open on YouTube
+              </a>
             </div>
           </article>
 
@@ -103,7 +87,7 @@ export function Reel() {
             className="plate overflow-hidden"
             aria-labelledby="photography-showcase-title"
           >
-            <ShowcaseArt artwork={photographyShowcase.artwork} />
+            <YoutubeEmbed id={photographyShowcase.youtubeId} title={photographyShowcase.youtubeTitle} />
             <div className="p-5 md:p-6">
               <p className="inline-flex rounded-full border border-jade/40 bg-jade/10 px-3 py-1 text-[0.72rem] uppercase tracking-[0.18em] text-jade">
                 {photographyShowcase.kicker}
@@ -112,6 +96,14 @@ export function Reel() {
                 {photographyShowcase.title}
               </h3>
               <p className="mt-4 text-sm leading-relaxed text-muted">{photographyShowcase.summary}</p>
+              <a
+                href={shortWatchUrl(photographyShowcase.youtubeId)}
+                target="_blank"
+                rel="noreferrer"
+                className="mt-4 inline-flex min-h-11 items-center text-sm text-cyan underline decoration-cyan/30 underline-offset-4"
+              >
+                Open on YouTube
+              </a>
               <p className="mt-4 text-sm leading-relaxed text-faint">
                 Original CiViLX soundtrack:{" "}
                 {photographyShowcase.soundtrack.map((track, index) => (
@@ -184,8 +176,8 @@ export function Reel() {
           <h3 className="font-serif text-3xl tracking-tight md:text-4xl">Eight-chapter career reel</h3>
           <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted">
             All {reelRuntime.masteredCount} chapters are mastered at native 4K60. The assembled 1-hour master runs{" "}
-            {reelRuntime.mastered}. Chapter titles, timestamps, and runtimes follow that master. The full film is queued
-            for @CPRman YouTube.
+            {reelRuntime.mastered}. Chapter titles, timestamps, and runtimes follow that master. The full film is on
+            @CPRman YouTube.
           </p>
           <ol className="mt-6 grid gap-4 md:grid-cols-2">
             {reelChapters.map((chapter) => (
@@ -271,7 +263,7 @@ export function Reel() {
               and 330 kbps 48 kHz stereo AAC, in a 2.16 GB file. The photography showcase is a companion native 4K60
               master, {photographyShowcase.runtime}. Across the wider catalog, 2024–2026 adventure uploads are largely
               native 4K at 30 or 60 frames per second. “July 4 take 4” and “Hawaii 2026” are 8K60. Both native 4K60
-              masters are queued for @CPRman YouTube.
+              films are on @CPRman YouTube.
             </p>
           </article>
         </div>
